@@ -97,9 +97,9 @@ Friends</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p >Factory for Ids used to generate unique Ids at runtime. </p>
-<p >This object is used to generate unique Ids and is typically accessed by means of ALBA macros for ID declaration defined in <a class="el" href="albaDefines_8h.html">albaDefines.h</a> (e.g. <a class="el" href="albaDefines_8h.html#ad70eee0a684ace828f2e32ef9b196542" title="This macros is used to define a new Id and should be placed in a .cpp file.">ALBA_ID_DEC()</a> ALBA_ID_GLOB() ) </p><dl class="section see"><dt>See also</dt><dd><a class="el" href="classalbaEvent.html" title="albaEvent - Class implementing ALBA application events.">albaEvent</a> </dd></dl>
+<p >Use it only for ids that are really dynamic, whose number is known only at runtime: for example, reading a file and creating N buttons for what was read, each one with its own id. The ids of the events are static: add them to MAIN_EVENT_ID in <a class="el" href="albaDecl_8h.html">albaDecl.h</a>. </p><dl class="section see"><dt>See also</dt><dd><a class="el" href="classalbaEvent.html" title="albaEvent - Class implementing ALBA application events.">albaEvent</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="mmuIdFactory_8h_source.html#l00035">35</a> of file <a class="el" href="mmuIdFactory_8h_source.html">mmuIdFactory.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="mmuIdFactory_8h_source.html#l00036">36</a> of file <a class="el" href="mmuIdFactory_8h_source.html">mmuIdFactory.h</a>.</p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="a25f3650139adde6bca322edbcbd8c364" name="a25f3650139adde6bca322edbcbd8c364"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a25f3650139adde6bca322edbcbd8c364">&#9670;&#160;</a></span>GetNextId()</h2>
@@ -209,7 +209,7 @@ Friends</h2></td></tr>
 
 <p>friend test class </p>
 
-<p class="definition">Definition at line <a class="el" href="mmuIdFactory_8h_source.html#l00054">54</a> of file <a class="el" href="mmuIdFactory_8h_source.html">mmuIdFactory.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="mmuIdFactory_8h_source.html#l00055">55</a> of file <a class="el" href="mmuIdFactory_8h_source.html">mmuIdFactory.h</a>.</p>
 
 </div>
 </div>
@@ -234,7 +234,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="mmuIdFactory_8h_source.html#l00051">51</a> of file <a class="el" href="mmuIdFactory_8h_source.html">mmuIdFactory.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="mmuIdFactory_8h_source.html#l00052">52</a> of file <a class="el" href="mmuIdFactory_8h_source.html">mmuIdFactory.h</a>.</p>
 
 </div>
 </div>

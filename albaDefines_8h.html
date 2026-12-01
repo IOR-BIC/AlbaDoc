@@ -114,24 +114,6 @@ Macros</h2></td></tr>
 <tr class="separator:a583c5a55fed37222d54a6cf7449eacdc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4a4548d5a404972c42bcb75d9d3d387a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#a4a4548d5a404972c42bcb75d9d3d387a">IsALBAType</a>(type_name)&#160;&#160;&#160;IsA(type_name::GetStaticTypeId())</td></tr>
 <tr class="separator:a4a4548d5a404972c42bcb75d9d3d387a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4d824826edf88ce659d161bff91219f5"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#a4d824826edf88ce659d161bff91219f5">ALBA_ID_IMP</a>(idname)&#160;&#160;&#160;const <a class="el" href="albaDefines_8h.html#adc9a24b37114d5cd6b5b09494006eba1">albaID</a> idname = <a class="el" href="classmmuIdFactory.html#a25f3650139adde6bca322edbcbd8c364">mmuIdFactory::GetNextId</a>(#idname);</td></tr>
-<tr class="separator:a4d824826edf88ce659d161bff91219f5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad70eee0a684ace828f2e32ef9b196542"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#ad70eee0a684ace828f2e32ef9b196542">ALBA_ID_DEC</a>(idname)&#160;&#160;&#160;static const <a class="el" href="albaDefines_8h.html#adc9a24b37114d5cd6b5b09494006eba1">albaID</a> idname;</td></tr>
-<tr class="separator:ad70eee0a684ace828f2e32ef9b196542"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a31e51450ffc34fbb8b5a425ca9c85501"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#a31e51450ffc34fbb8b5a425ca9c85501">ALBA_ID_GLOBAL</a>(idname)&#160;&#160;&#160;extern const <a class="el" href="albaDefines_8h.html#adc9a24b37114d5cd6b5b09494006eba1">albaID</a> idname;</td></tr>
-<tr class="separator:a31e51450ffc34fbb8b5a425ca9c85501"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aedf52af1115471dd7a37b83f881fedd4"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#aedf52af1115471dd7a37b83f881fedd4">ALBA_ID_CLASS_DEC</a>(baseClass)&#160;&#160;&#160;static const <a class="el" href="albaDefines_8h.html#adc9a24b37114d5cd6b5b09494006eba1">albaID</a> BaseID;</td></tr>
-<tr class="separator:aedf52af1115471dd7a37b83f881fedd4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5990950578e1641160919a23f5ed5dcd"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#a5990950578e1641160919a23f5ed5dcd">ALBA_ID_CLASS_IMP</a>(baseClass,  num)&#160;&#160;&#160;const <a class="el" href="albaDefines_8h.html#adc9a24b37114d5cd6b5b09494006eba1">albaID</a> baseClass::BaseID = mmuIdFactory::AllocIdGroup(&quot;#baseClass::BaseID&quot;,num);</td></tr>
-<tr class="separator:a5990950578e1641160919a23f5ed5dcd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a72b3d046bf4657e86e13bc8107ac7162"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#a72b3d046bf4657e86e13bc8107ac7162">ALBA_ID_LOC</a>(name,  idname)&#160;&#160;&#160;static const <a class="el" href="albaDefines_8h.html#adc9a24b37114d5cd6b5b09494006eba1">albaID</a> name=<a class="el" href="classmmuIdFactory.html#aecd202083825e3191ee55e90a78e4e68">mmuIdFactory::GetId</a>(#idname);</td></tr>
-<tr class="separator:a72b3d046bf4657e86e13bc8107ac7162"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0d719336ec43d5705e6a43bf69917f7f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#a0d719336ec43d5705e6a43bf69917f7f">albaGetEventClassId</a>(event,  baseClass)&#160;&#160;&#160;(event-&gt;GetID()-baseClass::BaseID)</td></tr>
-<tr class="separator:a0d719336ec43d5705e6a43bf69917f7f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a54ae5ee0aae4f514c9a7350338d8ed28"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#a54ae5ee0aae4f514c9a7350338d8ed28">albaGetEventGroupId</a>(event,  baseID)&#160;&#160;&#160;(event-&gt;GetID()-baseID)</td></tr>
-<tr class="separator:a54ae5ee0aae4f514c9a7350338d8ed28"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a34394bae6c670324b4e9a4249585778e"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#a34394bae6c670324b4e9a4249585778e">albaEvalGroupId</a>(baseClass,  id)&#160;&#160;&#160;(baseClass::BaseID+id)</td></tr>
-<tr class="separator:a34394bae6c670324b4e9a4249585778e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae233beca2b390d46c659e7396174ad8a"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#ae233beca2b390d46c659e7396174ad8a">albaEventMacro</a>(e)&#160;&#160;&#160;if (m_Listener) {m_Listener-&gt;OnEvent(&amp;e);}</td></tr>
 <tr class="separator:ae233beca2b390d46c659e7396174ad8a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a377fd1df5f647fe41b639bb6533b2bcc"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#a377fd1df5f647fe41b639bb6533b2bcc">ALBA_TEST</a>(a)</td></tr>
@@ -596,249 +578,6 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a4d824826edf88ce659d161bff91219f5" name="a4d824826edf88ce659d161bff91219f5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4d824826edf88ce659d161bff91219f5">&#9670;&#160;</a></span>ALBA_ID_IMP</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define ALBA_ID_IMP</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">idname</td><td>)</td>
-          <td>&#160;&#160;&#160;const <a class="el" href="albaDefines_8h.html#adc9a24b37114d5cd6b5b09494006eba1">albaID</a> idname = <a class="el" href="classmmuIdFactory.html#a25f3650139adde6bca322edbcbd8c364">mmuIdFactory::GetNextId</a>(#idname);</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>This macros is used to declare a new Id and should be placed in a .h file. </p>
-
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00215">215</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
-
-</div>
-</div>
-<a id="ad70eee0a684ace828f2e32ef9b196542" name="ad70eee0a684ace828f2e32ef9b196542"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad70eee0a684ace828f2e32ef9b196542">&#9670;&#160;</a></span>ALBA_ID_DEC</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define ALBA_ID_DEC</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">idname</td><td>)</td>
-          <td>&#160;&#160;&#160;static const <a class="el" href="albaDefines_8h.html#adc9a24b37114d5cd6b5b09494006eba1">albaID</a> idname;</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>This macros is used to define a new Id and should be placed in a .cpp file. </p>
-
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00217">217</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
-
-</div>
-</div>
-<a id="a31e51450ffc34fbb8b5a425ca9c85501" name="a31e51450ffc34fbb8b5a425ca9c85501"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a31e51450ffc34fbb8b5a425ca9c85501">&#9670;&#160;</a></span>ALBA_ID_GLOBAL</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define ALBA_ID_GLOBAL</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">idname</td><td>)</td>
-          <td>&#160;&#160;&#160;extern const <a class="el" href="albaDefines_8h.html#adc9a24b37114d5cd6b5b09494006eba1">albaID</a> idname;</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>This macros is used to declare a new global Id and should be placed in a .h file. </p>
-
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00219">219</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
-
-</div>
-</div>
-<a id="aedf52af1115471dd7a37b83f881fedd4" name="aedf52af1115471dd7a37b83f881fedd4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aedf52af1115471dd7a37b83f881fedd4">&#9670;&#160;</a></span>ALBA_ID_CLASS_DEC</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define ALBA_ID_CLASS_DEC</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">baseClass</td><td>)</td>
-          <td>&#160;&#160;&#160;static const <a class="el" href="albaDefines_8h.html#adc9a24b37114d5cd6b5b09494006eba1">albaID</a> BaseID;</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>This macro is used to define a group of IDs and should be placed in a .h file. </p>
-<p >Ids declaration with ALBA_ID_DEC. This macro is used to declare the base ID of a group of ids. </p>
-
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00226">226</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
-
-</div>
-</div>
-<a id="a5990950578e1641160919a23f5ed5dcd" name="a5990950578e1641160919a23f5ed5dcd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5990950578e1641160919a23f5ed5dcd">&#9670;&#160;</a></span>ALBA_ID_CLASS_IMP</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define ALBA_ID_CLASS_IMP</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">baseClass, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">num&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;const <a class="el" href="albaDefines_8h.html#adc9a24b37114d5cd6b5b09494006eba1">albaID</a> baseClass::BaseID = mmuIdFactory::AllocIdGroup(&quot;#baseClass::BaseID&quot;,num);</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>This macro is used to define the base ID of a group of ids. </p>
-
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00228">228</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
-
-</div>
-</div>
-<a id="a72b3d046bf4657e86e13bc8107ac7162" name="a72b3d046bf4657e86e13bc8107ac7162"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a72b3d046bf4657e86e13bc8107ac7162">&#9670;&#160;</a></span>ALBA_ID_LOC</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define ALBA_ID_LOC</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">name, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">idname&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;static const <a class="el" href="albaDefines_8h.html#adc9a24b37114d5cd6b5b09494006eba1">albaID</a> name=<a class="el" href="classmmuIdFactory.html#aecd202083825e3191ee55e90a78e4e68">mmuIdFactory::GetId</a>(#idname);</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00230">230</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
-
-</div>
-</div>
-<a id="a0d719336ec43d5705e6a43bf69917f7f" name="a0d719336ec43d5705e6a43bf69917f7f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0d719336ec43d5705e6a43bf69917f7f">&#9670;&#160;</a></span>albaGetEventClassId</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define albaGetEventClassId</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">event, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">baseClass&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;(event-&gt;GetID()-baseClass::BaseID)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>These macros are used to retrieve the base ID of a group of events. </p>
-
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00233">233</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
-
-</div>
-</div>
-<a id="a54ae5ee0aae4f514c9a7350338d8ed28" name="a54ae5ee0aae4f514c9a7350338d8ed28"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a54ae5ee0aae4f514c9a7350338d8ed28">&#9670;&#160;</a></span>albaGetEventGroupId</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define albaGetEventGroupId</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">event, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">baseID&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;(event-&gt;GetID()-baseID)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00234">234</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
-
-</div>
-</div>
-<a id="a34394bae6c670324b4e9a4249585778e" name="a34394bae6c670324b4e9a4249585778e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a34394bae6c670324b4e9a4249585778e">&#9670;&#160;</a></span>albaEvalGroupId</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">#define albaEvalGroupId</td>
-          <td>(</td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">baseClass, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">&#160;</td>
-          <td class="paramname">id&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td>&#160;&#160;&#160;(baseClass::BaseID+id)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00235">235</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
-
-</div>
-</div>
 <a id="ae233beca2b390d46c659e7396174ad8a" name="ae233beca2b390d46c659e7396174ad8a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae233beca2b390d46c659e7396174ad8a">&#9670;&#160;</a></span>albaEventMacro</h2>
 
@@ -855,9 +594,10 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>albaEventMacro is an handy shortcut to send an Event. </p>
+<p>The ids of the events are static: add them to MAIN_EVENT_ID in <a class="el" href="albaDecl_8h.html">albaDecl.h</a>. </p>
+<p >Use <a class="el" href="classmmuIdFactory.html" title="Factory for Ids used to generate unique Ids at runtime.">mmuIdFactory</a> only for ids that are really dynamic, see its comment. albaEventMacro is an handy shortcut to send an Event. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00238">238</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00218">218</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -886,7 +626,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p>Helper macro used for testing. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00241">241</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00221">221</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -915,7 +655,7 @@ Variables</h2></td></tr>
 <p>Macro for printing Warning messages in log area. </p>
 <p >This macro also displays line at which error was printed. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00251">251</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00231">231</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -944,7 +684,7 @@ Variables</h2></td></tr>
 <p>Macro for printing Error messages in log area. </p>
 <p >This macro also displays line at which error was printed. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00262">262</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00242">242</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -971,7 +711,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p>Macro for displaying Warning messages. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00272">272</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00252">252</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -998,7 +738,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p>Macro for displaying Error messages. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00281">281</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00261">261</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -1025,7 +765,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p>Macro for displaying messages. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00290">290</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00270">270</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -1067,7 +807,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p>Macro for formatted printing to string (adapted from wxWidgets IMPLEMENT_LOG_FUNCTION) To use it you will need to include &lt;stdio.h&gt;, &lt;stdarg.h&gt; and &lt;varargs.h&gt; This is less safe since it can't limit output string size. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00301">301</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00281">281</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>

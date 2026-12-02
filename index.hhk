@@ -450,7 +450,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPolylineGraph_1_1Branch.html#a12c1d2a2a094f46ac7ceb0b085aa215e"><param name="Name" value="Branch(const Branch &amp;src)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPolylineGraph_1_1Branch.html#ae871eeb6c248110ccd9cced29f36e40d"><param name="Name" value="Branch(const char *name=NULL)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPolylineGraph_1_1Branch.html#a8ba349e6664b961b998846fd3e3244f8"><param name="Name" value="Branch(vtkIdType startvertex, const char *name=NULL)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#aebb820cade8d4fc5fa05a04983c3ab6c"><param name="Name" value="BuildGizmos()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classvtkALBAAssembly.html#ab3eb39469b538ba8c664401d25cb0a68"><param name="Name" value="BuildPaths(vtkAssemblyPaths *paths, vtkAssemblyPath *path)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTransform.html#a7074986e79c78005ce67584722fbe793"><param name="Name" value="BuildVector(double *p1, double *p2, double *out_vector)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#a9647664c14dcab2aed999f0247fea8f1"><param name="Name" value="BuildVector(double coeff, const double *inVector, double *outVector)"></OBJECT>
@@ -538,9 +537,9 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoScaleAxis.html#aa61f4161e8ca67766b3824b22cb067f4a50f63848fc9f0924cbfd4b662bba6d93"><param name="Name" value="albaGizmoScaleAxis"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#aba42542ec55442dab1dfd8c34018c115acc851c021abbcf24ff1804ed92d24397"><param name="Name" value="CUSTOM"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#acd3446c9d05a9d66e427cd27af174a93acc851c021abbcf24ff1804ed92d24397"><param name="Name" value="CUSTOM"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#aba42542ec55442dab1dfd8c34018c115acc851c021abbcf24ff1804ed92d24397"><param name="Name" value="albaRefSys"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#acd3446c9d05a9d66e427cd27af174a93acc851c021abbcf24ff1804ed92d24397"><param name="Name" value="albaRefSys"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTransform.html#a32fa858474d54f330119e4eaed0c0dc9a1b8a1ff4ad6638f3eab747067fddecbb"><param name="Name" value="CUSTOM"></OBJECT>
   <UL>
@@ -757,14 +756,14 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaString.html#afedf9ea9d6f2f6a584c788d00a6a8e73"><param name="Name" value="Compare(const char *str) const"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaString.html#af4ca48e3a3fd398db9ee16a6fee015c2"><param name="Name" value="Compare(const char *str1, const char *str2)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVME.html#a7661b240ca9d0b60ef43a1eda2e625a6"><param name="Name" value="CompareTree(albaVME *vme)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a0ad1a6467a9e0dd57792e7df614b53e1"><param name="Name" value="ComputeDisplayToWorld(double x, double y, double z, double worldPt[4])"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a4d7e647f58d9d65e64761962d12b0b1a"><param name="Name" value="ComputeDisplayToWorld(vtkRenderer *ren, double x, double y, double z, double worldPt[4])"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIViewArea.html#a11a2309b725c07d392f4254f1e6a0772"><param name="Name" value="ComputeDrop(wxAuiNotebook *src, wxAuiNotebook *&amp;target, albaGUIViewAreaNode &amp;result, wxRect &amp;hint)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#afc906676279e3a5705f646266873d243"><param name="Name" value="ComputeLocalNormal(int idP0, int idP1, double viewUp[3], double normal[3])"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#aba8aacac00483410ddca560ccf5336bf"><param name="Name" value="ComputeLocalPointPositionBetweenVertices(double distP0s, int idP0, int idP1, double pOut[3])"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIViewArea.html#a0c3aba22f97102662585bd88f67319a3"><param name="Name" value="ComputeRects(albaGUIViewAreaNode &amp;n, wxRect r, std::vector&lt; int &gt; &amp;path, std::map&lt; wxAuiNotebook *, wxRect &gt; &amp;rects, std::vector&lt; Sash &gt; *sashes)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoAutoscaleHelper.html#a71489a20231d1cd5fff6bdd3806b502d"><param name="Name" value="ComputeScaling(albaOBB *inBox, albaOBB *outBox, double *scale)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRWI.html#a8a252e24d52be428ee87e3e780854bcf"><param name="Name" value="ComputeVisibleBounds(albaVME *vme=NULL)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#adcf76abc009661ebe2d6f16b74b7db9d"><param name="Name" value="ComputeWorldToDisplay(double x, double y, double z, double displayPt[3])"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a27de59eea20d9564aea68a9d5b5c1601"><param name="Name" value="ComputeWorldToDisplay(vtkRenderer *ren, double x, double y, double z, double displayPt[3])"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTransform.html#ad5db987d2834101d020a53d75f3f6a27"><param name="Name" value="Concatenate(albaTransformBase *trans, int premultiply)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTransform.html#aaabb664b9f0734b9f14aa4a4df55130b"><param name="Name" value="Concatenate(const albaMatrix &amp;matrix, int premultiply)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaLogicWithManagers.html#a882f3ebd4e25ad0cd6b8693f826e9fcd"><param name="Name" value="Configure()"></OBJECT>
@@ -1191,7 +1190,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUITreeContextualMenu.html#ac1f492b6737dbb7901214a4530a11ca6"><param name="Name" value="CryptSubTree(bool crypt)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classvtkWidgetActor.html#a14a2cfff93d1bb29eaf4036d86345970"><param name="Name" value="CurrentPoint[2]"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="albaCursor_8h.html#a719ff369993492966b15c1d1e5875143"><param name="Name" value="CursorTypes"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#af005a852c75e750cc1edd1c1a8599029"><param name="Name" value="CustomIndexLabelVisibility(int index, int flag)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIDynamicVP.html#a0b1a584698959b47be96a046f11bc66d"><param name="Name" value="DECLARE_EVENT_TABLE()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVME.html#adbb04ede1562f6e34015961c3b642278a0e431ff882e4ed4dbfc320e55466f6a4"><param name="Name" value="DEFAULT_VISUAL_MODE"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="albaDecl_8h.html#a90bfdfa1eec680ed55f0463e4723e5ee"><param name="Name" value="DEVICE_BUTTONS"></OBJECT>
@@ -1330,7 +1328,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPolylineGraph.html#a0d727bf18d402a2375f0dc902943956d"><param name="Name" value="DestroyBehavior()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoSlice.html#a2cfc827d48e0e0c4c00bc0e8c15a0541"><param name="Name" value="DestroyGizmoSlice()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPolylineGraph.html#ae67a6b46f55ae26c8c976dafddacd63d"><param name="Name" value="DestroyGizmoVTKData()"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a28a6b6ca0038ea68cf737ecfc8f1758d"><param name="Name" value="DestroyGizmos()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classwxPaneInfo.html#a1a42a047a4eaa622b0401014e9b19120"><param name="Name" value="DestroyOnClose(bool b=true)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRWIBase.html#af6bb362a24dc5813988a656637ac790e"><param name="Name" value="DestroyTimer()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoInteractionDebugger.html#a6b85d2e85a4abaa8d963a03e055473ad"><param name="Name" value="DestroyVMEGizmo()"></OBJECT>
@@ -1697,7 +1694,6 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classmmuTimeSet.html#aee35a347bf1e5c4b54cfc5357998d619"><param name="Name" value="mmuTimeSet"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html#a7ab165a650e8f03a80c6af0154c7011c"><param name="Name" value="EndInteraction(int button)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaString.html#aa5cd47d2a6d6fd72ae8df38d8ddf078b"><param name="Name" value="EndsWith(const char *str) const"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaString.html#a5ca6f38ebbe10899986f64c63bc4243a"><param name="Name" value="EndsWith(const char *str1, const char *str2)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classcodeproject_1_1sorted__vector.html#a886598ed2e61ced00e0c40b1010adcf2"><param name="Name" value="Eq_(const Myt_ &amp;x) const"></OBJECT>
@@ -2047,9 +2043,9 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoTranslatePlane.html#ade10ed4e594a2a97cd32afac5afc966c"><param name="Name" value="albaGizmoTranslatePlane"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#aba42542ec55442dab1dfd8c34018c115a36181ae51a184d6856005ce2042f8662"><param name="Name" value="GLOBAL"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#acd3446c9d05a9d66e427cd27af174a93a36181ae51a184d6856005ce2042f8662"><param name="Name" value="GLOBAL"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#aba42542ec55442dab1dfd8c34018c115a36181ae51a184d6856005ce2042f8662"><param name="Name" value="albaRefSys"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#acd3446c9d05a9d66e427cd27af174a93a36181ae51a184d6856005ce2042f8662"><param name="Name" value="albaRefSys"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTransform.html#a32fa858474d54f330119e4eaed0c0dc9a7ffe63f75fdbbecff968d497c71ad100"><param name="Name" value="GLOBAL"></OBJECT>
   <UL>
@@ -2172,7 +2168,6 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVMEOutput.html#af5408c2a14333dfed9b5c062a69fc35c"><param name="Name" value="GetAbsPose(double &amp;x, double &amp;y, double &amp;z, double &amp;rx, double &amp;ry, double &amp;rz, albaTimeStamp t=-1) const"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVMEOutput.html#a5599d897eec325824042014839167b39"><param name="Name" value="GetAbsPose(double xyz[3], double rxyz[3], albaTimeStamp t=-1) const"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#afe605ea6a8466a3befd4d88c1dc971a9"><param name="Name" value="GetAbsPose(int tickId)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVME.html#a01ada36a18af4a34767e51ca9227b0f3"><param name="Name" value="GetAbsTimeStamps(std::vector&lt; albaTimeStamp &gt; &amp;kframes)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVMEOutput.html#ad03f2a025462f0994ee68a000e3e1138"><param name="Name" value="GetAbsTransform() const"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaWizardBlockFileExistCheck.html#afaa2ac931ee56d8f282a9a3a4aea1ff4"><param name="Name" value="GetAcceptedTypeList()"></OBJECT>
@@ -2500,8 +2495,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaLicenceManager.html#abac27ec3d85bd4d0d36600b59c52fac5"><param name="Name" value="GetCurrentMode()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVMEIterator.html#af033084389808109cf9e229dc64486ef"><param name="Name" value="GetCurrentNode()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaViewManager.html#adb8e267d653a3498cd24c00465531668"><param name="Name" value="GetCurrentRoot()"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#ae8bdc11a9182d17c66afa48903980fe6"><param name="Name" value="GetCurrentRwi()"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#ab4cb008b7e15e6147724d10a6820bc21"><param name="Name" value="GetCurrentRwi(int m)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIDynamicVP.html#a22670471c79aafb586a8176adfe815cc"><param name="Name" value="GetCurrentVisualPipe()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaCurvilinearAbscissaOnSkeletonHelper.html#a8fe026364e450abc6caaf38109d8f921"><param name="Name" value="GetCurvilinearAbscissa()"></OBJECT>
   <UL>
@@ -2514,10 +2507,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#a6210c76e8199e7976c16ef20add8cf29"><param name="Name" value="GetCurvilinearAbscissa()"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#a6210c76e8199e7976c16ef20add8cf29"><param name="Name" value="albaGizmoPath"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#adb9a347464c316257ebcfb3a26d99e42"><param name="Name" value="GetCurvilinearAbscissa()"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#adb9a347464c316257ebcfb3a26d99e42"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPolylineGraph.html#a2dab581d91d780b2f8bc74b7c81ca68e"><param name="Name" value="GetCurvilinearAbscissa()"></OBJECT>
   <UL>
@@ -2663,7 +2652,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoCrossRotateTranslate.html#a7b991662091a18c7faa3b9be4914de3e"><param name="Name" value="GetGizmoCrossTranslate()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoCrossRotateAxis.html#ada2986839077d9a5fd1fe7ddc27a9164"><param name="Name" value="GetGizmoDirection()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoSlice.html#a7263562e716024d30c97b0bd2d9571e0"><param name="Name" value="GetGizmoMovingModality()"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a56b175c1206881c02a2d5885647d5477"><param name="Name" value="GetGizmoPathCurvilinearAbscissa(int index)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaAnimate.html#a78cc3ab15a0aaa75a7b04e453ae7bee3"><param name="Name" value="GetGui()"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaAnimate.html#a78cc3ab15a0aaa75a7b04e453ae7bee3"><param name="Name" value="albaAnimate"></OBJECT>
@@ -2711,10 +2699,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoInterfaceGUI.html#a1b3b1fc5e89eaf5eff32076f2051fec2"><param name="Name" value="GetGui()"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoInterfaceGUI.html#a1b3b1fc5e89eaf5eff32076f2051fec2"><param name="Name" value="albaGizmoInterfaceGUI"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a655c8c8724338801f336de7768975319"><param name="Name" value="GetGui()"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a655c8c8724338801f336de7768975319"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoRotate.html#a335cca0dab6034fa0cb4cb535f240aaa"><param name="Name" value="GetGui()"></OBJECT>
   <UL>
@@ -3455,7 +3439,6 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVME.html#a2dc7f8f5dc7d45572ff8da038d219b15"><param name="Name" value="albaVME"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a24bc5899a46da8698a6b2fe2679a72a5"><param name="Name" value="GetOutput(int tickId)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPolylineGraph.html#a5e086d5ab740e718ff27f536e9a32c93"><param name="Name" value="GetOutputCellCorrespondingToBranch(vtkIdType branchid, vtkIdType *cellid) const"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPolylineGraph.html#a012b36200752b18bef76e5da69c1371b"><param name="Name" value="GetOutputCellCorrespondingToEdge(vtkIdType edgeid, vtkIdType *cellid, vtkIdType *index) const"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaHTMLTemplateParser.html#a3c9674f56d30fefa0f57f7f657801968"><param name="Name" value="GetOutputString()"></OBJECT>
@@ -3711,17 +3694,6 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaActor2dStackHelper.html#abc95168cdc591e2038ef2a9ed2af3f07"><param name="Name" value="GetRenderer() const"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoAutoscaleHelper.html#abc8599ac77f501975541071db84d571d"><param name="Name" value="GetRenderer()"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoAutoscaleHelper.html#abc8599ac77f501975541071db84d571d"><param name="Name" value="albaGizmoAutoscaleHelper"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a3d626411809ba29da753959860278281"><param name="Name" value="GetRenderer()"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a3d626411809ba29da753959860278281"><param name="Name" value="albaInteractionAgent"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a107a4a61b75c29a4349e26b27a1d424a"><param name="Name" value="GetRenderer()"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a107a4a61b75c29a4349e26b27a1d424a"><param name="Name" value="albaRefSys"></OBJECT>
-  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaWizardBlock.html#a6652be342f09cfae375b9e61272b9125"><param name="Name" value="GetRequiredOperation()"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaWizardBlock.html#a6652be342f09cfae375b9e61272b9125"><param name="Name" value="albaWizardBlock"></OBJECT>
@@ -3735,7 +3707,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaResultQueryAbstractHandler.html#afd4870ad39aed64bb6b74c46fb359fa2"><param name="Name" value="GetResultAsStringMatrix()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a0c5df3b1a1ee1598c92bf630232fc4aa"><param name="Name" value="GetResultMatrix()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#ad222d8efd8e0663a03f60d21dbfa787f"><param name="Name" value="GetResultMatrixConcatenation()"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a163690d4c0357bf19e0cbfe72eeede3d"><param name="Name" value="GetResultMatrixConcatenationSemantic()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#adf2fa4ca82e7231e4d989833f30a66a6"><param name="Name" value="GetResultTransform()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVME.html#a2ead2b319a68b2463dd1bf19d34bbc6d"><param name="Name" value="GetRoot()"></OBJECT>
   <UL>
@@ -3912,7 +3883,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTagArray.html#ac74432ee18fa5597f7677bd01cf4959c"><param name="Name" value="GetTagsByType(int type, std::vector&lt; albaTagItem * &gt; &amp;array)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTagArray.html#ad1507b7bef9398ac785cfb41461ae7d8"><param name="Name" value="GetTagsContainer()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTransformFrame.html#aa614f25ab09cb0d0954c207abcc8823c"><param name="Name" value="GetTargetFrame()"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a8894c12cd196dcb103f7a89ae65a146b"><param name="Name" value="GetTargetRefSys()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoInterfaceGUI.html#a731886f0bbada0140706013a5a5fca4d"><param name="Name" value="GetTestMode()"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoInterfaceGUI.html#a731886f0bbada0140706013a5a5fca4d"><param name="Name" value="albaGizmoInterfaceGUI"></OBJECT>
@@ -3932,9 +3902,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaProgressBarHelper.html#a7f5061fc497b6c0fe719f8fd7a105091"><param name="Name" value="GetTextMode()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasureTemplate.html#a2ded0a029fe0f6023ea76d76e3460f5c"><param name="Name" value="GetTexture(int index)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIHistogramWidget.html#a57f98d714bd10ea7dc3978b0477a6ec8"><param name="Name" value="GetThresholds(double *lower, double *upper)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a042e4c74cd6490426962e8f54e2ff7bd"><param name="Name" value="GetTicksDistance()"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a069efb3f45ea063e78cc8e26bfd00494"><param name="Name" value="GetTicksHeigth()"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#addeb31caa93083071f800e8acee2e85b"><param name="Name" value="GetTicksNumber()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVMEOutput.html#a0fa8082ac1df8643b1f46ed4fb60994d"><param name="Name" value="GetTimeBounds(albaTimeStamp tbounds[2]) const"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#a1c1b02d26ee851083d435b5d7ada79e1"><param name="Name" value="GetTimeBounds(albaTimeStamp tbounds[2])"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUISettingsTimeBar.html#a9088b517896300cb23a3422a518a9344"><param name="Name" value="GetTimeMultiplier()"></OBJECT>
@@ -4124,10 +4091,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIWizardPageNew.html#a806b91846c0a7b374fbdcc242e7e9e26"><param name="Name" value="GetView()"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIWizardPageNew.html#a806b91846c0a7b374fbdcc242e7e9e26"><param name="Name" value="albaGUIWizardPageNew"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a57218d7d0eef3a20d6759ca88045fc69"><param name="Name" value="GetView()"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a57218d7d0eef3a20d6759ca88045fc69"><param name="Name" value="albaInteractionAgent"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRWIBase.html#a787f12652336952cd76ae325b759fac9"><param name="Name" value="GetView()"></OBJECT>
   <UL>
@@ -4385,8 +4348,6 @@
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoTranslate.html#ad6dc65cc21da1a106abc7bf10158299c"><param name="Name" value="albaGizmoTranslate"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoROI.html#afeddf875e266589bcdbc3596188c2bb2"><param name="Name" value="Highlight(int component, bool highlight)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a76d93a061059f2a2f987a2ea22f32000"><param name="Name" value="HighlightExtremes(double col[3], double bound1, double bound2, double center, bool inside=false)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a50feecdadfa3b8ed8822910bdb133c02"><param name="Name" value="HighlightExtremes(double col[3], int bound1, int bound2, int center, bool inside=false)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUICheckListBox.html#ae62bf170176ed6c8c90d925c81576b21"><param name="Name" value="HighlightItem(int index, int rgbText[3], int rgbBack[3])"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoROI.html#aa37d9b376a7eb3dd1cc07adbc4c79cf4"><param name="Name" value="HighlightOff()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classvtkWidgetActor.html#a7aae1e676b420a7bd567548e6272ce83"><param name="Name" value="HighlightPoint(int widget, int point)"></OBJECT>
@@ -4529,7 +4490,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bca7f777b7896b9ac50f77f13c032d7f516"><param name="Name" value="ID_MEASURE_ADDED"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bca51db9d4e585ea2311f638700b9cc62d5"><param name="Name" value="ID_MEASURE_CHANGED"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bca40f4878960ffc80a5d39bdb8b7505890"><param name="Name" value="ID_MEASURE_FINISHED"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bcad70a1c3429856c8ae04488aee7046d54"><param name="Name" value="ID_MEASURE_MOVED"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bca06e749fdc77ed322f8fd435b75a2fc55"><param name="Name" value="ID_MEASURE_SELECTED"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bcaab2927f6ce7edf75ebb970e4e575318e"><param name="Name" value="ID_MEASURE_STARTED"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIWizard.html#a68152ba6404f66786528879b7c9fc562"><param name="Name" value="ID_MESSAGES"></OBJECT>
@@ -4779,7 +4739,7 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIDictionaryWidget.html#a90442dddf7007676d82e1ded85a0ee7e"><param name="Name" value="InitDictionary(std::vector&lt; wxString &gt; *strVect)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classvtkALBAAssembly.html#a38f5541d0c6c49840c780c89390395b8"><param name="Name" value="InitPathTraversal()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaProgressBarHelper.html#a36b8ad9ac17910e86e417381f5f4838e"><param name="Name" value="InitProgressBar(wxString label=&quot;&quot;, bool showBusyCursor=true)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a58af40f698aa08f0a8fbbe87f08cb72f"><param name="Name" value="InitRenderer(albaRWIBase *rwi, vtkRenderer *ren)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#ab6b5a9fb010b71853f0451559aec6d75"><param name="Name" value="InitRenderer(albaRWIBase *rwi, vtkRenderer *ren)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoSlice.html#a066d26fb8de062f2701abdec1d1206e7"><param name="Name" value="InitSnapArray(albaVME *vol, int axis)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVMEIterator.html#af4d8df7540a44389856d2a9b9b2581a9"><param name="Name" value="InitTraversal()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaUser.html#aab39d0f008f9f4be29a50705b705b7ed"><param name="Name" value="InitUserInfoHome()"></OBJECT>
@@ -4872,13 +4832,13 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classmmuTimeSet.html#a28b76a2513460087d2ce909d07e80047"><param name="Name" value="Insert(albaTimeStamp t)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPolylineGraph_1_1Branch.html#acbabdfb5be46065fe310e0e12e40c1be"><param name="Name" value="InsertEdgeId(int i, vtkIdType e)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classcodeproject_1_1sorted__vector.html#ab32b8f6009ca350a0ee6055e12cc706a"><param name="Name" value="InsertImpl_(iterator p, const value_type &amp;x)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#ab40bd646012fb78ea1da7103658f2a5a"><param name="Name" value="InsertItem(T *m)"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#ab40bd646012fb78ea1da7103658f2a5a"><param name="Name" value="albaTimeMap"></OBJECT>
-  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#ae7b4ef612e75d52492e9c64680da32dc"><param name="Name" value="InsertItem(T *m)"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#ae7b4ef612e75d52492e9c64680da32dc"><param name="Name" value="albaTimeMap"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#ab40bd646012fb78ea1da7103658f2a5a"><param name="Name" value="InsertItem(T *m)"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#ab40bd646012fb78ea1da7103658f2a5a"><param name="Name" value="albaTimeMap"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classwxFrameManager.html#adcbbcb2e7cab10026c10cb7893c06c49"><param name="Name" value="InsertPane(wxWindow *window, const wxPaneInfo &amp;pane_info, int insert_level=wxAUI_INSERT_PANE)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPolylineGraph_1_1Branch.html#a268de2f7f10b72ea451230e6fd7d7503"><param name="Name" value="InsertVertexId(int i, vtkIdType v)"></OBJECT>
@@ -5277,9 +5237,9 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaLicenceManager.html#abdcfe7ed1d0cadce12ecddff88c0147fa3ad60d2aead39139eca41f0b1f8b9df1"><param name="Name" value="LICENCE_CREATED"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaLicenceManager.html#a6498e09cbc35240d5414df759106170caa49a52fb7978ec647bee1c6b76daf647"><param name="Name" value="LICENSED_MODE"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a890afd23ce7acae538668d265dfab96a"><param name="Name" value="LINE_POINT"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#aba42542ec55442dab1dfd8c34018c115aa5a366aa600d20e98d679ee87ee561dd"><param name="Name" value="LOCAL"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#acd3446c9d05a9d66e427cd27af174a93aa5a366aa600d20e98d679ee87ee561dd"><param name="Name" value="LOCAL"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#aba42542ec55442dab1dfd8c34018c115aa5a366aa600d20e98d679ee87ee561dd"><param name="Name" value="albaRefSys"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#acd3446c9d05a9d66e427cd27af174a93aa5a366aa600d20e98d679ee87ee561dd"><param name="Name" value="albaRefSys"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTransform.html#a32fa858474d54f330119e4eaed0c0dc9aa626f3e93dc9feed5d5c66d78127292f"><param name="Name" value="LOCAL"></OBJECT>
   <UL>
@@ -5326,13 +5286,13 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaDynamicLoader.html#a5c967e25f200171c027066bbd8d24711"><param name="Name" value="LibPrefix()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaLicenceManager.html#a197c0b47b4092cf21a36200d92bc06d8"><param name="Name" value="LicenceManagerEventId"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaLightKit_1_1LightItem.html#a0b2301ab20ce53d691aea01ea7522e92"><param name="Name" value="LightItem(wxString n, int onoff, float az, float el, float inten, wxColour c, vtkLight *l)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="albaVME_8h.html#a43c67b211b8388ac1687922b86f816a7"><param name="Name" value="LinkType"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="albaVME_8h.html#a43c67b211b8388ac1687922b86f816a7"><param name="Name" value="albaVME.h"></OBJECT>
-  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="albaVME_8h.html#a1e09bc05c5df6349a74bd3b9db638a96"><param name="Name" value="LinkType"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="albaVME_8h.html#a1e09bc05c5df6349a74bd3b9db638a96"><param name="Name" value="albaVME.h"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="albaVME_8h.html#a43c67b211b8388ac1687922b86f816a7"><param name="Name" value="LinkType"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="albaVME_8h.html#a43c67b211b8388ac1687922b86f816a7"><param name="Name" value="albaVME.h"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUI.html#a81e8f2691861fa5c6fb21de774d082a0"><param name="Name" value="ListBox(int id, wxString label=&quot;&quot;, int height=60, wxString tooltip=&quot;&quot;, long lbox_style=0, int width=-1)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUI.html#ae0d982fd812f57cebfc0fa7e07a7c4e4"><param name="Name" value="ListCtrl(int id, wxString label=&quot;&quot;, int height=60, wxString tooltip=&quot;&quot;, long lbox_style=0, int width=-1)"></OBJECT>
@@ -6229,10 +6189,6 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#a4c88db9539b716b2fd116e3339d12f6f"><param name="Name" value="albaGizmoPath"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#ad0fd20e3c1d1f808ab0fe118fdf29671"><param name="Name" value="OnEvent(albaEventBase *alba_event)"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#ad0fd20e3c1d1f808ab0fe118fdf29671"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPolylineGraph.html#ab99bec2e58087425b50ecd5974edeed3"><param name="Name" value="OnEvent(albaEventBase *alba_event)"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPolylineGraph.html#ab99bec2e58087425b50ecd5974edeed3"><param name="Name" value="albaGizmoPolylineGraph"></OBJECT>
@@ -6450,10 +6406,6 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoInterface.html#a8825c008d0f7b6dccbe4929c1d9d4422"><param name="Name" value="albaGizmoInterface"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#ab1e8eeb86ae36879fff1b6d6aa58a2dd"><param name="Name" value="OnEventGizmoComponents(albaEventBase *alba_event)"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#ab1e8eeb86ae36879fff1b6d6aa58a2dd"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoROI.html#a7e4bf28b80a649adf5d2bb8c225d6fda"><param name="Name" value="OnEventGizmoComponents(albaEventBase *alba_event)"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoROI.html#a7e4bf28b80a649adf5d2bb8c225d6fda"><param name="Name" value="albaGizmoROI"></OBJECT>
@@ -6481,10 +6433,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoInterface.html#add5ef2d88ae5206f008850680955003a"><param name="Name" value="OnEventGizmoGui(albaEventBase *alba_event)"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoInterface.html#add5ef2d88ae5206f008850680955003a"><param name="Name" value="albaGizmoInterface"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#aa7cdde8c8bf489d799b3c49b66604d2b"><param name="Name" value="OnEventGizmoGui(albaEventBase *alba_event)"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#aa7cdde8c8bf489d799b3c49b66604d2b"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoRotate.html#a3ee0949d4487529b3c66eafa878ad8d8"><param name="Name" value="OnEventGizmoGui(albaEventBase *alba_event)"></OBJECT>
   <UL>
@@ -7277,9 +7225,9 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaMatrix3x3.html#ac9072318806828e8d236aacf996b5b18"><param name="Name" value="Orthogonalize()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaMatrix3x3.html#ab15409c3f24d0dc3ba8a422501c1e39c"><param name="Name" value="Orthogonalize(const double A[3][3], double B[3][3])"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#aba42542ec55442dab1dfd8c34018c115a278a7ef6a57bb01bed4a62cad6cf36e9"><param name="Name" value="PARENT"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#acd3446c9d05a9d66e427cd27af174a93a278a7ef6a57bb01bed4a62cad6cf36e9"><param name="Name" value="PARENT"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#aba42542ec55442dab1dfd8c34018c115a278a7ef6a57bb01bed4a62cad6cf36e9"><param name="Name" value="albaRefSys"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#acd3446c9d05a9d66e427cd27af174a93a278a7ef6a57bb01bed4a62cad6cf36e9"><param name="Name" value="albaRefSys"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTransform.html#a32fa858474d54f330119e4eaed0c0dc9a7a6526d4df2921df42b1ca33d09edd27"><param name="Name" value="PARENT"></OBJECT>
   <UL>
@@ -7311,9 +7259,7 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a890afd23ce7acae538668d265dfab96aad50c47052db2babe19b895654d2c1cbd"><param name="Name" value="POINT_3"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a890afd23ce7acae538668d265dfab96aa075671462cae6503d4581d5c49063e4c"><param name="Name" value="POINT_4"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIDicomSettings.html#a4bfc9db1d56b8af290944137b74ea7a3"><param name="Name" value="POSITION_EXEPTION_HANDLING"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a6b508e40104247a19ff39410d1178bfcafdcbe24a8fff6d3097ad9ba96487b1fe"><param name="Name" value="POSTMULTIPLY"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="albaTransform_8h.html#a6e06daf71f4dacc3c3072df6cb0f6075"><param name="Name" value="POST_MULTIPLY"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a6b508e40104247a19ff39410d1178bfca116d29344aa0fbaeb9ddd70eef809670"><param name="Name" value="PREMULTIPLY"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaProDBProsthesis.html#a8dff42e74e715a5f6b1c6a20e3500990add73498f9df05fe5475ac254ac6d1d52"><param name="Name" value="PRO_BOTH"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaProDBProsthesis.html#a8dff42e74e715a5f6b1c6a20e3500990a12609a8e50ba7899ed318eb4600e7e17"><param name="Name" value="PRO_LEFT"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaProDBProsthesis.html#a8dff42e74e715a5f6b1c6a20e3500990ad1369e330d0052c8252035238729f1d8"><param name="Name" value="PRO_RIGHT"></OBJECT>
@@ -7755,6 +7701,8 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaObjectFactory.html#a340435b13cd8e2388075727e06dd7ebc"><param name="Name" value="RegisterOverride(const char *classOverride, const char *overrideClassName, const char *typeName, bool enableFlag, albaCreateObjectFunction createFunction, albaReferenceCounted *args=NULL)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIDynamicVP_1_1albaPipeRegister.html#ac41cb70738380e4da9dcd2c36894b668"><param name="Name" value="RegisterPipe(albaPipe *pipe, albaView *view)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUILutSlider.html#a641b9fb3e33ba7ab1c6871b247c8de6a"><param name="Name" value="ReleaseButton()"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html#a90c4b199346c19eb34d5749c67c6735f"><param name="Name" value="ReleaseButton(int button)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRWIBase.html#a868b0c59c71302902c19055e38d1623c"><param name="Name" value="ReleaseButtons()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classvtkALBAAssembly.html#a7da5c4d36b1f2461ff51771b67533737"><param name="Name" value="ReleaseGraphicsResources(vtkWindow *)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaStorage.html#ae76234cc8413997873dc0b455c1432a5"><param name="Name" value="ReleaseTmpFile(const char *filename)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaStorage.html#a1f93bd72787114296f54b7e335944ee2"><param name="Name" value="ReleaseURL(const char *url)=0"></OBJECT>
@@ -7797,13 +7745,13 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVME.html#aeab93d6c7b53dbdb39503d1f411d075b"><param name="Name" value="RemoveAllAttributes()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVME.html#af165d1d1988256e861e521bdfcf3d298"><param name="Name" value="RemoveAllBackLinks()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVME.html#abc02f9622484349f9e23a14317ffb8ee"><param name="Name" value="RemoveAllChildren()"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#ada1a2087d0ee6c904ccd40de335d5ca7"><param name="Name" value="RemoveAllItems()"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#ada1a2087d0ee6c904ccd40de335d5ca7"><param name="Name" value="albaTimeMap"></OBJECT>
-  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#a068d63091112e2c112e3a6682b85d02d"><param name="Name" value="RemoveAllItems()"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#a068d63091112e2c112e3a6682b85d02d"><param name="Name" value="albaTimeMap"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#ada1a2087d0ee6c904ccd40de335d5ca7"><param name="Name" value="RemoveAllItems()"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#ada1a2087d0ee6c904ccd40de335d5ca7"><param name="Name" value="albaTimeMap"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVector.html#aa340f2f3f226fcf5d1e145ea3a4ef162"><param name="Name" value="RemoveAllItems()"></OBJECT>
   <UL>
@@ -7867,13 +7815,13 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#a3114e94b7d9ed1394adef586a00ac512"><param name="Name" value="RemoveItem(int idx)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIListBox.html#add0d3837886ceb43af1676a6ce98797d"><param name="Name" value="RemoveItem(long id)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIDictionaryWidget.html#ab5c77ccbcf0b2cf33a33261de4dc35bd"><param name="Name" value="RemoveItem(long itemId)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#aaf58cbde650806c317bf03bbdc577ad7"><param name="Name" value="RemoveItem(typename albaTimeMap&lt; T &gt;::TimeMap::iterator it)"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#aaf58cbde650806c317bf03bbdc577ad7"><param name="Name" value="albaTimeMap"></OBJECT>
-  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#a1aed61ba16311a47862b066c7cc9fa80"><param name="Name" value="RemoveItem(typename albaTimeMap&lt; T &gt;::TimeMap::iterator it)"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#a1aed61ba16311a47862b066c7cc9fa80"><param name="Name" value="albaTimeMap"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#aaf58cbde650806c317bf03bbdc577ad7"><param name="Name" value="RemoveItem(typename albaTimeMap&lt; T &gt;::TimeMap::iterator it)"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#aaf58cbde650806c317bf03bbdc577ad7"><param name="Name" value="albaTimeMap"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaLightKit.html#a69292c18ba38bff861ce392745c32491"><param name="Name" value="RemoveLight(int sel)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVME.html#a5c2a7b44a5ab6d7144298169a1ce14d4"><param name="Name" value="RemoveLink(const char *name)"></OBJECT>
@@ -7996,7 +7944,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRWI.html#a2f71cb0e59ff5de922d6c0170552e8bf"><param name="Name" value="ResetCameraClippingRange()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#a373348a107055a4e83ccacd23c9c8d50"><param name="Name" value="ResetClippingRange()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaAnimate.html#ad5ecfbf13dbcd6bb38bc5274263d2ba6"><param name="Name" value="ResetKit()"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#ae6e83770aa5a4e52e979caed8751e53f"><param name="Name" value="ResetLabelsVisibility()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUILutHistogramEditor.html#aa017deea7158f68230a555d063adc788"><param name="Name" value="ResetLutDialog(double gamma, double low, double high)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVMERoot.html#aed37bfdb3f0882d0226830fba9feee05"><param name="Name" value="ResetMaxItemId()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVMERoot.html#a2815cd4c75fed1fea26abff58357609b"><param name="Name" value="ResetMaxNodeId()"></OBJECT>
@@ -8107,7 +8054,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaOpManager.html#afac84131a425d69971e5d11d55cceda7"><param name="Name" value="RunOpReparentTo()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaOpManager.html#a4df0206e036f44d78072d64f6b430cd0"><param name="Name" value="RunOpShowHistory()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaOpManager.html#a4699388cdbab172f5dd28fe2c3908422"><param name="Name" value="Running()"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html#a7930922a1e595a131bcbb0fd6a8ce786"><param name="Name" value="Rwi"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoCrossTranslatePlane.html#aa4f58ce03336eaa0966359f8158735e5a9c9487450d060555efba48b074a358c3"><param name="Name" value="S0"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoCrossTranslatePlane.html#aa4f58ce03336eaa0966359f8158735e5a29766f01dcc74ab4ca5863a7681e6397"><param name="Name" value="S1"></OBJECT>
   <UL>
@@ -8234,7 +8180,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIDialogTransferFunction2D.html#a552c8759303f8f0e22c4acee649ad5e7"><param name="Name" value="SaveTransferFunction()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIImageViewer.html#a7e7b82940f94f523bb31dacd4922f0fa"><param name="Name" value="SaveVMEImage(albaVMEImage *image, wxString imageFileName, bool scale=false)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTransform.html#aefed6546b8081c960bcaacdc9ed334b7"><param name="Name" value="Scale(albaMatrix &amp;matrix, double scalex, double scaley, double scalez, int premultiply)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#ac562f3f6264d9f565fa7e6d172354706"><param name="Name" value="Scale(double *p1, double *p2, double *viewup)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTransform.html#a82dc9f851c4eaab13fe15ee94b7752d1"><param name="Name" value="Scale(double scalex, double scaley, double scalez, int premultiply)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a1fc769ab816797b20491e4e70f550afd"><param name="Name" value="ScreenToWorld(double screen[2], double world[3])"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaProsthesesDBManager.html#ae0e3ec1c3f21ad406e0e902df97c5226"><param name="Name" value="SearchProstheses(albaString producer, albaString type, albaString side)"></OBJECT>
@@ -8333,7 +8278,7 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoTranslateGUI.html#afb91e2ffd55bc2b2af58aba2c5a80930"><param name="Name" value="SendAbsPosition(albaEventBase *sourceEvent)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoScaleGUI.html#a60a446098816f48a498d648cd31755b9"><param name="Name" value="SendAbsScaling(albaEventBase *sourceEvent)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#adb052240ee4cbeb5d824411dff08ca1e"><param name="Name" value="SendPickedPointEvent(int eventId, double pos[3], vtkIdType id=0, double scalar=0, albaVME *vme=NULL)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolSegmentation.html#ab7230f07725040c0c986759f45cc5f4c"><param name="Name" value="SendPickingInformation(double pos[2], long modifier, int eventId)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolSegmentation.html#a08a1099acca49fafb625486f04ccb2bb"><param name="Name" value="SendPickingInformation(albaRWIBase *rwi, double pos[2], long modifier, int eventId)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoInterface.html#a233002d5b2f7163eb8fe7a3017af1ea1"><param name="Name" value="SendTransformMatrix(albaMatrix *matrix, int eventId, long arg)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a94c8a96ffa60021885eec93ab170f4dd"><param name="Name" value="SendTransformMatrix(const albaMatrix &amp;matrix, int mouseAction=MOUSE_ACTION_MOVE, double rotationAngle=0)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoCrossRotate.html#a0a9dbd51d8ee972acde7186f045aa2e5"><param name="Name" value="SendTransformMatrixFromGui(albaEventBase *alba_event)"></OBJECT>
@@ -8397,10 +8342,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoInterface.html#a70e9d4ad9274de8141777115c874abff"><param name="Name" value="SetAbsPose(albaMatrix *absPose)"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoInterface.html#a70e9d4ad9274de8141777115c874abff"><param name="Name" value="albaGizmoInterface"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a524ed40d1b6ccc80cefdfbc875f343b5"><param name="Name" value="SetAbsPose(albaMatrix *absPose)"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a524ed40d1b6ccc80cefdfbc875f343b5"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoRotateCircle.html#a8d8466772aad9279414635fdf573ad5c"><param name="Name" value="SetAbsPose(albaMatrix *absPose)"></OBJECT>
   <UL>
@@ -8658,7 +8599,6 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIColorWidget.html#a118d504a16cb1634208875aa9270bd2d"><param name="Name" value="albaGUIColorWidget"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#adc630f5d070de27aead67a0fad2f0d9d"><param name="Name" value="SetColor(double abscissa, double col[3])"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoBoundingBox.html#ace46f7812a56b432de69c81fe1a3887b"><param name="Name" value="SetColor(double colR, double colG, double colB)"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoBoundingBox.html#ace46f7812a56b432de69c81fe1a3887b"><param name="Name" value="albaGizmoBoundingBox"></OBJECT>
@@ -8723,10 +8663,6 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#a0902ab13adcf7686825c53b47ae9c9eb"><param name="Name" value="albaGizmoPath"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#ab71ff45ccf5d24fdf0e490ea14b42bed"><param name="Name" value="SetColor(double col[3])"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#ab71ff45ccf5d24fdf0e490ea14b42bed"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPolylineGraph.html#af9cb47e4c3b9b951c1e2778c89410bde"><param name="Name" value="SetColor(double col[3])"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPolylineGraph.html#af9cb47e4c3b9b951c1e2778c89410bde"><param name="Name" value="albaGizmoPolylineGraph"></OBJECT>
@@ -8758,7 +8694,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoCrossTranslateAxis.html#a748c82f211d57e400747357aba0ec6da"><param name="Name" value="SetColor(double cylR, double cylG, double cylB)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoCrossRotateTranslate.html#a1d0271c991f3c3a4576b3d3f716181f0"><param name="Name" value="SetColor(int component, int color)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classwxDockArt.html#a63ade786ed794277557abf6d395de536"><param name="Name" value="SetColor(int id, const wxColor &amp;color)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a7430e2e2e66c079486d4a9c07037f51b"><param name="Name" value="SetColor(int idGizmo, double col[3])"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoCrossTranslatePlane.html#ab0ca844c98ecf0f0f623cfbdc31e6131"><param name="Name" value="SetColor(int part, double colR, double colG, double colB)"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoCrossTranslatePlane.html#ab0ca844c98ecf0f0f623cfbdc31e6131"><param name="Name" value="albaGizmoCrossTranslatePlane"></OBJECT>
@@ -8849,13 +8784,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#ab598c9bbb02264e29770589a4912dc3f"><param name="Name" value="SetConstraintModalityToFree()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#ac67d6faec5069459a59eb4b5d1216257"><param name="Name" value="SetConstraintModalityToSnapVertex()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#a647d3f439f65f605e28da8ad572a8e86"><param name="Name" value="SetConstraintPolyline(albaVME *constraintPolyline)"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#a647d3f439f65f605e28da8ad572a8e86"><param name="Name" value="albaGizmoPath"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a1410fbdec60e567d3bf9a52ff25db1e7"><param name="Name" value="SetConstraintPolyline(albaVME *constraintPolyline)"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a1410fbdec60e567d3bf9a52ff25db1e7"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaCurvilinearAbscissaOnSkeletonHelper.html#a5edcd69d1ccad4cde1758bad735cd350"><param name="Name" value="SetConstraintPolylineGraph(albaVMEPolylineGraph *constraintPolylineGraph)"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaCurvilinearAbscissaOnSkeletonHelper.html#a5edcd69d1ccad4cde1758bad735cd350"><param name="Name" value="albaCurvilinearAbscissaOnSkeletonHelper"></OBJECT>
@@ -8886,19 +8814,11 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoScaleIsotropic.html#a47f012551c708f3cc10552b8b2dcaa21"><param name="Name" value="albaGizmoScaleIsotropic"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a084f8049ec1671ec07b725c5ad437eca"><param name="Name" value="SetCurrPlane(int plane)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a057a44c88a845398ca9c3f13dd551cb9"><param name="Name" value="SetCurrentCamera(vtkCamera *camera)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classvtkWidgetActor.html#a8636f3e84f1585c4a8180f84abb95137"><param name="Name" value="SetCurrentPosition(double value, double gradient)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaAnimate.html#af6fb7d3c0b14281e41eafa1ac87cc999"><param name="Name" value="SetCurrentSelection(int pos)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaCursor.html#a13e7b2356e081c851cf7edc8a469e785"><param name="Name" value="SetCursor(wxWindow *window, const int cursor)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#a964554a296e2cc27fddf71020f920a31"><param name="Name" value="SetCurvilinearAbscissa(double s)"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#a964554a296e2cc27fddf71020f920a31"><param name="Name" value="albaGizmoPath"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#afbca70c786a738f3cfc10272efd504f6"><param name="Name" value="SetCurvilinearAbscissa(double s)"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#afbca70c786a738f3cfc10272efd504f6"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaCurvilinearAbscissaOnSkeletonHelper.html#aa2c57df8f564915ff705fc35cecf12b3"><param name="Name" value="SetCurvilinearAbscissa(vtkIdType branchId, double s)"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaCurvilinearAbscissaOnSkeletonHelper.html#aa2c57df8f564915ff705fc35cecf12b3"><param name="Name" value="albaCurvilinearAbscissaOnSkeletonHelper"></OBJECT>
@@ -9041,7 +8961,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIDynamicVP.html#a7695aedf1fcdfcb66928ccab68244203"><param name="Name" value="SetGUIStyle(long newtyle)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoCrossRotateAxis.html#a0ff645ef7771e026280f4cf9513215fc"><param name="Name" value="SetGizmoDirection(int direction)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoSlice.html#a5ca2efdb47ad5fa7f0e200347cc2940c"><param name="Name" value="SetGizmoEnableMoving(bool enable)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#afbe68aee908f580c236df25fe5867f47"><param name="Name" value="SetGizmoLabelsVisibility(bool value)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoInteractionDebugger.html#a19b16f756b8b8bb54996271d1e0abdd0"><param name="Name" value="SetGizmoLength(double lineLength)"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoInteractionDebugger.html#a19b16f756b8b8bb54996271d1e0abdd0"><param name="Name" value="albaGizmoInteractionDebugger"></OBJECT>
@@ -9136,10 +9055,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#a01ad150069622103be909006ecea262d"><param name="Name" value="SetInput(albaVME *vme)"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#a01ad150069622103be909006ecea262d"><param name="Name" value="albaGizmoPath"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a458bd7c8e5d7ad0e7219bc4bbf7a20c9"><param name="Name" value="SetInput(albaVME *vme)"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a458bd7c8e5d7ad0e7219bc4bbf7a20c9"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPolylineGraph.html#a77f71eba055b7e21ac76c35efffbb67b"><param name="Name" value="SetInput(albaVME *vme)"></OBJECT>
   <UL>
@@ -10007,31 +9922,21 @@
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoTranslate.html#a2f2d672e4aa6092d7e2514023e57c263"><param name="Name" value="albaGizmoTranslate"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoAutoscaleHelper.html#a8fe2d93a4f646e65811261e7489f24ab"><param name="Name" value="SetRenderer(vtkRenderer *ren)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#afbb37f2ff16f50c964e41e47859f6075"><param name="Name" value="SetRenderer(vtkRenderer *renderer)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaActor2dStackHelper.html#aeefbee060e86479eaf76a0c62f64d7c4"><param name="Name" value="SetRenderer(vtkRenderer *val)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a7288f1b122d24697f750c73e8139a9bb"><param name="Name" value="SetRendererAndView(vtkRenderer *ren, albaView *view) override"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorRotateTranslate.html#a97a38aa71abbdc35fe685ee1dc4ed7bd"><param name="Name" value="SetRendererAndView(vtkRenderer *ren, albaView *view)"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorRotateTranslate.html#a97a38aa71abbdc35fe685ee1dc4ed7bd"><param name="Name" value="albaBehaviorRotateTranslate"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoAutoscaleHelper.html#a8fe2d93a4f646e65811261e7489f24ab"><param name="Name" value="albaGizmoAutoscaleHelper"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#ad91737e1ec1d7e94464bd003e6bc1ca9"><param name="Name" value="SetRendererAndView(vtkRenderer *ren, albaView *view)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a44f6890c1f9e4250885bd20dfbc5adf0"><param name="Name" value="SetRenderer(vtkRenderer *ren)"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#ad91737e1ec1d7e94464bd003e6bc1ca9"><param name="Name" value="albaBehaviorTransform"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a44f6890c1f9e4250885bd20dfbc5adf0"><param name="Name" value="albaTool2DMeasure"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a317acbd800078ca95bf8386bad737f79"><param name="Name" value="SetRendererAndView(vtkRenderer *ren, albaView *view)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolDICOMImporter.html#aea71dcbeee14ba725b21ab4b756729f2"><param name="Name" value="SetRenderer(vtkRenderer *ren)"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a317acbd800078ca95bf8386bad737f79"><param name="Name" value="albaInteractionAgent"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolDICOMImporter.html#a7ef1c41e60a9ee698c197a60c231a419"><param name="Name" value="SetRendererAndView(vtkRenderer *ren, albaView *view)"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolDICOMImporter.html#a7ef1c41e60a9ee698c197a60c231a419"><param name="Name" value="albaToolDICOMImporter"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolDICOMImporter.html#aea71dcbeee14ba725b21ab4b756729f2"><param name="Name" value="albaToolDICOMImporter"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaWizardBlockOperation.html#a74c4a996107a8380185e33a9ab5cefdc"><param name="Name" value="SetRequiredOperation(const char *name)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaWizardBlockOperation.html#a5aa5e427db632d515de07f2683083c7c"><param name="Name" value="SetRequiredView(const char *View)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a2a09d825c83302ddfcdc4c6d76783575"><param name="Name" value="SetResultMatrix(albaMatrix *result)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#adcbb60986701ac13fa8206921cd74c8d"><param name="Name" value="SetResultMatrixConcatenation(bool active)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#af91c7da6d7967188ee351fa6a76a8f0c"><param name="Name" value="SetResultMatrixConcatenationSemanticToPostMultiply()"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#ab724aa114fe0f879eacd5e44f7eb61cb"><param name="Name" value="SetResultMatrixConcatenationSemanticToPreMultiply()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a769d66db74576e9ef5da47d5561a22e4"><param name="Name" value="SetResultTransform(albaTransform *result)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVMEStorage.html#af05bf74902edeb7779a6e2efd6d1ef25"><param name="Name" value="SetRoot(albaVMERoot *root)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVMEIterator.html#ab288fb8d8b2ab47b6c688143217b29c1"><param name="Name" value="SetRootNode(albaVME *root)"></OBJECT>
@@ -10124,8 +10029,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTagArray.html#ab265c52ef05c54b4689b3e9a7a0d8604"><param name="Name" value="SetTag(const char *name, double value)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTransformFrame.html#a83cf5781041b6f0a064a3267e2cfb5d6"><param name="Name" value="SetTargetFrame(albaMatrix *frame)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTransformFrame.html#a88b68917bf3201357a2e679c2f50dd2f"><param name="Name" value="SetTargetFrame(albaTransformBase *frame)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a485b2210880d5056636fcc21f089d848"><param name="Name" value="SetTargetRefSys(albaRefSys &amp;ref_sys)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#ae6e527b6bf06358e4b0286cea59b2ccd"><param name="Name" value="SetTargetRefSys(albaRefSys *ref_sys)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaHTMLTemplateParser.html#ab1dedcf02b382083ab77b2511b291c25"><param name="Name" value="SetTemplateFromFile(wxString filename)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaHTMLTemplateParser.html#a7d1a5c26f9e5d6d85a248db7c100a529"><param name="Name" value="SetTemplateFromString(wxString templateString)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classmmuDOMTreeErrorReporter.html#a42e6f396fa9a619fba39ac967c0b95c7"><param name="Name" value="SetTestMode(bool enable)"></OBJECT>
@@ -10148,8 +10051,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasureTemplate.html#aaff844d838633c257cda93f53ff263e3"><param name="Name" value="SetTexture(vtkImageData *imageData)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasureTemplate.html#a21f9e8d75e5ab43361b52d78e49dc9d7"><param name="Name" value="SetTextureColor(double r, double g, double b)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasureTemplate.html#a877771d7cf5a5a76bc662078bc0769c4"><param name="Name" value="SetTextureOpacity(double opacity)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a9b6d8feca023e03a47ef56c43fed519a"><param name="Name" value="SetTicksDistance(double distance)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a1f684b02f415e729efc2ebfab382297b"><param name="Name" value="SetTicksHeigth(double height)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUISettingsTimeBar.html#a69568d7903047c29eb680e00230f9b6e"><param name="Name" value="SetTimeBounds(double min, double max)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUISettingsTimeBar.html#a812c6b8697981c4951bc267217f6aab3"><param name="Name" value="SetTimeMultiplier(double tmult=1.0)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUISettingsTimeBar.html#ae3a87af02b8874c3576e1058aa700f8e"><param name="Name" value="SetTimeScale(double tscale=1000.0)"></OBJECT>
@@ -10219,7 +10120,7 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a72d5948f813e076e24f50adfff602538"><param name="Name" value="SetTypeToGlobal()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a17e75ce8ca3e120b96c0ce6c56f3d082"><param name="Name" value="SetTypeToLocal(albaVME *vme=NULL)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a83721fc8116628a123324e87ed504904"><param name="Name" value="SetTypeToParent(albaVME *vme)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a6605474d6185874a9a2c6b3dc9f7bee3"><param name="Name" value="SetTypeToView(vtkRenderer *renderer=NULL)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a7f6a89bab3cd1147c637117ed51bbd24"><param name="Name" value="SetTypeToView()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaStorage.html#a99f3addddcf6050ba08accc02fd2ffda"><param name="Name" value="SetURL(const char *name)"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaStorage.html#a99f3addddcf6050ba08accc02fd2ffda"><param name="Name" value="albaStorage"></OBJECT>
@@ -10487,10 +10388,6 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#a4bce0992c4869642b0af2bdc191e8112"><param name="Name" value="albaGizmoPath"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#aed451833543c1ea91179ecacbf0da055"><param name="Name" value="Show(bool show)"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#aed451833543c1ea91179ecacbf0da055"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPolylineGraph.html#a3228e48f1d426c387cb31e600372c614"><param name="Name" value="Show(bool show)"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPolylineGraph.html#a3228e48f1d426c387cb31e600372c614"><param name="Name" value="albaGizmoPolylineGraph"></OBJECT>
@@ -10716,11 +10613,11 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPolylineGraph.html#a66a7901c90162cc75e9bba96e4ffc535"><param name="Name" value="SplitBranchAtEdge(vtkIdType b, vtkIdType e)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPolylineGraph.html#a31b5f03a3e656a41fc3bbd37d4d255e5"><param name="Name" value="SplitBranchAtVertex(vtkIdType b, vtkIdType v)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRWIBase.html#a01b7ca5d885b07732ae8c9979ba5236f"><param name="Name" value="Start()"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#a84c2c92162edd6dfa71a4c3a8eaef64b"><param name="Name" value="Start(albaRWIBase *rwi, vtkRenderer *ren, double pos[2], int motion)"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#a760872742902e8dad34ca1bf598c1f66"><param name="Name" value="Start(albaRWIBase *rwi, vtkRenderer *ren, double pos[2], int motion, int button)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#ad9a2d09c7ae4734758331f9bb87471d5"><param name="Name" value="StartTransform(int button, albaRWIBase *rwi, vtkRenderer *ren, double pos[2])"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaString.html#a38fbe97e37c907fc7c1aa2d93f772fca"><param name="Name" value="StartsWith(const char *str) const"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaString.html#a4f9dc4594508bfc85fcb21af67762948"><param name="Name" value="StartsWith(const char *str1, const char *str2)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#ace05b1c0204a646d8c0823273c0c5a80"><param name="Name" value="Stop()"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#a69cdb779da437771059512afc34bb1ba"><param name="Name" value="Stop(int button)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaOpManager.html#a6238ae83f9c580487a0afae3a6b35c70"><param name="Name" value="StopCurrentOperation()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#aadacc8c3c8dc68c7552342eeab9c61c7"><param name="Name" value="StopTransform(int button)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaStorage.html#a827ab2af9d59e6e5d1085cda9959603a"><param name="Name" value="Store()"></OBJECT>
@@ -10911,7 +10808,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classwxPaneInfo.html#a085964c112885a275a1993d66ef23e9a"><param name="Name" value="TopDockable(bool b=true)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html#a0356c26f371608d70b12d6514f94bb7e"><param name="Name" value="TraceCurrentHandler()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html#a69b77f3b1f4cfd4017535b3c3655a1da"><param name="Name" value="TraceHandler(const char *handler, albaObject *obj=NULL)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorProsthesis.html#af47163d97cff7766413eb86473370481"><param name="Name" value="TrackballRoll() override"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a90ece4dba509eb2145fd030167c4a372"><param name="Name" value="TrackballRoll()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorProsthesis.html#aa152748ab180fc9713f667039edae139"><param name="Name" value="TrackballRotate() override"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a9ed953582e29d5bc3014600b795b3309"><param name="Name" value="TrackballRotate()"></OBJECT>
@@ -11282,9 +11178,9 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="albaGUICrossSplitter_8h.html#a86fd38c86c6ecd9b98bfa7887fd39e3ea2688c6a734c9dffc9f446f54878bae46"><param name="Name" value="VA_TWO_VERT"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="sorted__vector_8h.html#a383c70585ff0887bdd6914eb5b9c9a0a"><param name="Name" value="VERSION_SORTED_VECTOR_"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasureDistance.html#a0a36fe767fee38c7b6b90676e3e1bad7a340af2bf4c51baf918b241f6a71959cc"><param name="Name" value="VERTICAL_CONSTRAINT"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#aba42542ec55442dab1dfd8c34018c115a8d66d3b50c051b75368d9a8230c5c377"><param name="Name" value="VIEW"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#acd3446c9d05a9d66e427cd27af174a93a8d66d3b50c051b75368d9a8230c5c377"><param name="Name" value="VIEW"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#aba42542ec55442dab1dfd8c34018c115a8d66d3b50c051b75368d9a8230c5c377"><param name="Name" value="albaRefSys"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#acd3446c9d05a9d66e427cd27af174a93a8d66d3b50c051b75368d9a8230c5c377"><param name="Name" value="albaRefSys"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTransform.html#a32fa858474d54f330119e4eaed0c0dc9a91c999bb5201ae80fa2650ba4157f51a"><param name="Name" value="VIEW"></OBJECT>
   <UL>
@@ -12227,7 +12123,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaView.html#ace54130a98ca1310e0d8c1d16acb7b9e"><param name="Name" value="albaAbstractTypeMacro(albaView, albaObject)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="albaDefines_8h.html#ab226561188f3feb8112636f085b3151f"><param name="Name" value="albaAbstractTypeMacro(thisClass, superclass)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaActor2dStackHelper.html"><param name="Name" value="albaActor2dStackHelper"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaActor2dStackHelper.html#a70beb18a0357a20a099324ca51608a92"><param name="Name" value="albaActor2dStackHelper()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaActor2dStackHelper.html#ad1e8ebce645e24e9e39c4249a3eca95a"><param name="Name" value="albaActor2dStackHelper(vtkPolyDataAlgorithm *source, vtkRenderer *renderer)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaActor2dStackHelper.html"><param name="Name" value="albaActor2dStackHelper"></OBJECT>
   <UL>
@@ -12255,15 +12150,7 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaActor2dStackHelper.html"><param name="Name" value="albaActor2dStackHelper"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaActor2dStackHelper.html#aeefbee060e86479eaf76a0c62f64d7c4"><param name="Name" value="SetRenderer(vtkRenderer *val)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaActor2dStackHelper.html"><param name="Name" value="albaActor2dStackHelper"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaActor2dStackHelper.html#a18e73a42506382281450b459c860f23d"><param name="Name" value="SetVisibility(bool show)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaActor2dStackHelper.html"><param name="Name" value="albaActor2dStackHelper"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaActor2dStackHelper.html#a70beb18a0357a20a099324ca51608a92"><param name="Name" value="albaActor2dStackHelper()"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaActor2dStackHelper.html"><param name="Name" value="albaActor2dStackHelper"></OBJECT>
   <UL>
@@ -13447,10 +13334,6 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorProsthesis.html"><param name="Name" value="albaBehaviorProsthesis"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorProsthesis.html#af47163d97cff7766413eb86473370481"><param name="Name" value="TrackballRoll() override"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorProsthesis.html"><param name="Name" value="albaBehaviorProsthesis"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorProsthesis.html#aa152748ab180fc9713f667039edae139"><param name="Name" value="TrackballRotate() override"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorProsthesis.html"><param name="Name" value="albaBehaviorProsthesis"></OBJECT>
@@ -13494,10 +13377,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorRotateTranslate.html"><param name="Name" value="albaBehaviorRotateTranslate"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorRotateTranslate.html#a32a50428f245b3c8d8e9e5ef69bed1d2"><param name="Name" value="SetRefSysVME(albaVME *refSysVME)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorRotateTranslate.html"><param name="Name" value="albaBehaviorRotateTranslate"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorRotateTranslate.html#a97a38aa71abbdc35fe685ee1dc4ed7bd"><param name="Name" value="SetRendererAndView(vtkRenderer *ren, albaView *view)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorRotateTranslate.html"><param name="Name" value="albaBehaviorRotateTranslate"></OBJECT>
   <UL>
@@ -13595,10 +13474,6 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a163690d4c0357bf19e0cbfe72eeede3d"><param name="Name" value="GetResultMatrixConcatenationSemantic()"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#adf2fa4ca82e7231e4d989833f30a66a6"><param name="Name" value="GetResultTransform()"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
@@ -13620,10 +13495,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a7a46a2b9d2e433177b81ba753714de65"><param name="Name" value="GetSurfaceSnap()"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a8894c12cd196dcb103f7a89ae65a146b"><param name="Name" value="GetTargetRefSys()"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
   <UL>
@@ -13699,14 +13570,6 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a6b508e40104247a19ff39410d1178bfcafdcbe24a8fff6d3097ad9ba96487b1fe"><param name="Name" value="POSTMULTIPLY"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a6b508e40104247a19ff39410d1178bfca116d29344aa0fbaeb9ddd70eef809670"><param name="Name" value="PREMULTIPLY"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a5e6a51b2ebacc4e46c71ebd3976a2c6e"><param name="Name" value="PickUnderVME(double pickedPos[3], albaVME *&amp;pickedVme)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
@@ -13727,10 +13590,6 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#ac562f3f6264d9f565fa7e6d172354706"><param name="Name" value="Scale(double *p1, double *p2, double *viewup)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a94c8a96ffa60021885eec93ab170f4dd"><param name="Name" value="SendTransformMatrix(const albaMatrix &amp;matrix, int mouseAction=MOUSE_ACTION_MOVE, double rotationAngle=0)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
@@ -13747,23 +13606,11 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#ad91737e1ec1d7e94464bd003e6bc1ca9"><param name="Name" value="SetRendererAndView(vtkRenderer *ren, albaView *view)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a2a09d825c83302ddfcdc4c6d76783575"><param name="Name" value="SetResultMatrix(albaMatrix *result)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#adcbb60986701ac13fa8206921cd74c8d"><param name="Name" value="SetResultMatrixConcatenation(bool active)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#af91c7da6d7967188ee351fa6a76a8f0c"><param name="Name" value="SetResultMatrixConcatenationSemanticToPostMultiply()"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#ab724aa114fe0f879eacd5e44f7eb61cb"><param name="Name" value="SetResultMatrixConcatenationSemanticToPreMultiply()"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
   <UL>
@@ -13776,14 +13623,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#aff3a105d0316be9129e34b79a4eb06e7"><param name="Name" value="SetSurfaceSnap(bool flag)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a485b2210880d5056636fcc21f089d848"><param name="Name" value="SetTargetRefSys(albaRefSys &amp;ref_sys)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#ae6e527b6bf06358e4b0286cea59b2ccd"><param name="Name" value="SetTargetRefSys(albaRefSys *ref_sys)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
   <UL>
@@ -13891,11 +13730,11 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a1ffabb3ba191ce640979ca8b7a9130e6"><param name="Name" value="m_ResultMatrix"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a2d8c684354fe2d7288d0bc32918e87d6"><param name="Name" value="m_Renderer"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#ac308fc1cf3f967fae23d4ca9809f7f5e"><param name="Name" value="m_ResultMatrixConcatenationSemantic"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a1ffabb3ba191ce640979ca8b7a9130e6"><param name="Name" value="m_ResultMatrix"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
   <UL>
@@ -13923,10 +13762,6 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a665f32cadc7554d67a093ea897e530bc"><param name="Name" value="m_TargetRefSys"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a14f5f262f5e062f0618130e83af02d10"><param name="Name" value="m_TransformButton"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
@@ -13936,6 +13771,10 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a4e2ae438b9cdb97fe7d885429bf75aa2"><param name="Name" value="m_TranslationFlag"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a052025ba9dd0307eafc2bddce9931605"><param name="Name" value="m_View"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html"><param name="Name" value="albaBehaviorTransform"></OBJECT>
   <UL>
@@ -26987,156 +26826,6 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#aae3ed5bb34b4dcc25c47112e29e8c640"><param name="Name" value="~albaGizmoPath()"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#ae682e1b2139069c1095d2d4f77720724"><param name="Name" value="albaGizmoPathRuler(albaVME *input, albaObserver *listener=NULL, int ticksNumber=1, int originTickId=0, double ticksHeigth=50, double ticksDistance=20, bool enableShorterTicks=true)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#aebb820cade8d4fc5fa05a04983c3ab6c"><param name="Name" value="BuildGizmos()"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#af005a852c75e750cc1edd1c1a8599029"><param name="Name" value="CustomIndexLabelVisibility(int index, int flag)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a28a6b6ca0038ea68cf737ecfc8f1758d"><param name="Name" value="DestroyGizmos()"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#afe605ea6a8466a3befd4d88c1dc971a9"><param name="Name" value="GetAbsPose(int tickId)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#adb9a347464c316257ebcfb3a26d99e42"><param name="Name" value="GetCurvilinearAbscissa()"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a56b175c1206881c02a2d5885647d5477"><param name="Name" value="GetGizmoPathCurvilinearAbscissa(int index)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a655c8c8724338801f336de7768975319"><param name="Name" value="GetGui()"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a24bc5899a46da8698a6b2fe2679a72a5"><param name="Name" value="GetOutput(int tickId)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a042e4c74cd6490426962e8f54e2ff7bd"><param name="Name" value="GetTicksDistance()"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a069efb3f45ea063e78cc8e26bfd00494"><param name="Name" value="GetTicksHeigth()"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#addeb31caa93083071f800e8acee2e85b"><param name="Name" value="GetTicksNumber()"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a76d93a061059f2a2f987a2ea22f32000"><param name="Name" value="HighlightExtremes(double col[3], double bound1, double bound2, double center, bool inside=false)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a50feecdadfa3b8ed8822910bdb133c02"><param name="Name" value="HighlightExtremes(double col[3], int bound1, int bound2, int center, bool inside=false)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#ad0fd20e3c1d1f808ab0fe118fdf29671"><param name="Name" value="OnEvent(albaEventBase *alba_event)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#ab1e8eeb86ae36879fff1b6d6aa58a2dd"><param name="Name" value="OnEventGizmoComponents(albaEventBase *alba_event)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#aa7cdde8c8bf489d799b3c49b66604d2b"><param name="Name" value="OnEventGizmoGui(albaEventBase *alba_event)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#ae6e83770aa5a4e52e979caed8751e53f"><param name="Name" value="ResetLabelsVisibility()"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a524ed40d1b6ccc80cefdfbc875f343b5"><param name="Name" value="SetAbsPose(albaMatrix *absPose)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#adc630f5d070de27aead67a0fad2f0d9d"><param name="Name" value="SetColor(double abscissa, double col[3])"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#ab71ff45ccf5d24fdf0e490ea14b42bed"><param name="Name" value="SetColor(double col[3])"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a7430e2e2e66c079486d4a9c07037f51b"><param name="Name" value="SetColor(int idGizmo, double col[3])"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a1410fbdec60e567d3bf9a52ff25db1e7"><param name="Name" value="SetConstraintPolyline(albaVME *constraintPolyline)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#afbca70c786a738f3cfc10272efd504f6"><param name="Name" value="SetCurvilinearAbscissa(double s)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#afbe68aee908f580c236df25fe5867f47"><param name="Name" value="SetGizmoLabelsVisibility(bool value)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a458bd7c8e5d7ad0e7219bc4bbf7a20c9"><param name="Name" value="SetInput(albaVME *vme)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a9b6d8feca023e03a47ef56c43fed519a"><param name="Name" value="SetTicksDistance(double distance)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a1f684b02f415e729efc2ebfab382297b"><param name="Name" value="SetTicksHeigth(double height)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#aed451833543c1ea91179ecacbf0da055"><param name="Name" value="Show(bool show)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#ae682e1b2139069c1095d2d4f77720724"><param name="Name" value="albaGizmoPathRuler(albaVME *input, albaObserver *listener=NULL, int ticksNumber=1, int originTickId=0, double ticksHeigth=50, double ticksDistance=20, bool enableShorterTicks=true)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a86e73fa10d10602dd709f621a3ac6f41"><param name="Name" value="m_CurvilinearAbscissa"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a6602bbb816b8ff3a0f82a83aa092816b"><param name="Name" value="m_EnableShorterTicks"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a4199ff04cd025e57763404caa5439cc0"><param name="Name" value="m_GizmoPathVector"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#ab0b580267c9b1572827729105633e3aa"><param name="Name" value="m_OriginTickID"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#af484857ce2e6a5f15fc38ab1dc0ae677"><param name="Name" value="m_TicksDistance"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#acaaf0b00f92cfaf6712e3a7f8d3d157d"><param name="Name" value="m_TicksHeigth"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#af3d278cb632d4c4668760a9ec92aa186"><param name="Name" value="m_TicksNumber"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a7d146d55d273371a3c254e53f065ab9e"><param name="Name" value="~albaGizmoPathRuler()"></OBJECT>
-  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPolylineGraph.html"><param name="Name" value="albaGizmoPolylineGraph"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPolylineGraph.html#ab1bba3c4343b1490338d5ca8002f5264"><param name="Name" value="albaGizmoPolylineGraph(albaVME *inputVme, albaObserver *Listener=NULL, const char *name=&quot;GizmoPath&quot;, bool showOnlyDirectionAxis=false, bool testMode=false)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPolylineGraph.html"><param name="Name" value="albaGizmoPolylineGraph"></OBJECT>
@@ -29719,11 +29408,11 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a47765150c544eb02ceaba1cbc3e5f39d"><param name="Name" value="albaInteractionAgent()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html"><param name="Name" value="albaInteractionAgent"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a0ad1a6467a9e0dd57792e7df614b53e1"><param name="Name" value="ComputeDisplayToWorld(double x, double y, double z, double worldPt[4])"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a4d7e647f58d9d65e64761962d12b0b1a"><param name="Name" value="ComputeDisplayToWorld(vtkRenderer *ren, double x, double y, double z, double worldPt[4])"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html"><param name="Name" value="albaInteractionAgent"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#adcf76abc009661ebe2d6f16b74b7db9d"><param name="Name" value="ComputeWorldToDisplay(double x, double y, double z, double displayPt[3])"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a27de59eea20d9564aea68a9d5b5c1601"><param name="Name" value="ComputeWorldToDisplay(vtkRenderer *ren, double x, double y, double z, double displayPt[3])"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html"><param name="Name" value="albaInteractionAgent"></OBJECT>
   <UL>
@@ -29735,15 +29424,7 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html"><param name="Name" value="albaInteractionAgent"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a3d626411809ba29da753959860278281"><param name="Name" value="GetRenderer()"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html"><param name="Name" value="albaInteractionAgent"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#ab781547a6be9710333f502353254f664"><param name="Name" value="GetShiftDown()"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html"><param name="Name" value="albaInteractionAgent"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a57218d7d0eef3a20d6759ca88045fc69"><param name="Name" value="GetView()"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html"><param name="Name" value="albaInteractionAgent"></OBJECT>
   <UL>
@@ -29752,10 +29433,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html"><param name="Name" value="albaInteractionAgent"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a2cb860248659972e6c43ab8d4b14d22c"><param name="Name" value="SetModifierKeys(bool ctrlDown, bool altDown, bool shiftDown)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html"><param name="Name" value="albaInteractionAgent"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a317acbd800078ca95bf8386bad737f79"><param name="Name" value="SetRendererAndView(vtkRenderer *ren, albaView *view)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html"><param name="Name" value="albaInteractionAgent"></OBJECT>
   <UL>
@@ -29775,15 +29452,7 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html"><param name="Name" value="albaInteractionAgent"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a871e51f0850094b60dfab3e7c5b563b3"><param name="Name" value="m_Renderer"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html"><param name="Name" value="albaInteractionAgent"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a2fc327da7f16fc605fec3610fbc031ec"><param name="Name" value="m_ShiftDown"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html"><param name="Name" value="albaInteractionAgent"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a7bb6bbd1c0c6461b5eb7bdf22fafbd53"><param name="Name" value="m_View"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html"><param name="Name" value="albaInteractionAgent"></OBJECT>
   <UL>
@@ -34152,10 +33821,6 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html"><param name="Name" value="albaPositionalEventRouter"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html#a7ab165a650e8f03a80c6af0154c7011c"><param name="Name" value="EndInteraction(int button)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html"><param name="Name" value="albaPositionalEventRouter"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html#a239accb3d433c10c6c48f1385275bf0f"><param name="Name" value="GetCameraTool()"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html"><param name="Name" value="albaPositionalEventRouter"></OBJECT>
@@ -34232,6 +33897,10 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html"><param name="Name" value="albaPositionalEventRouter"></OBJECT>
   <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html#a90c4b199346c19eb34d5749c67c6735f"><param name="Name" value="ReleaseButton(int button)"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html"><param name="Name" value="albaPositionalEventRouter"></OBJECT>
+  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html#a326c6163467f70c1318226633b4fc004"><param name="Name" value="SetEventTracing(bool enable)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html"><param name="Name" value="albaPositionalEventRouter"></OBJECT>
@@ -34268,7 +33937,7 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html"><param name="Name" value="albaPositionalEventRouter"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html#acb2dcc73768bed80e8364c04ccf14c90"><param name="Name" value="m_Button"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html#ad3d46113b28763fb9b1f8aa4753f1da2"><param name="Name" value="m_ButtonsDown"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html"><param name="Name" value="albaPositionalEventRouter"></OBJECT>
   <UL>
@@ -35555,6 +35224,10 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRWIBase.html"><param name="Name" value="albaRWIBase"></OBJECT>
   <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRWIBase.html#a868b0c59c71302902c19055e38d1623c"><param name="Name" value="ReleaseButtons()"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRWIBase.html"><param name="Name" value="albaRWIBase"></OBJECT>
+  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRWIBase.html#aaa9534b1e6f0ad6a8adb0153c570dfdd"><param name="Name" value="SaveAllImages(albaString filename, albaViewCompound *v)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRWIBase.html"><param name="Name" value="albaRWIBase"></OBJECT>
@@ -35704,10 +35377,9 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#ad122f3741e3226afeada3c93d71276e8"><param name="Name" value="albaRefSys(const albaRefSys &amp;source)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a605fbbfe320cf783db482963248cff91"><param name="Name" value="albaRefSys(int type)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a9d3d5c58538e8bcb7a0cf1c43814761e"><param name="Name" value="albaRefSys(vtkMatrix4x4 *matrix)"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#af92e14ee3e5c4167d5f418f35d315d02"><param name="Name" value="albaRefSys(vtkRenderer *ren)"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#aba42542ec55442dab1dfd8c34018c115acc851c021abbcf24ff1804ed92d24397"><param name="Name" value="CUSTOM"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#acd3446c9d05a9d66e427cd27af174a93acc851c021abbcf24ff1804ed92d24397"><param name="Name" value="CUSTOM"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
   <UL>
@@ -35715,15 +35387,11 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#aba42542ec55442dab1dfd8c34018c115a36181ae51a184d6856005ce2042f8662"><param name="Name" value="GLOBAL"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#acd3446c9d05a9d66e427cd27af174a93a36181ae51a184d6856005ce2042f8662"><param name="Name" value="GLOBAL"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a2b2de42530fba070b9662befad2f2674"><param name="Name" value="GetMatrix()"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a107a4a61b75c29a4349e26b27a1d424a"><param name="Name" value="GetRenderer()"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
   <UL>
@@ -35743,11 +35411,11 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#aba42542ec55442dab1dfd8c34018c115aa5a366aa600d20e98d679ee87ee561dd"><param name="Name" value="LOCAL"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#acd3446c9d05a9d66e427cd27af174a93aa5a366aa600d20e98d679ee87ee561dd"><param name="Name" value="LOCAL"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#aba42542ec55442dab1dfd8c34018c115a278a7ef6a57bb01bed4a62cad6cf36e9"><param name="Name" value="PARENT"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#acd3446c9d05a9d66e427cd27af174a93a278a7ef6a57bb01bed4a62cad6cf36e9"><param name="Name" value="PARENT"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
   <UL>
@@ -35764,10 +35432,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a91602d3e28f46bab3026d63a88ff213e"><param name="Name" value="SetMatrix(vtkMatrix4x4 *matrix)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#afbb37f2ff16f50c964e41e47859f6075"><param name="Name" value="SetRenderer(vtkRenderer *renderer)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
   <UL>
@@ -35803,7 +35467,7 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a6605474d6185874a9a2c6b3dc9f7bee3"><param name="Name" value="SetTypeToView(vtkRenderer *renderer=NULL)"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a7f6a89bab3cd1147c637117ed51bbd24"><param name="Name" value="SetTypeToView()"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
   <UL>
@@ -35811,7 +35475,7 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#aba42542ec55442dab1dfd8c34018c115a8d66d3b50c051b75368d9a8230c5c377"><param name="Name" value="VIEW"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#acd3446c9d05a9d66e427cd27af174a93a8d66d3b50c051b75368d9a8230c5c377"><param name="Name" value="VIEW"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
   <UL>
@@ -35835,15 +35499,7 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#af92e14ee3e5c4167d5f418f35d315d02"><param name="Name" value="albaRefSys(vtkRenderer *ren)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#aa583816ef8df3153d0aab2bc7b08f0ef"><param name="Name" value="m_Identity"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a9c9ad9ac3e6c4383d80f1be0005d8815"><param name="Name" value="m_Renderer"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
   <UL>
@@ -35855,7 +35511,7 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#acb43d6940f566ca9ff6ed33b68526846"><param name="Name" value="m_VME"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a6ba7ebda1e81eefccd4c5be288a18348"><param name="Name" value="m_VME"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html"><param name="Name" value="albaRefSys"></OBJECT>
   <UL>
@@ -38147,11 +37803,11 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html"><param name="Name" value="albaTimeMap"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#ac41b1ee3a32a60169b88371fc379e0d9"><param name="Name" value="AppendItem(T *m)"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#a0837f06fac36f3a64a8b8337f29aa277"><param name="Name" value="AppendItem(T *m)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html"><param name="Name" value="albaTimeMap"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#a0837f06fac36f3a64a8b8337f29aa277"><param name="Name" value="AppendItem(T *m)"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#ac41b1ee3a32a60169b88371fc379e0d9"><param name="Name" value="AppendItem(T *m)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html"><param name="Name" value="albaTimeMap"></OBJECT>
   <UL>
@@ -38259,11 +37915,11 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html"><param name="Name" value="albaTimeMap"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#a068d63091112e2c112e3a6682b85d02d"><param name="Name" value="RemoveAllItems()"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#ada1a2087d0ee6c904ccd40de335d5ca7"><param name="Name" value="RemoveAllItems()"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html"><param name="Name" value="albaTimeMap"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#ada1a2087d0ee6c904ccd40de335d5ca7"><param name="Name" value="RemoveAllItems()"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#a068d63091112e2c112e3a6682b85d02d"><param name="Name" value="RemoveAllItems()"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html"><param name="Name" value="albaTimeMap"></OBJECT>
   <UL>
@@ -38271,11 +37927,11 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html"><param name="Name" value="albaTimeMap"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#a1aed61ba16311a47862b066c7cc9fa80"><param name="Name" value="RemoveItem(typename albaTimeMap&lt; T &gt;::TimeMap::iterator it)"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#aaf58cbde650806c317bf03bbdc577ad7"><param name="Name" value="RemoveItem(typename albaTimeMap&lt; T &gt;::TimeMap::iterator it)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html"><param name="Name" value="albaTimeMap"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#aaf58cbde650806c317bf03bbdc577ad7"><param name="Name" value="RemoveItem(typename albaTimeMap&lt; T &gt;::TimeMap::iterator it)"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#a1aed61ba16311a47862b066c7cc9fa80"><param name="Name" value="RemoveItem(typename albaTimeMap&lt; T &gt;::TimeMap::iterator it)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html"><param name="Name" value="albaTimeMap"></OBJECT>
   <UL>
@@ -38359,10 +38015,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html"><param name="Name" value="albaTool2DMeasure::Measure2D"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html#a297e4e07b9b4492ffa744384d0dee239"><param name="Name" value="Renderer"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html"><param name="Name" value="albaTool2DMeasure::Measure2D"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html#a7930922a1e595a131bcbb0fd6a8ce786"><param name="Name" value="Rwi"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html"><param name="Name" value="albaTool2DMeasure::Measure2D"></OBJECT>
   <UL>
@@ -38486,14 +38138,6 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#ae8bdc11a9182d17c66afa48903980fe6"><param name="Name" value="GetCurrentRwi()"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#ab4cb008b7e15e6147724d10a6820bc21"><param name="Name" value="GetCurrentRwi(int m)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a12c504a08ce2f3633185cae89e434ee8"><param name="Name" value="GetLastEditedMeasureIndex()"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
@@ -38562,10 +38206,6 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bcad70a1c3429856c8ae04488aee7046d54"><param name="Name" value="ID_MEASURE_MOVED"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bca06e749fdc77ed322f8fd435b75a2fc55"><param name="Name" value="ID_MEASURE_SELECTED"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
@@ -38574,7 +38214,7 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a58af40f698aa08f0a8fbbe87f08cb72f"><param name="Name" value="InitRenderer(albaRWIBase *rwi, vtkRenderer *ren)"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#ab6b5a9fb010b71853f0451559aec6d75"><param name="Name" value="InitRenderer(albaRWIBase *rwi, vtkRenderer *ren)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
   <UL>
@@ -38714,10 +38354,6 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a084f8049ec1671ec07b725c5ad437eca"><param name="Name" value="SetCurrPlane(int plane)"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a9163d08e4494819f1e2be53fe9810762"><param name="Name" value="SetLineWidth(double width)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
@@ -38734,7 +38370,7 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a7288f1b122d24697f750c73e8139a9bb"><param name="Name" value="SetRendererAndView(vtkRenderer *ren, albaView *view) override"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a44f6890c1f9e4250885bd20dfbc5adf0"><param name="Name" value="SetRenderer(vtkRenderer *ren)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
   <UL>
@@ -38818,14 +38454,6 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a563ccf57fcc6e7e05ffd0402e4841e16"><param name="Name" value="m_Bounds"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a609fccd9b5dc2daf509a7381bcb87cea"><param name="Name" value="m_ButtonDownInside"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a3207e24c19cae8307d0d4b312b5d844b"><param name="Name" value="m_Colors[5]"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
@@ -38855,10 +38483,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a0f63937e56996167724e4f4cca58b4a7"><param name="Name" value="m_EditMeasureEnable"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#ab70a668fb72994df098269deb255fe3b"><param name="Name" value="m_EndMeasure"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
   <UL>
@@ -38910,10 +38534,6 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a4408f25f643d03ca72baf42b384be3ce"><param name="Name" value="m_ParallelScale_OnStart"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
-  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a071d08271d99c77c7fdf00c26025241d"><param name="Name" value="m_ParallelView"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
@@ -38927,6 +38547,10 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a405619bec9128447eb18d0d0886dd907"><param name="Name" value="m_PointUpdateDist2"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#aec823a1f2fd471bb9d8cc33abb69cee1"><param name="Name" value="m_Renderer"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html"><param name="Name" value="albaTool2DMeasure"></OBJECT>
   <UL>
@@ -40522,11 +40146,11 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html"><param name="Name" value="albaToolCamera"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#a84c2c92162edd6dfa71a4c3a8eaef64b"><param name="Name" value="Start(albaRWIBase *rwi, vtkRenderer *ren, double pos[2], int motion)"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#a760872742902e8dad34ca1bf598c1f66"><param name="Name" value="Start(albaRWIBase *rwi, vtkRenderer *ren, double pos[2], int motion, int button)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html"><param name="Name" value="albaToolCamera"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#ace05b1c0204a646d8c0823273c0c5a80"><param name="Name" value="Stop()"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#a69cdb779da437771059512afc34bb1ba"><param name="Name" value="Stop(int button)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html"><param name="Name" value="albaToolCamera"></OBJECT>
   <UL>
@@ -40558,11 +40182,23 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html"><param name="Name" value="albaToolCamera"></OBJECT>
   <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#af555fec4bd8f7566029eac88c8b4099a"><param name="Name" value="m_MotionButton"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html"><param name="Name" value="albaToolCamera"></OBJECT>
+  <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#aac94e92b353389ee9fcc26d58ae807d1"><param name="Name" value="m_MotionFactor"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html"><param name="Name" value="albaToolCamera"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#adc8e803ad4665d1047b8c7411fa9fcc2"><param name="Name" value="m_MousePose[2]"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html"><param name="Name" value="albaToolCamera"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#a518e482ea0e9ea4036fa2f0ddfcdf7e1"><param name="Name" value="m_Renderer"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html"><param name="Name" value="albaToolCamera"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#a2b3e12ddfec80fc18b251fad6a5f93ce"><param name="Name" value="m_View"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html"><param name="Name" value="albaToolCamera"></OBJECT>
   <UL>
@@ -40612,7 +40248,7 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolDICOMImporter.html"><param name="Name" value="albaToolDICOMImporter"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolDICOMImporter.html#a7ef1c41e60a9ee698c197a60c231a419"><param name="Name" value="SetRendererAndView(vtkRenderer *ren, albaView *view)"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolDICOMImporter.html#aea71dcbeee14ba725b21ab4b756729f2"><param name="Name" value="SetRenderer(vtkRenderer *ren)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolDICOMImporter.html"><param name="Name" value="albaToolDICOMImporter"></OBJECT>
   <UL>
@@ -40649,6 +40285,10 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolDICOMImporter.html"><param name="Name" value="albaToolDICOMImporter"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolDICOMImporter.html#ad82ef8a37c1979c41cf23c138a6393bc"><param name="Name" value="m_GizmoStatus"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolDICOMImporter.html"><param name="Name" value="albaToolDICOMImporter"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolDICOMImporter.html#a04bb4fa95f3be261188e58bf7ac84dcd"><param name="Name" value="m_Renderer"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolDICOMImporter.html"><param name="Name" value="albaToolDICOMImporter"></OBJECT>
   <UL>
@@ -40829,7 +40469,7 @@
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolSegmentation.html"><param name="Name" value="albaToolSegmentation"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolSegmentation.html#ab7230f07725040c0c986759f45cc5f4c"><param name="Name" value="SendPickingInformation(double pos[2], long modifier, int eventId)"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolSegmentation.html#a08a1099acca49fafb625486f04ccb2bb"><param name="Name" value="SendPickingInformation(albaRWIBase *rwi, double pos[2], long modifier, int eventId)"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolSegmentation.html"><param name="Name" value="albaToolSegmentation"></OBJECT>
   <UL>
@@ -47508,10 +47148,6 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoAutoscaleHelper.html#afee70beff2a23ee65453b80d6c8dcd8f"><param name="Name" value="albaGizmoAutoscaleHelper"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a563ccf57fcc6e7e05ffd0402e4841e16"><param name="Name" value="m_Bounds"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a563ccf57fcc6e7e05ffd0402e4841e16"><param name="Name" value="albaTool2DMeasure"></OBJECT>
-  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVMEOutput.html#a9eb7d1ca5ecce202fcb58a585f02ea0d"><param name="Name" value="m_Bounds"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVMEOutput.html#a9eb7d1ca5ecce202fcb58a585f02ea0d"><param name="Name" value="albaVMEOutput"></OBJECT>
@@ -47584,10 +47220,6 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIValidator.html#a22cdb4e471efaa258e2819655fb9f9b9"><param name="Name" value="albaGUIValidator"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html#acb2dcc73768bed80e8364c04ccf14c90"><param name="Name" value="m_Button"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html#acb2dcc73768bed80e8364c04ccf14c90"><param name="Name" value="albaPositionalEventRouter"></OBJECT>
-  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classwxDockUIPart.html#ab6f0262faf50cf02dece0119108b8195"><param name="Name" value="m_Button"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classwxDockUIPart.html#ab6f0262faf50cf02dece0119108b8195"><param name="Name" value="wxDockUIPart"></OBJECT>
@@ -47597,11 +47229,11 @@
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classwxFrameManagerEvent.html#aea09c4a6bf55bd6bd254b6e15fbae452"><param name="Name" value="wxFrameManagerEvent"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaLightKit.html#a3e004192db64f135d511f970702c037c"><param name="Name" value="m_ButtonAdd"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a609fccd9b5dc2daf509a7381bcb87cea"><param name="Name" value="m_ButtonDownInside"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classwxPaneButton.html#a09b544e99fc1ab5cb350e3c4f66549f4"><param name="Name" value="m_ButtonId"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaLightKit.html#a71744b210771e9e4306306e8853cbc62"><param name="Name" value="m_ButtonRemove"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classwxDefaultDockArt.html#a917fc6f4d03084038232351a8be01d76"><param name="Name" value="m_ButtonSize"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classwxPaneInfo.html#a88f99e3594fbe10a5078a3ea45e07421"><param name="Name" value="m_Buttons"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPositionalEventRouter.html#ad3d46113b28763fb9b1f8aa4753f1da2"><param name="Name" value="m_ButtonsDown"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIDialog.html#abd879677d53692649bd3191fe81cc58f"><param name="Name" value="m_ButtonsSizer"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTextFileReaderHelper.html#aac5322f6e970c938743963bc853a497b"><param name="Name" value="m_BytesReaded"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaString.html#a550fbe9522a5b6d4b7e9a131145b483c"><param name="Name" value="m_CStr"></OBJECT>
@@ -47984,13 +47616,6 @@
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIFlagSplitter.html#a57ff853ed1365e48ae06eccef2a7e2c8"><param name="Name" value="albaGUIFlagSplitter"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#a474f38d3a9a2c4927fa8b07136ef20d3"><param name="Name" value="m_CurvilinearAbscissa"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#a474f38d3a9a2c4927fa8b07136ef20d3"><param name="Name" value="albaGizmoPath"></OBJECT>
-  </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a86e73fa10d10602dd709f621a3ac6f41"><param name="Name" value="m_CurvilinearAbscissa"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a86e73fa10d10602dd709f621a3ac6f41"><param name="Name" value="albaGizmoPathRuler"></OBJECT>
-  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoInteractionDebugger.html#a5206787ce66d0399da86b1a29d167b68"><param name="Name" value="m_CurvilinearAbscissaHelper"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoInteractionDebugger.html#a5206787ce66d0399da86b1a29d167b68"><param name="Name" value="albaGizmoInteractionDebugger"></OBJECT>
@@ -48170,7 +47795,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIImageViewer.html#a7a956da0c5ee0adfcaf902fb72d1191e"><param name="Name" value="m_EnablePrintButton"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIImageViewer.html#aa513eff0c7f90a22facb6eb52a60aad7"><param name="Name" value="m_EnableSaveImageButton"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTransformTextEntriesGUI.html#acb0bb7aaafe701197e07e307bd8ac48c"><param name="Name" value="m_EnableScaling"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a6602bbb816b8ff3a0f82a83aa092816b"><param name="Name" value="m_EnableShorterTicks"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUILutSwatch.html#ae4934d5b8052a6a6b084b928664a4d58"><param name="Name" value="m_Enabled"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUILutSwatch.html#ae4934d5b8052a6a6b084b928664a4d58"><param name="Name" value="albaGUILutSwatch"></OBJECT>
@@ -48180,7 +47804,6 @@
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVTKLog.html#a105fb28f2ae6ce2c7f1d98136eb0fc59"><param name="Name" value="albaVTKLog"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="structalbaObjectFactory_1_1mmuOverrideInformation.html#a332e384c1f2718a77aebba7d175b2730"><param name="Name" value="m_EnabledFlag"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#ab70a668fb72994df098269deb255fe3b"><param name="Name" value="m_EndMeasure"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoCrossRotateFan.html#ad979c79172d40e74dd23227a04e114e8"><param name="Name" value="m_EndTheta"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoCrossRotateFan.html#ad979c79172d40e74dd23227a04e114e8"><param name="Name" value="albaGizmoCrossRotateFan"></OBJECT>
@@ -48385,7 +48008,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoRotateFan.html#a382b6f50a960a2f5ad3842b40605c7bb"><param name="Name" value="m_GizmoFan"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#a1e23bd09229ba8be904899d9eb9cc646"><param name="Name" value="m_GizmoGui"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoSlice.html#a68e49bfadf12075a9864df5738e3112d"><param name="Name" value="m_GizmoHandleCenterMatrix"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a4199ff04cd025e57763404caa5439cc0"><param name="Name" value="m_GizmoPathVector"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolDICOMImporter.html#ad82ef8a37c1979c41cf23c138a6393bc"><param name="Name" value="m_GizmoStatus"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoHandle.html#afd8cf023649a521cc813fb2f4c98cfc0"><param name="Name" value="m_GizmoType"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoCrossTranslatePlane.html#a3cc168d632775560c92df808ed5d4c32"><param name="Name" value="m_Gizmo[3]"></OBJECT>
@@ -49651,6 +49273,7 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorCutPlane.html#ac329452f07c715edfd878937671caaa4"><param name="Name" value="m_ModifierClicks"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIValidator.html#ac50d0245f273bba494faca8bc21bae6d"><param name="Name" value="m_ModuleId"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#a243dd73bb6685be982d30bb84538c8f7"><param name="Name" value="m_Motion"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#af555fec4bd8f7566029eac88c8b4099a"><param name="Name" value="m_MotionButton"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#aac94e92b353389ee9fcc26d58ae807d1"><param name="Name" value="m_MotionFactor"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoSlice.html#aa9b39344b8eaf66f2206d2b9d8348d8e"><param name="Name" value="m_MouseBH"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUILutHistogramSwatch.html#a0a5ccfea7cabf119b42af376d53fadef"><param name="Name" value="m_MouseInWindow"></OBJECT>
@@ -50002,7 +49625,6 @@
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTransformTextEntriesGUI.html#afc55cf5e64bd4d2cb2237caeec37f580"><param name="Name" value="albaTransformTextEntriesGUI"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRWI.html#a24922b9fba0660e6265bf3d44fd82eee"><param name="Name" value="m_Orientator"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#ab0b580267c9b1572827729105633e3aa"><param name="Name" value="m_OriginTickID"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPipeBox.html#a0b7f5053afc099d673d556b199086048"><param name="Name" value="m_OutlineActor"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaPipeBox.html#abfeb9dc5e80c8e6198e690744124f68f"><param name="Name" value="m_OutlineBox"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoROI.html#a023156ac27f211b14f52e117ee563ee8"><param name="Name" value="m_OutlineGizmo"></OBJECT>
@@ -50039,7 +49661,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIHolder.html#a0b7d11c821ea070e66159b17f553cb36"><param name="Name" value="m_Panel"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classwxDockInfo.html#a06938923777e045ae906f5d3e2beeaf1"><param name="Name" value="m_Panes"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classwxFrameManager.html#a95967fa84b2df42eb3c927a7e4e3512f"><param name="Name" value="m_PanesArray"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a4408f25f643d03ca72baf42b384be3ce"><param name="Name" value="m_ParallelScale_OnStart"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRWI.html#af0ea1afa29bfa6ac0fc072d137765525"><param name="Name" value="m_ParallelView"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRWI.html#af0ea1afa29bfa6ac0fc072d137765525"><param name="Name" value="albaRWI"></OBJECT>
@@ -50525,23 +50146,30 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaAxes.html#a9a6d66770ed11bd47ef9b76771037c61"><param name="Name" value="albaAxes"></OBJECT>
   </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a2d8c684354fe2d7288d0bc32918e87d6"><param name="Name" value="m_Renderer"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a2d8c684354fe2d7288d0bc32918e87d6"><param name="Name" value="albaBehaviorTransform"></OBJECT>
+  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoAutoscaleHelper.html#af378570c91580063de3e18b8d8f86f55"><param name="Name" value="m_Renderer"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoAutoscaleHelper.html#af378570c91580063de3e18b8d8f86f55"><param name="Name" value="albaGizmoAutoscaleHelper"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a871e51f0850094b60dfab3e7c5b563b3"><param name="Name" value="m_Renderer"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#aec823a1f2fd471bb9d8cc33abb69cee1"><param name="Name" value="m_Renderer"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a871e51f0850094b60dfab3e7c5b563b3"><param name="Name" value="albaInteractionAgent"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#aec823a1f2fd471bb9d8cc33abb69cee1"><param name="Name" value="albaTool2DMeasure"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a9c9ad9ac3e6c4383d80f1be0005d8815"><param name="Name" value="m_Renderer"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#a518e482ea0e9ea4036fa2f0ddfcdf7e1"><param name="Name" value="m_Renderer"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a9c9ad9ac3e6c4383d80f1be0005d8815"><param name="Name" value="albaRefSys"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#a518e482ea0e9ea4036fa2f0ddfcdf7e1"><param name="Name" value="albaToolCamera"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolDICOMImporter.html#a04bb4fa95f3be261188e58bf7ac84dcd"><param name="Name" value="m_Renderer"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolDICOMImporter.html#a04bb4fa95f3be261188e58bf7ac84dcd"><param name="Name" value="albaToolDICOMImporter"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classmmaMaterial.html#a98d69ac8119af61bf728d178c2a93b08"><param name="Name" value="m_Representation"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUILutHistogramEditor.html#af8c09588c33024ff390a904a577315dd"><param name="Name" value="m_ResampledData"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classwxDockInfo.html#a1de2fd7437782aa60dd2327ffe339f26"><param name="Name" value="m_Resizable"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a1ffabb3ba191ce640979ca8b7a9130e6"><param name="Name" value="m_ResultMatrix"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#ac308fc1cf3f967fae23d4ca9809f7f5e"><param name="Name" value="m_ResultMatrixConcatenationSemantic"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRelationalDatabaseAbstractConnector.html#ad2a89b97d70148c6a48f432d1a94e75f"><param name="Name" value="m_ResultQueryHandler"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a918db9e0cc855abb638c5da84c21881c"><param name="Name" value="m_ResultTransform"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaLicenceManager.html#a39249ac7a072ca327f44b3aeb5f14975"><param name="Name" value="m_Result_textCtrl"></OBJECT>
@@ -51159,7 +50787,6 @@
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTagArray.html#a749ad84f61fed32b2774282982a15717"><param name="Name" value="albaTagArray"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTransformFrame.html#aee7a6c1dff52296fe5c90dac86ec3921"><param name="Name" value="m_TargetFrame"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a665f32cadc7554d67a093ea897e530bc"><param name="Name" value="m_TargetRefSys"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolPicker.html#aba4089a515749b4d712541fd7b87685b"><param name="Name" value="m_TargetVMEs"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaHTMLTemplateParser.html#a5b6b76bddb58d94ff07d537466dd3cce"><param name="Name" value="m_Template"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasureTemplate.html#a51ec412a33d144a30384327cb3cb7cf1"><param name="Name" value="m_TemplateLookupTable"></OBJECT>
@@ -51223,9 +50850,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasureDistance.html#a079614f77a392df11744323623bdcd7a"><param name="Name" value="m_TickStackVectorL"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasureDistance.html#ab05ed8fa5d49fbbb8c4a31bb576103a1"><param name="Name" value="m_TickStackVectorR"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIFloatSlider.html#ac1d5144ec3a8ec82735e45c587d4386a"><param name="Name" value="m_Ticks"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#af484857ce2e6a5f15fc38ab1dc0ae677"><param name="Name" value="m_TicksDistance"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#acaaf0b00f92cfaf6712e3a7f8d3d157d"><param name="Name" value="m_TicksHeigth"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#af3d278cb632d4c4668760a9ec92aa186"><param name="Name" value="m_TicksNumber"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUITimeBar.html#aa56fb1c2e2cdec20cefdf8d7b2aa469b"><param name="Name" value="m_Time"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUITimeBar.html#af96669bc961b4b13aa06319b083c0b71"><param name="Name" value="m_TimeBarButtons[5]"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIMovieCtrl.html#aa77d2ea489724136efbad4d85dd30483"><param name="Name" value="m_TimeBarButtons[MOVIE_BUTTONS_NUM]"></OBJECT>
@@ -51507,9 +51131,9 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaMatrixPipe.html#a232a992d6e0483944036406b152934c3"><param name="Name" value="albaMatrixPipe"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#acb43d6940f566ca9ff6ed33b68526846"><param name="Name" value="m_VME"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a6ba7ebda1e81eefccd4c5be288a18348"><param name="Name" value="m_VME"></OBJECT>
   <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#acb43d6940f566ca9ff6ed33b68526846"><param name="Name" value="albaRefSys"></OBJECT>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRefSys.html#a6ba7ebda1e81eefccd4c5be288a18348"><param name="Name" value="albaRefSys"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaVMEOutput.html#abe1859dd297f6f7cf2b23f442edafce6"><param name="Name" value="m_VME"></OBJECT>
   <UL>
@@ -51545,6 +51169,10 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaXMLStorage.html#a9c7ad7fb24e19bf5099dae5d2e238986"><param name="Name" value="m_Version"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoCrossTranslatePlane.html#a0b2102d14b50a5b1b4e7c61a6940796c"><param name="Name" value="m_VerticalFeedbackCylinderTransform"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoCrossTranslatePlane.html#af88ce5f9f638e949f060d4176fa32921"><param name="Name" value="m_VerticalFeedbackCylinderTransformPDF"></OBJECT>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a052025ba9dd0307eafc2bddce9931605"><param name="Name" value="m_View"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaBehaviorTransform.html#a052025ba9dd0307eafc2bddce9931605"><param name="Name" value="albaBehaviorTransform"></OBJECT>
+  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaEvent.html#af7dc1dd7d24848460306fda0a34b12e7"><param name="Name" value="m_View"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaEvent.html#af7dc1dd7d24848460306fda0a34b12e7"><param name="Name" value="albaEvent"></OBJECT>
@@ -51569,10 +51197,6 @@
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIWizardPageNew.html#af5ecb29a446df7398f41d3c3a3a61feb"><param name="Name" value="albaGUIWizardPageNew"></OBJECT>
   </UL>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a7bb6bbd1c0c6461b5eb7bdf22fafbd53"><param name="Name" value="m_View"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaInteractionAgent.html#a7bb6bbd1c0c6461b5eb7bdf22fafbd53"><param name="Name" value="albaInteractionAgent"></OBJECT>
-  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRWIBase.html#a4f81009f03432bb833d4be280fe87df6"><param name="Name" value="m_View"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaRWIBase.html#a4f81009f03432bb833d4be280fe87df6"><param name="Name" value="albaRWIBase"></OBJECT>
@@ -51580,6 +51204,10 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaSceneGraph.html#a3741e601c2fc089f155e898798402f8a"><param name="Name" value="m_View"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaSceneGraph.html#a3741e601c2fc089f155e898798402f8a"><param name="Name" value="albaSceneGraph"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#a2b3e12ddfec80fc18b251fad6a5f93ce"><param name="Name" value="m_View"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaToolCamera.html#a2b3e12ddfec80fc18b251fad6a5f93ce"><param name="Name" value="albaToolCamera"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGUIContextualMenu.html#ac54060f4cccbf45572cfe89d48aba649"><param name="Name" value="m_ViewActive"></OBJECT>
   <UL>
@@ -54567,7 +54195,6 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoInterface.html#a69d8b0b555f94418e0fa846f747de716"><param name="Name" value="~albaGizmoInterface()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoInterfaceGUI.html#a76976553b20bf434535a2fe1b0972c61"><param name="Name" value="~albaGizmoInterfaceGUI()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPath.html#aae3ed5bb34b4dcc25c47112e29e8c640"><param name="Name" value="~albaGizmoPath()"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoPathRuler.html#a7d146d55d273371a3c254e53f065ab9e"><param name="Name" value="~albaGizmoPathRuler()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoROI.html#a8a62e103605ea295512708c388fce04a"><param name="Name" value="~albaGizmoROI()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoRotate.html#a3d33a98dac1d122acb87eb5d16e110b9"><param name="Name" value="~albaGizmoRotate()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaGizmoRotateCircle.html#a2c210dd0225299f2a657519eac1c96b9"><param name="Name" value="~albaGizmoRotateCircle()"></OBJECT>
@@ -54641,13 +54268,13 @@
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTagItem.html#acbf31ea626ab4fc9eb6f51b5b7d69fc8"><param name="Name" value="~albaTagItem()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTextFileReaderHelper.html#a5c7efbcb74341b80da792e47f7d2a028"><param name="Name" value="~albaTextFileReaderHelper()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTextKit.html#a3a80b471b3a967dffb0b36383f39cebb"><param name="Name" value="~albaTextKit()"></OBJECT>
-  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#a91c1fbc58cb5da860dd34136b804060b"><param name="Name" value="~albaTimeMap()"></OBJECT>
-  <UL>
-    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#a91c1fbc58cb5da860dd34136b804060b"><param name="Name" value="albaTimeMap"></OBJECT>
-  </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#afe7095fd276734c6cdc9346471ac33dd"><param name="Name" value="~albaTimeMap()"></OBJECT>
   <UL>
     <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#afe7095fd276734c6cdc9346471ac33dd"><param name="Name" value="albaTimeMap"></OBJECT>
+  </UL>
+  <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#a91c1fbc58cb5da860dd34136b804060b"><param name="Name" value="~albaTimeMap()"></OBJECT>
+  <UL>
+    <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTimeMap.html#a91c1fbc58cb5da860dd34136b804060b"><param name="Name" value="albaTimeMap"></OBJECT>
   </UL>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasure.html#a790d478e6b036010eb93f49080c87530"><param name="Name" value="~albaTool2DMeasure()"></OBJECT>
   <LI><OBJECT type="text/sitemap"><param name="Local" value="classalbaTool2DMeasureAngle.html#a8fbe5c5cfc2f3754c5c1be1ffca9bf7e"><param name="Name" value="~albaTool2DMeasureAngle()"></OBJECT>

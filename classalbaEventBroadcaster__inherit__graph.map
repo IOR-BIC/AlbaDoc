@@ -4,7 +4,7 @@
 <area shape="rect" id="node36" href="$classalbaTransformBase.html" title="Superclass for Homogeneous transformations." alt="" coords="368,647,501,672"/>
 <area shape="rect" id="node42" href="$classalbaVME.html" title="albaVME &#45;" alt="" coords="397,745,472,771"/>
 <area shape="rect" id="node2" href="$classalbaEventSender.html" title="class acting as an interface for objects using ALBA hierarchical event communication model This objec..." alt="" coords="5,647,124,672"/>
-<area shape="rect" id="node4" href="$classalbaInteractionAgent.html" title="Common base class of interactors and interaction tools." alt="" coords="569,523,709,548"/>
+<area shape="rect" id="node4" href="$classalbaInteractionAgent.html" title="Common base class of the interaction tools and behaviors." alt="" coords="569,523,709,548"/>
 <area shape="rect" id="node5" href="$classalbaInteractionTool.html" title="Base class of the tools pushed on the stack of the PER." alt="" coords="797,499,928,524"/>
 <area shape="rect" id="node35" href="$classalbaPositionalEventRouter.html" title="Router of the mouse events of the render windows." alt="" coords="776,548,949,573"/>
 <area shape="rect" id="node6" href="$classalbaInteractionBehavior.html" title="Base class of the behaviors: a behavior is the interaction tool of a VME." alt="" coords="1005,128,1160,153"/>

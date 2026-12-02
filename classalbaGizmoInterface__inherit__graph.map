@@ -1,5 +1,5 @@
 <map id="albaGizmoInterface" name="albaGizmoInterface">
-<area shape="rect" id="node1" title="Base class for operations and views gizmos." alt="" coords="175,524,308,549"/>
+<area shape="rect" id="node1" title="Base class for operations and views gizmos." alt="" coords="175,499,308,524"/>
 <area shape="rect" id="node4" href="$classalbaGizmoCrossRotate.html" title="Gizmo used to perform constrained rotation around an axis." alt="" coords="383,5,539,31"/>
 <area shape="rect" id="node5" href="$classalbaGizmoCrossRotateAxis.html" title="Basic gizmo component used to perform constrained rotation around an axis." alt="" coords="369,55,552,80"/>
 <area shape="rect" id="node6" href="$classalbaGizmoCrossRotateFan.html" title="Basic gizmo component used to give rotation angle feedback." alt="" coords="371,104,550,129"/>
@@ -9,19 +9,18 @@
 <area shape="rect" id="node10" href="$classalbaGizmoCrossTranslatePlane.html" title="Basic gizmo component used to perform constrained translation on a plane." alt="" coords="359,301,563,327"/>
 <area shape="rect" id="node11" href="$classalbaGizmoInteractionDebugger.html" title="Gizmo Helper Object for interaction stuff debug: this class should be expanded and refactored increme..." alt="" coords="361,351,560,376"/>
 <area shape="rect" id="node12" href="$classalbaGizmoPath.html" title="Gizmo constrained to arbitrary path..." alt="" coords="405,400,516,425"/>
-<area shape="rect" id="node13" href="$classalbaGizmoPathRuler.html" title="A gizmo representing a ruler that can move on a polyline." alt="" coords="390,449,531,475"/>
-<area shape="rect" id="node14" href="$classalbaGizmoPolylineGraph.html" title="Gizmo Helper Object for interaction stuff debug: this class should be expanded and refactored increme..." alt="" coords="378,499,543,524"/>
-<area shape="rect" id="node15" href="$classalbaGizmoROI.html" title=" " alt="" coords="407,548,514,573"/>
-<area shape="rect" id="node16" href="$classalbaGizmoRotate.html" title="Gizmo used to perform constrained rotation around an axis." alt="" coords="399,597,522,623"/>
-<area shape="rect" id="node17" href="$classalbaGizmoRotateCircle.html" title="Basic gizmo component used to perform constrained rotation around an axis." alt="" coords="383,647,538,672"/>
-<area shape="rect" id="node18" href="$classalbaGizmoRotateFan.html" title="Basic gizmo component used to give rotation angle feedback." alt="" coords="389,696,533,721"/>
-<area shape="rect" id="node19" href="$classalbaGizmoScale.html" title="Gizmo used to perform constrained scaling along the x, yz axis or the xy, xz, yz plane." alt="" coords="402,745,519,771"/>
-<area shape="rect" id="node20" href="$classalbaGizmoScaleAxis.html" title="Basic gizmo component used to perform constrained scaling along one axis." alt="" coords="389,795,532,820"/>
-<area shape="rect" id="node21" href="$classalbaGizmoScaleIsotropic.html" title="Gizmo component used to perform isotropic scaling." alt="" coords="377,844,544,869"/>
-<area shape="rect" id="node22" href="$classalbaGizmoSlice.html" title="Gizmo typically used to move volume slices." alt="" coords="404,893,517,919"/>
-<area shape="rect" id="node23" href="$classalbaGizmoTranslate.html" title="Gizmo used to perform constrained translation along the x, yz axis or the xy, xz, yz plane." alt="" coords="392,943,529,968"/>
-<area shape="rect" id="node24" href="$classalbaGizmoTranslateAxis.html" title="Basic gizmo component used to perform constrained translation on one axis." alt="" coords="379,992,542,1017"/>
-<area shape="rect" id="node25" href="$classalbaGizmoTranslatePlane.html" title="Basic gizmo component used to perform constrained translation on a plane." alt="" coords="375,1041,546,1067"/>
-<area shape="rect" id="node2" href="$classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="17,499,115,524"/>
-<area shape="rect" id="node3" title=" " alt="" coords="5,548,127,573"/>
+<area shape="rect" id="node13" href="$classalbaGizmoPolylineGraph.html" title="Gizmo Helper Object for interaction stuff debug: this class should be expanded and refactored increme..." alt="" coords="378,449,543,475"/>
+<area shape="rect" id="node14" href="$classalbaGizmoROI.html" title=" " alt="" coords="407,499,514,524"/>
+<area shape="rect" id="node15" href="$classalbaGizmoRotate.html" title="Gizmo used to perform constrained rotation around an axis." alt="" coords="399,548,522,573"/>
+<area shape="rect" id="node16" href="$classalbaGizmoRotateCircle.html" title="Basic gizmo component used to perform constrained rotation around an axis." alt="" coords="383,597,538,623"/>
+<area shape="rect" id="node17" href="$classalbaGizmoRotateFan.html" title="Basic gizmo component used to give rotation angle feedback." alt="" coords="389,647,533,672"/>
+<area shape="rect" id="node18" href="$classalbaGizmoScale.html" title="Gizmo used to perform constrained scaling along the x, yz axis or the xy, xz, yz plane." alt="" coords="402,696,519,721"/>
+<area shape="rect" id="node19" href="$classalbaGizmoScaleAxis.html" title="Basic gizmo component used to perform constrained scaling along one axis." alt="" coords="389,745,532,771"/>
+<area shape="rect" id="node20" href="$classalbaGizmoScaleIsotropic.html" title="Gizmo component used to perform isotropic scaling." alt="" coords="377,795,544,820"/>
+<area shape="rect" id="node21" href="$classalbaGizmoSlice.html" title="Gizmo typically used to move volume slices." alt="" coords="404,844,517,869"/>
+<area shape="rect" id="node22" href="$classalbaGizmoTranslate.html" title="Gizmo used to perform constrained translation along the x, yz axis or the xy, xz, yz plane." alt="" coords="392,893,529,919"/>
+<area shape="rect" id="node23" href="$classalbaGizmoTranslateAxis.html" title="Basic gizmo component used to perform constrained translation on one axis." alt="" coords="379,943,542,968"/>
+<area shape="rect" id="node24" href="$classalbaGizmoTranslatePlane.html" title="Basic gizmo component used to perform constrained translation on a plane." alt="" coords="375,992,546,1017"/>
+<area shape="rect" id="node2" href="$classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="17,473,115,499"/>
+<area shape="rect" id="node3" title=" " alt="" coords="5,523,127,548"/>
 </map>

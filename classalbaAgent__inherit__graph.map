@@ -1,6 +1,6 @@
 <map id="albaAgent" name="albaAgent">
 <area shape="rect" id="node1" title="An agent is a computational object with a default I/O interface." alt="" coords="372,524,452,549"/>
-<area shape="rect" id="node7" href="$classalbaInteractionAgent.html" title="Common base class of interactors and interaction tools." alt="" coords="500,524,640,549"/>
+<area shape="rect" id="node7" href="$classalbaInteractionAgent.html" title="Common base class of the interaction tools and behaviors." alt="" coords="500,524,640,549"/>
 <area shape="rect" id="node2" href="$classalbaReferenceCounted.html" title="albaReferenceCounted &#45; abstract base class for ALBA objects with reference counting." alt="" coords="172,475,324,500"/>
 <area shape="rect" id="node3" href="$classalbaObject.html" title="Abstract superclass for all ALBA classes implementing RTTI APIs." alt="" coords="23,475,107,500"/>
 <area shape="rect" id="node4" href="$classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="199,524,297,549"/>

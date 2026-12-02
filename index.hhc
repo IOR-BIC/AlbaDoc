@@ -243,7 +243,6 @@
       </UL>
     <LI><OBJECT type="text/sitemap"><param name="Name" value="albaActor2dStackHelper"><param name="Local" value="classalbaActor2dStackHelper.html"><param name="ImageNumber" value="1"></OBJECT>
       <UL>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="albaActor2dStackHelper"><param name="Local" value="classalbaActor2dStackHelper.html#a70beb18a0357a20a099324ca51608a92"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="albaActor2dStackHelper"><param name="Local" value="classalbaActor2dStackHelper.html#ad1e8ebce645e24e9e39c4249a3eca95a"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="~albaActor2dStackHelper"><param name="Local" value="classalbaActor2dStackHelper.html#a80ad315c45fcd9b9bcd0846522f80453"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="GetSourceAlgorithm"><param name="Local" value="classalbaActor2dStackHelper.html#a75eef9ec395782e12e830b71f38855ea"><param name="ImageNumber" value="11"></OBJECT>
@@ -253,7 +252,6 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetColor"><param name="Local" value="classalbaActor2dStackHelper.html#ac43fc1f11a5dbcc8ea6ab63580ee84f3"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetVisibility"><param name="Local" value="classalbaActor2dStackHelper.html#a18e73a42506382281450b459c860f23d"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="GetRenderer"><param name="Local" value="classalbaActor2dStackHelper.html#abc95168cdc591e2038ef2a9ed2af3f07"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRenderer"><param name="Local" value="classalbaActor2dStackHelper.html#aeefbee060e86479eaf76a0c62f64d7c4"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Source"><param name="Local" value="classalbaActor2dStackHelper.html#aa8653e490dc71c7b20c6ee329b2823e5"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Mapper"><param name="Local" value="classalbaActor2dStackHelper.html#a08791dda6cbcf3ad7e9c6cbd3cacad53"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Actor"><param name="Local" value="classalbaActor2dStackHelper.html#a43550b721c0608040201377cef13acd0"><param name="ImageNumber" value="11"></OBJECT>
@@ -449,7 +447,6 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Set2DModality"><param name="Local" value="classalbaBehaviorProsthesis.html#aa2a10ebfcedd93e0d72865b164db21d6"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="PrepareTransform"><param name="Local" value="classalbaBehaviorProsthesis.html#ac502807732848daf200b04dcc97380c3"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="TrackballRotate"><param name="Local" value="classalbaBehaviorProsthesis.html#aa152748ab180fc9713f667039edae139"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="TrackballRoll"><param name="Local" value="classalbaBehaviorProsthesis.html#af47163d97cff7766413eb86473370481"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Modality2D"><param name="Local" value="classalbaBehaviorProsthesis.html#ac4d5aebb78fc87c5f131ac88c9de4b89"><param name="ImageNumber" value="11"></OBJECT>
       </UL>
     <LI><OBJECT type="text/sitemap"><param name="Name" value="albaBehaviorRotateTranslate"><param name="Local" value="classalbaBehaviorRotateTranslate.html"><param name="ImageNumber" value="1"></OBJECT>
@@ -475,7 +472,6 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRefSysVME"><param name="Local" value="classalbaBehaviorRotateTranslate.html#a32a50428f245b3c8d8e9e5ef69bed1d2"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRotationConstraint"><param name="Local" value="classalbaBehaviorRotateTranslate.html#a7c4c22205e7383f7e7df8e32e26aeb6a"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTranslationConstraint"><param name="Local" value="classalbaBehaviorRotateTranslate.html#a6f1d2737998538e925299db2daa4aebd"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRendererAndView"><param name="Local" value="classalbaBehaviorRotateTranslate.html#a97a38aa71abbdc35fe685ee1dc4ed7bd"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="PrepareTransform"><param name="Local" value="classalbaBehaviorRotateTranslate.html#a1a8e780e72a11536b9242db6e697a563"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_RollConstraint"><param name="Local" value="classalbaBehaviorRotateTranslate.html#a9eaafa72e092c5d8ff063ed0ca9a2706"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_RollEnabled"><param name="Local" value="classalbaBehaviorRotateTranslate.html#a89b6bef2a44eaea7366317f3988251bc"><param name="ImageNumber" value="11"></OBJECT>
@@ -497,9 +493,6 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="albaBehaviorTransform"><param name="Local" value="classalbaBehaviorTransform.html#abea2a4dc3789e9955a87d67b2d6cdd9e"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="~albaBehaviorTransform"><param name="Local" value="classalbaBehaviorTransform.html#aac448222e2d56254e218a810d3cb6970"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="albaTypeMacro"><param name="Local" value="classalbaBehaviorTransform.html#af0e891adba38e220a519070125c60731"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="GetTargetRefSys"><param name="Local" value="classalbaBehaviorTransform.html#a8894c12cd196dcb103f7a89ae65a146b"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTargetRefSys"><param name="Local" value="classalbaBehaviorTransform.html#a485b2210880d5056636fcc21f089d848"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTargetRefSys"><param name="Local" value="classalbaBehaviorTransform.html#ae6e527b6bf06358e4b0286cea59b2ccd"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetPivotRefSys"><param name="Local" value="classalbaBehaviorTransform.html#a1a03120add24b0baf0be3931a07b7522"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetPivotRefSys"><param name="Local" value="classalbaBehaviorTransform.html#ad3caf29e3a32916c24048e8f51f10fa7"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="GetPivotRefSys"><param name="Local" value="classalbaBehaviorTransform.html#ade5ac110b3dbd49ce35b99c09961d7ec"><param name="ImageNumber" value="11"></OBJECT>
@@ -514,7 +507,6 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="GetResultMatrix"><param name="Local" value="classalbaBehaviorTransform.html#a0c5df3b1a1ee1598c92bf630232fc4aa"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetResultTransform"><param name="Local" value="classalbaBehaviorTransform.html#a769d66db74576e9ef5da47d5561a22e4"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="GetResultTransform"><param name="Local" value="classalbaBehaviorTransform.html#adf2fa4ca82e7231e4d989833f30a66a6"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRendererAndView"><param name="Local" value="classalbaBehaviorTransform.html#ad91737e1ec1d7e94464bd003e6bc1ca9"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetVME"><param name="Local" value="classalbaBehaviorTransform.html#af8486211ddc49f412f32c0ef5b1a0038"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetSurfaceSnap"><param name="Local" value="classalbaBehaviorTransform.html#aff3a105d0316be9129e34b79a4eb06e7"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="GetSurfaceSnap"><param name="Local" value="classalbaBehaviorTransform.html#a7a46a2b9d2e433177b81ba753714de65"><param name="ImageNumber" value="11"></OBJECT>
@@ -534,9 +526,6 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="OnButtonUpAction"><param name="Local" value="classalbaBehaviorTransform.html#a3c395848ea2e86c8a59727b3bd3504e7"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SendTransformMatrix"><param name="Local" value="classalbaBehaviorTransform.html#a94c8a96ffa60021885eec93ab170f4dd"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetCurrentCamera"><param name="Local" value="classalbaBehaviorTransform.html#a057a44c88a845398ca9c3f13dd551cb9"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetResultMatrixConcatenationSemanticToPostMultiply"><param name="Local" value="classalbaBehaviorTransform.html#af91c7da6d7967188ee351fa6a76a8f0c"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetResultMatrixConcatenationSemanticToPreMultiply"><param name="Local" value="classalbaBehaviorTransform.html#ab724aa114fe0f879eacd5e44f7eb61cb"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="GetResultMatrixConcatenationSemantic"><param name="Local" value="classalbaBehaviorTransform.html#a163690d4c0357bf19e0cbfe72eeede3d"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetResultMatrixConcatenation"><param name="Local" value="classalbaBehaviorTransform.html#adcbb60986701ac13fa8206921cd74c8d"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="GetResultMatrixConcatenation"><param name="Local" value="classalbaBehaviorTransform.html#ad222d8efd8e0663a03f60d21dbfa787f"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="ResultMatrixConcatenationOn"><param name="Local" value="classalbaBehaviorTransform.html#a18ca7dcd0b5c418daf8dc65631dbfa73"><param name="ImageNumber" value="11"></OBJECT>
@@ -546,7 +535,6 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="StopTransform"><param name="Local" value="classalbaBehaviorTransform.html#aadacc8c3c8dc68c7552342eeab9c61c7"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Translate"><param name="Local" value="classalbaBehaviorTransform.html#abc30deea560e1cc77e9bd92855bc9138"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Rotate"><param name="Local" value="classalbaBehaviorTransform.html#ab23a6055ba46affe51f8522d6a22a921"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="Scale"><param name="Local" value="classalbaBehaviorTransform.html#ac562f3f6264d9f565fa7e6d172354706"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="BinarySearch"><param name="Local" value="classalbaBehaviorTransform.html#a666d859fd6853850a6baa8936a13d53c"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="TrackballRotate"><param name="Local" value="classalbaBehaviorTransform.html#a9ed953582e29d5bc3014600b795b3309"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="TrackballTranslate"><param name="Local" value="classalbaBehaviorTransform.html#a351dfc02989a484dad378e24586f1a76"><param name="ImageNumber" value="11"></OBJECT>
@@ -555,6 +543,8 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="PickUnderVME"><param name="Local" value="classalbaBehaviorTransform.html#a5e6a51b2ebacc4e46c71ebd3976a2c6e"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="NormalOnSurface"><param name="Local" value="classalbaBehaviorTransform.html#aad7941bdd010e2bc3f2b91ed9ddb323c"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TransformButton"><param name="Local" value="classalbaBehaviorTransform.html#a14f5f262f5e062f0618130e83af02d10"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Renderer"><param name="Local" value="classalbaBehaviorTransform.html#a2d8c684354fe2d7288d0bc32918e87d6"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_View"><param name="Local" value="classalbaBehaviorTransform.html#a052025ba9dd0307eafc2bddce9931605"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_CurrentRotationConstraint"><param name="Local" value="classalbaBehaviorTransform.html#a0c299521d12fc0531182575041b6d1bd"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_LastDragPos"><param name="Local" value="classalbaBehaviorTransform.html#a3b29f0d2d3ebd88ead61a4a408f243ab"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_HelperPointStatus"><param name="Local" value="classalbaBehaviorTransform.html#a86be4481fda20486f61ee70656ffda9d"><param name="ImageNumber" value="11"></OBJECT>
@@ -562,7 +552,6 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TranslationConstraint"><param name="Local" value="classalbaBehaviorTransform.html#a18e751a68d13f22b8dec594d72fa6031"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_RotationConstraint"><param name="Local" value="classalbaBehaviorTransform.html#a97b6cef2485828f8a90153ad36db5580"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ScaleConstraint"><param name="Local" value="classalbaBehaviorTransform.html#a897fa41bc22dc91aa9071bf4843c2356"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TargetRefSys"><param name="Local" value="classalbaBehaviorTransform.html#a665f32cadc7554d67a093ea897e530bc"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_PivotRefSys"><param name="Local" value="classalbaBehaviorTransform.html#a26ebc7bce9a6f6b4fb85c40306d6daf0"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ResultTransform"><param name="Local" value="classalbaBehaviorTransform.html#a918db9e0cc855abb638c5da84c21881c"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TranslationFlag"><param name="Local" value="classalbaBehaviorTransform.html#a4e2ae438b9cdb97fe7d885429bf75aa2"><param name="ImageNumber" value="11"></OBJECT>
@@ -571,7 +560,6 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_SurfaceNormal"><param name="Local" value="classalbaBehaviorTransform.html#a88a4bc2785842dfc06a7086e43033626"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ConstrainRefSys"><param name="Local" value="classalbaBehaviorTransform.html#a525e792b87f5876718520e6e3cfa61b0"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ResultMatrix"><param name="Local" value="classalbaBehaviorTransform.html#a1ffabb3ba191ce640979ca8b7a9130e6"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ResultMatrixConcatenationSemantic"><param name="Local" value="classalbaBehaviorTransform.html#ac308fc1cf3f967fae23d4ca9809f7f5e"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_LastX"><param name="Local" value="classalbaBehaviorTransform.html#aabf5534a98bace991df668631211410e"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_LastY"><param name="Local" value="classalbaBehaviorTransform.html#a45f75e3081c6456c9b0dfef871e61f73"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_MousePointer2DPosition"><param name="Local" value="classalbaBehaviorTransform.html#af4b015fc1b375024d410b2b14f17b7ad"><param name="ImageNumber" value="11"></OBJECT>
@@ -1618,46 +1606,6 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ConstraintModality"><param name="Local" value="classalbaGizmoPath.html#af1f0200f172618294ded995f19330140"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TextVisibility"><param name="Local" value="classalbaGizmoPath.html#abcd56f8b362805a4748e45368698e15c"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TextSidePosition"><param name="Local" value="classalbaGizmoPath.html#ae7a33444f564b30596de217c15a23e8d"><param name="ImageNumber" value="11"></OBJECT>
-      </UL>
-    <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGizmoPathRuler"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="ImageNumber" value="1"></OBJECT>
-      <UL>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGizmoPathRuler"><param name="Local" value="classalbaGizmoPathRuler.html#ae682e1b2139069c1095d2d4f77720724"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="~albaGizmoPathRuler"><param name="Local" value="classalbaGizmoPathRuler.html#a7d146d55d273371a3c254e53f065ab9e"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetCurvilinearAbscissa"><param name="Local" value="classalbaGizmoPathRuler.html#afbca70c786a738f3cfc10272efd504f6"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="GetCurvilinearAbscissa"><param name="Local" value="classalbaGizmoPathRuler.html#adb9a347464c316257ebcfb3a26d99e42"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="GetGizmoPathCurvilinearAbscissa"><param name="Local" value="classalbaGizmoPathRuler.html#a56b175c1206881c02a2d5885647d5477"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetConstraintPolyline"><param name="Local" value="classalbaGizmoPathRuler.html#a1410fbdec60e567d3bf9a52ff25db1e7"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTicksHeigth"><param name="Local" value="classalbaGizmoPathRuler.html#a1f684b02f415e729efc2ebfab382297b"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="GetTicksHeigth"><param name="Local" value="classalbaGizmoPathRuler.html#a069efb3f45ea063e78cc8e26bfd00494"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTicksDistance"><param name="Local" value="classalbaGizmoPathRuler.html#a9b6d8feca023e03a47ef56c43fed519a"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="GetTicksDistance"><param name="Local" value="classalbaGizmoPathRuler.html#a042e4c74cd6490426962e8f54e2ff7bd"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="GetTicksNumber"><param name="Local" value="classalbaGizmoPathRuler.html#addeb31caa93083071f800e8acee2e85b"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetColor"><param name="Local" value="classalbaGizmoPathRuler.html#ab71ff45ccf5d24fdf0e490ea14b42bed"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetColor"><param name="Local" value="classalbaGizmoPathRuler.html#a7430e2e2e66c079486d4a9c07037f51b"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetColor"><param name="Local" value="classalbaGizmoPathRuler.html#adc630f5d070de27aead67a0fad2f0d9d"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="HighlightExtremes"><param name="Local" value="classalbaGizmoPathRuler.html#a50feecdadfa3b8ed8822910bdb133c02"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="HighlightExtremes"><param name="Local" value="classalbaGizmoPathRuler.html#a76d93a061059f2a2f987a2ea22f32000"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetInput"><param name="Local" value="classalbaGizmoPathRuler.html#a458bd7c8e5d7ad0e7219bc4bbf7a20c9"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="OnEvent"><param name="Local" value="classalbaGizmoPathRuler.html#ad0fd20e3c1d1f808ab0fe118fdf29671"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="Show"><param name="Local" value="classalbaGizmoPathRuler.html#aed451833543c1ea91179ecacbf0da055"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="GetOutput"><param name="Local" value="classalbaGizmoPathRuler.html#a24bc5899a46da8698a6b2fe2679a72a5"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetAbsPose"><param name="Local" value="classalbaGizmoPathRuler.html#a524ed40d1b6ccc80cefdfbc875f343b5"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="GetAbsPose"><param name="Local" value="classalbaGizmoPathRuler.html#afe605ea6a8466a3befd4d88c1dc971a9"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="GetGui"><param name="Local" value="classalbaGizmoPathRuler.html#a655c8c8724338801f336de7768975319"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetGizmoLabelsVisibility"><param name="Local" value="classalbaGizmoPathRuler.html#afbe68aee908f580c236df25fe5867f47"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="ResetLabelsVisibility"><param name="Local" value="classalbaGizmoPathRuler.html#ae6e83770aa5a4e52e979caed8751e53f"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="CustomIndexLabelVisibility"><param name="Local" value="classalbaGizmoPathRuler.html#af005a852c75e750cc1edd1c1a8599029"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="BuildGizmos"><param name="Local" value="classalbaGizmoPathRuler.html#aebb820cade8d4fc5fa05a04983c3ab6c"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="DestroyGizmos"><param name="Local" value="classalbaGizmoPathRuler.html#a28a6b6ca0038ea68cf737ecfc8f1758d"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="OnEventGizmoGui"><param name="Local" value="classalbaGizmoPathRuler.html#aa7cdde8c8bf489d799b3c49b66604d2b"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="OnEventGizmoComponents"><param name="Local" value="classalbaGizmoPathRuler.html#ab1e8eeb86ae36879fff1b6d6aa58a2dd"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TicksNumber"><param name="Local" value="classalbaGizmoPathRuler.html#af3d278cb632d4c4668760a9ec92aa186"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_OriginTickID"><param name="Local" value="classalbaGizmoPathRuler.html#ab0b580267c9b1572827729105633e3aa"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TicksHeigth"><param name="Local" value="classalbaGizmoPathRuler.html#acaaf0b00f92cfaf6712e3a7f8d3d157d"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TicksDistance"><param name="Local" value="classalbaGizmoPathRuler.html#af484857ce2e6a5f15fc38ab1dc0ae677"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_CurvilinearAbscissa"><param name="Local" value="classalbaGizmoPathRuler.html#a86e73fa10d10602dd709f621a3ac6f41"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_EnableShorterTicks"><param name="Local" value="classalbaGizmoPathRuler.html#a6602bbb816b8ff3a0f82a83aa092816b"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_GizmoPathVector"><param name="Local" value="classalbaGizmoPathRuler.html#a4199ff04cd025e57763404caa5439cc0"><param name="ImageNumber" value="11"></OBJECT>
       </UL>
     <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGizmoPolylineGraph"><param name="Local" value="classalbaGizmoPolylineGraph.html"><param name="ImageNumber" value="1"></OBJECT>
       <UL>
@@ -4500,18 +4448,13 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="albaInteractionAgent"><param name="Local" value="classalbaInteractionAgent.html#a47765150c544eb02ceaba1cbc3e5f39d"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="~albaInteractionAgent"><param name="Local" value="classalbaInteractionAgent.html#ada89fbf9dcbe0aa0ba906301f1f8ad96"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="albaAbstractTypeMacro"><param name="Local" value="classalbaInteractionAgent.html#a1f369173a9c0b402d98d22bacec38502"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRendererAndView"><param name="Local" value="classalbaInteractionAgent.html#a317acbd800078ca95bf8386bad737f79"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="GetRenderer"><param name="Local" value="classalbaInteractionAgent.html#a3d626411809ba29da753959860278281"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="GetView"><param name="Local" value="classalbaInteractionAgent.html#a57218d7d0eef3a20d6759ca88045fc69"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetModifierKeys"><param name="Local" value="classalbaInteractionAgent.html#a2cb860248659972e6c43ab8d4b14d22c"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="GetCtrlDown"><param name="Local" value="classalbaInteractionAgent.html#a6da21f20e1b4f6c144abaccde5590ef4"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="GetAltDown"><param name="Local" value="classalbaInteractionAgent.html#a2174d4385635e572029114e5f6ce6d48"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="GetShiftDown"><param name="Local" value="classalbaInteractionAgent.html#ab781547a6be9710333f502353254f664"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="ComputeDisplayToWorld"><param name="Local" value="classalbaInteractionAgent.html#a0ad1a6467a9e0dd57792e7df614b53e1"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="ComputeWorldToDisplay"><param name="Local" value="classalbaInteractionAgent.html#adcf76abc009661ebe2d6f16b74b7db9d"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="ComputeDisplayToWorld"><param name="Local" value="classalbaInteractionAgent.html#a4d7e647f58d9d65e64761962d12b0b1a"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="ComputeWorldToDisplay"><param name="Local" value="classalbaInteractionAgent.html#a27de59eea20d9564aea68a9d5b5c1601"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SendPickedPointEvent"><param name="Local" value="classalbaInteractionAgent.html#adb052240ee4cbeb5d824411dff08ca1e"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_View"><param name="Local" value="classalbaInteractionAgent.html#a7bb6bbd1c0c6461b5eb7bdf22fafbd53"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Renderer"><param name="Local" value="classalbaInteractionAgent.html#a871e51f0850094b60dfab3e7c5b563b3"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_CtrlDown"><param name="Local" value="classalbaInteractionAgent.html#af3631058973216852a8842b8055d2eda"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_AltDown"><param name="Local" value="classalbaInteractionAgent.html#a08cfe3164b49e6b4efbe88013c8c55a8"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ShiftDown"><param name="Local" value="classalbaInteractionAgent.html#a2fc327da7f16fc605fec3610fbc031ec"><param name="ImageNumber" value="11"></OBJECT>
@@ -5736,7 +5679,7 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="GetLastEventTrace"><param name="Local" value="classalbaPositionalEventRouter.html#aa1ae3253b391cff07f7abede70db0cde"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="PickBehavior"><param name="Local" value="classalbaPositionalEventRouter.html#aa230d57e4beea7bfa847bf4561473536"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="BeginInteraction"><param name="Local" value="classalbaPositionalEventRouter.html#acc0fae56e0fa0f291006177a796536c5"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="EndInteraction"><param name="Local" value="classalbaPositionalEventRouter.html#a7ab165a650e8f03a80c6af0154c7011c"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="ReleaseButton"><param name="Local" value="classalbaPositionalEventRouter.html#a90c4b199346c19eb34d5749c67c6735f"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetHandler"><param name="Local" value="classalbaPositionalEventRouter.html#a418e0cb94d5bb53ba0b3a4b8c2b07313"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="TraceCurrentHandler"><param name="Local" value="classalbaPositionalEventRouter.html#a0356c26f371608d70b12d6514f94bb7e"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="TraceHandler"><param name="Local" value="classalbaPositionalEventRouter.html#a69b77f3b1f4cfd4017535b3c3655a1da"><param name="ImageNumber" value="11"></OBJECT>
@@ -5750,7 +5693,7 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Tools"><param name="Local" value="classalbaPositionalEventRouter.html#ac6948cbb9d7c7194566174d6f3e03be9"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Interacting"><param name="Local" value="classalbaPositionalEventRouter.html#a5ca845ced5ba4fbd2bfc0c01a37d7d32"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_RWI"><param name="Local" value="classalbaPositionalEventRouter.html#a0051298c510dc65832d66ea92eca49fa"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Button"><param name="Local" value="classalbaPositionalEventRouter.html#acb2dcc73768bed80e8364c04ccf14c90"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ButtonsDown"><param name="Local" value="classalbaPositionalEventRouter.html#ad3d46113b28763fb9b1f8aa4753f1da2"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Handler"><param name="Local" value="classalbaPositionalEventRouter.html#ab335fd517ed7411d5cf2045d3343f9ff"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_HandlerIsBehavior"><param name="Local" value="classalbaPositionalEventRouter.html#a2d1efb0f8a2aae9de84d7e4ad09f7bb5"><param name="ImageNumber" value="11"></OBJECT>
       </UL>
@@ -5986,7 +5929,6 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="albaRefSys"><param name="Local" value="classalbaRefSys.html#a605fbbfe320cf783db482963248cff91"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="albaRefSys"><param name="Local" value="classalbaRefSys.html#a3d7f5e5c33ac8ddd057b5475a1bdfff4"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="albaRefSys"><param name="Local" value="classalbaRefSys.html#a9d3d5c58538e8bcb7a0cf1c43814761e"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="albaRefSys"><param name="Local" value="classalbaRefSys.html#af92e14ee3e5c4167d5f418f35d315d02"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="albaRefSys"><param name="Local" value="classalbaRefSys.html#ad122f3741e3226afeada3c93d71276e8"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="~albaRefSys"><param name="Local" value="classalbaRefSys.html#a8cf1455685e0eff3532704476de57d19"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="operator="><param name="Local" value="classalbaRefSys.html#aa9f72022cb1f972724b052ade9bddc7a"><param name="ImageNumber" value="11"></OBJECT>
@@ -5994,7 +5936,7 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTypeToCustom"><param name="Local" value="classalbaRefSys.html#ac5c0c81af24147d8bb46ceafb0a2d432"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTypeToCustom"><param name="Local" value="classalbaRefSys.html#a8f17cbd7dbcce17304f236e82b1777dc"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTypeToLocal"><param name="Local" value="classalbaRefSys.html#a17e75ce8ca3e120b96c0ce6c56f3d082"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTypeToView"><param name="Local" value="classalbaRefSys.html#a6605474d6185874a9a2c6b3dc9f7bee3"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTypeToView"><param name="Local" value="classalbaRefSys.html#a7f6a89bab3cd1147c637117ed51bbd24"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTypeToParent"><param name="Local" value="classalbaRefSys.html#a83721fc8116628a123324e87ed504904"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTypeToGlobal"><param name="Local" value="classalbaRefSys.html#a72d5948f813e076e24f50adfff602538"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetType"><param name="Local" value="classalbaRefSys.html#abb016ee82d06fb0af29a2dcc20c12157"><param name="ImageNumber" value="11"></OBJECT>
@@ -6004,8 +5946,6 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="GetMatrix"><param name="Local" value="classalbaRefSys.html#a2b2de42530fba070b9662befad2f2674"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetMatrix"><param name="Local" value="classalbaRefSys.html#a91602d3e28f46bab3026d63a88ff213e"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetMatrix"><param name="Local" value="classalbaRefSys.html#a7749861f4c26c733cbeb91a72b9d3bb2"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRenderer"><param name="Local" value="classalbaRefSys.html#afbb37f2ff16f50c964e41e47859f6075"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="GetRenderer"><param name="Local" value="classalbaRefSys.html#a107a4a61b75c29a4349e26b27a1d424a"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetVME"><param name="Local" value="classalbaRefSys.html#aa702c52bee4bcb486c74f9374aa97c72"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="GetVME"><param name="Local" value="classalbaRefSys.html#a502dd9d6adbe18ddf054d9d3143bafb1"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Print"><param name="Local" value="classalbaRefSys.html#a4059a3c626aa4c354ee71dfccf8456cf"><param name="ImageNumber" value="11"></OBJECT>
@@ -6014,8 +5954,7 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Initialize"><param name="Local" value="classalbaRefSys.html#a1c6b79bfe53fdf30ecd8efc9e8b67d5a"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Identity"><param name="Local" value="classalbaRefSys.html#aa583816ef8df3153d0aab2bc7b08f0ef"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Transform"><param name="Local" value="classalbaRefSys.html#a3801ccc327248067a13fb417009eb19e"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Renderer"><param name="Local" value="classalbaRefSys.html#a9c9ad9ac3e6c4383d80f1be0005d8815"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_VME"><param name="Local" value="classalbaRefSys.html#acb43d6940f566ca9ff6ed33b68526846"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_VME"><param name="Local" value="classalbaRefSys.html#a6ba7ebda1e81eefccd4c5be288a18348"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Type"><param name="Local" value="classalbaRefSys.html#ad0315ab327c078303342d9ff4471b893"><param name="ImageNumber" value="11"></OBJECT>
       </UL>
     <LI><OBJECT type="text/sitemap"><param name="Name" value="albaRelationalDatabaseAbstractConnector"><param name="Local" value="classalbaRelationalDatabaseAbstractConnector.html"><param name="ImageNumber" value="1"></OBJECT>
@@ -6173,6 +6112,7 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Initialize"><param name="Local" value="classalbaRWIBase.html#a29e227bb9dd61ae43973fb2f7c17707e"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Enable"><param name="Local" value="classalbaRWIBase.html#a721482da3395175f9b650aa0f0265581"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Disable"><param name="Local" value="classalbaRWIBase.html#a91a6b2b138eee82d1e4e62e4923cea7c"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="ReleaseButtons"><param name="Local" value="classalbaRWIBase.html#a868b0c59c71302902c19055e38d1623c"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Start"><param name="Local" value="classalbaRWIBase.html#a01b7ca5d885b07732ae8c9979ba5236f"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="UpdateSize"><param name="Local" value="classalbaRWIBase.html#aa567b93c8b0fa147a51fda6341616959"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="TerminateApp"><param name="Local" value="classalbaRWIBase.html#ae6ecca10786e8c8dae2f360fc1c1950f"><param name="ImageNumber" value="11"></OBJECT>
@@ -6851,7 +6791,6 @@
         <LI><OBJECT type="text/sitemap"><param name="Name" value="Text"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html#a30f715333d7ebd9b5296ac7853a2756b"><param name="ImageNumber" value="11"></OBJECT>
         <LI><OBJECT type="text/sitemap"><param name="Name" value="Label"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html#a4f74231a9f0156de5e642a1f28aadeac"><param name="ImageNumber" value="11"></OBJECT>
         <LI><OBJECT type="text/sitemap"><param name="Name" value="Renderer"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html#a297e4e07b9b4492ffa744384d0dee239"><param name="ImageNumber" value="11"></OBJECT>
-        <LI><OBJECT type="text/sitemap"><param name="Name" value="Rwi"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html#a7930922a1e595a131bcbb0fd6a8ce786"><param name="ImageNumber" value="11"></OBJECT>
         <LI><OBJECT type="text/sitemap"><param name="Name" value="Value"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html#ab90d3a1a1a303c60a6b33b3b99359444"><param name="ImageNumber" value="11"></OBJECT>
         </UL>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="MEASURE_INTERACTIONS"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bc"><param name="ImageNumber" value="1"></OBJECT>
@@ -6860,7 +6799,6 @@
         <LI><OBJECT type="text/sitemap"><param name="Name" value="ID_MEASURE_FINISHED"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bca40f4878960ffc80a5d39bdb8b7505890"><param name="ImageNumber" value="11"></OBJECT>
         <LI><OBJECT type="text/sitemap"><param name="Name" value="ID_MEASURE_ADDED"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bca7f777b7896b9ac50f77f13c032d7f516"><param name="ImageNumber" value="11"></OBJECT>
         <LI><OBJECT type="text/sitemap"><param name="Name" value="ID_MEASURE_CHANGED"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bca51db9d4e585ea2311f638700b9cc62d5"><param name="ImageNumber" value="11"></OBJECT>
-        <LI><OBJECT type="text/sitemap"><param name="Name" value="ID_MEASURE_MOVED"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bcad70a1c3429856c8ae04488aee7046d54"><param name="ImageNumber" value="11"></OBJECT>
         <LI><OBJECT type="text/sitemap"><param name="Name" value="ID_MEASURE_SELECTED"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bca06e749fdc77ed322f8fd435b75a2fc55"><param name="ImageNumber" value="11"></OBJECT>
         </UL>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="MEASURE_ACTIONS"><param name="Local" value="classalbaTool2DMeasure.html#ac55262f8686d949bd4cb43fa9c976116"><param name="ImageNumber" value="1"></OBJECT>
@@ -6936,16 +6874,13 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Show"><param name="Local" value="classalbaTool2DMeasure.html#a50b62cf0c5c412ae6ad82a68b9410f6a"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="ShowText"><param name="Local" value="classalbaTool2DMeasure.html#abe3d8aebee8938163c5809a4768780e5"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="ShowText"><param name="Local" value="classalbaTool2DMeasure.html#ad10eed4a426f6fc408cd5472ba402de6"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRendererAndView"><param name="Local" value="classalbaTool2DMeasure.html#a7288f1b122d24697f750c73e8139a9bb"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRenderer"><param name="Local" value="classalbaTool2DMeasure.html#a44f6890c1f9e4250885bd20dfbc5adf0"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Render"><param name="Local" value="classalbaTool2DMeasure.html#abb3d2eea348606f8ff165567f5d8cb45"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="GetCurrentRwi"><param name="Local" value="classalbaTool2DMeasure.html#ae8bdc11a9182d17c66afa48903980fe6"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="GetCurrentRwi"><param name="Local" value="classalbaTool2DMeasure.html#ab4cb008b7e15e6147724d10a6820bc21"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="GetCurrPlane"><param name="Local" value="classalbaTool2DMeasure.html#a173c594925c033d12dc81984e3c106c5"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetCurrPlane"><param name="Local" value="classalbaTool2DMeasure.html#a084f8049ec1671ec07b725c5ad437eca"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="ReDrawAll"><param name="Local" value="classalbaTool2DMeasure.html#a29cf78e5d6bfd93012f384159bf48e72"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetUpdateDistance"><param name="Local" value="classalbaTool2DMeasure.html#aa730bd2e6a5c9c9423b9f4e0e4ae3ae6"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetAction"><param name="Local" value="classalbaTool2DMeasure.html#a02d9e24576d9b926176e8956ebe6f3e2"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="InitRenderer"><param name="Local" value="classalbaTool2DMeasure.html#a58af40f698aa08f0a8fbbe87f08cb72f"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="InitRenderer"><param name="Local" value="classalbaTool2DMeasure.html#ab6b5a9fb010b71853f0451559aec6d75"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="DrawNewMeasure"><param name="Local" value="classalbaTool2DMeasure.html#af87f5c74fd85065f53c4fa8c0d275ef5"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="MoveMeasure"><param name="Local" value="classalbaTool2DMeasure.html#aedab184c29ee16668c1cf69c603219d0"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="EditMeasure"><param name="Local" value="classalbaTool2DMeasure.html#a62aecf1859bbbd3fa64acbd3696c2c70"><param name="ImageNumber" value="11"></OBJECT>
@@ -6975,6 +6910,7 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="albaTool2DMeasureTest"><param name="Local" value="classalbaTool2DMeasure.html#af08820a536a4b37a247441ae62c60f7e"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Measure2DVector"><param name="Local" value="classalbaTool2DMeasure.html#a1115ecb3198d31ae75900d39f270bcf1"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_MaxMeasures"><param name="Local" value="classalbaTool2DMeasure.html#a96fc30c4a25106495f2e84c6c21f0899"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Renderer"><param name="Local" value="classalbaTool2DMeasure.html#aec823a1f2fd471bb9d8cc33abb69cee1"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_CurrentRenderer"><param name="Local" value="classalbaTool2DMeasure.html#a0c674ade0c014c3d0e3afffa120e67c4"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_AllRenderersVector"><param name="Local" value="classalbaTool2DMeasure.html#a2c1ea087bb0825d12b2eaa56d6546b7f"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Coordinate"><param name="Local" value="classalbaTool2DMeasure.html#a62a1ef6d877839b7943448e65df87718"><param name="ImageNumber" value="11"></OBJECT>
@@ -6985,15 +6921,11 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_CurrPoint"><param name="Local" value="classalbaTool2DMeasure.html#a3a7bfc5d3b9b2017023c34f6bb8d4205"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_OldLineP1"><param name="Local" value="classalbaTool2DMeasure.html#a6a061838c0f66fef2fbb3eb5434046b3"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_OldLineP2"><param name="Local" value="classalbaTool2DMeasure.html#abbea571cd53d2993fc375672efac2709"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Bounds"><param name="Local" value="classalbaTool2DMeasure.html#a563ccf57fcc6e7e05ffd0402e4841e16"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_IsInBound"><param name="Local" value="classalbaTool2DMeasure.html#ad2442b075a524e1fc3bb880703600892"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ButtonDownInside"><param name="Local" value="classalbaTool2DMeasure.html#a609fccd9b5dc2daf509a7381bcb87cea"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_StartMousePosition"><param name="Local" value="classalbaTool2DMeasure.html#ab8f5401fff955f416994afdb215cbe30"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_EndMeasure"><param name="Local" value="classalbaTool2DMeasure.html#ab70a668fb72994df098269deb255fe3b"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ParallelView"><param name="Local" value="classalbaTool2DMeasure.html#a071d08271d99c77c7fdf00c26025241d"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ViewPlaneNormal"><param name="Local" value="classalbaTool2DMeasure.html#a043df38d251c3873a0f73c5fc9bd11f8"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_CurrPlane"><param name="Local" value="classalbaTool2DMeasure.html#a1bf68ba5c6e5fa9c5890e2dbe012fbd3"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ParallelScale_OnStart"><param name="Local" value="classalbaTool2DMeasure.html#a4408f25f643d03ca72baf42b384be3ce"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_CurrMeasure"><param name="Local" value="classalbaTool2DMeasure.html#acb5987b9ab51c329dd0b7b79a69df62e"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_AddMeasurePhase_Counter"><param name="Local" value="classalbaTool2DMeasure.html#a5b93a621c7dd2fe9e90142412a2bbc56"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_MeasureValue"><param name="Local" value="classalbaTool2DMeasure.html#acf97b364531b7d6b9b325f53e2dd6d51"><param name="ImageNumber" value="11"></OBJECT>
@@ -7431,8 +7363,8 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="IsInteracting"><param name="Local" value="classalbaToolCamera.html#a3c751d6e7929d02fddb1b4c7ea76b33e"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="GetMotion"><param name="Local" value="classalbaToolCamera.html#a64d90f0e7ffe54be8de1a85072608632"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="SetAutoResetClippingRange"><param name="Local" value="classalbaToolCamera.html#a8ec9c51098535a5444d0dd40eb3a021a"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="Start"><param name="Local" value="classalbaToolCamera.html#a84c2c92162edd6dfa71a4c3a8eaef64b"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="Stop"><param name="Local" value="classalbaToolCamera.html#ace05b1c0204a646d8c0823273c0c5a80"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="Start"><param name="Local" value="classalbaToolCamera.html#a760872742902e8dad34ca1bf598c1f66"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="Stop"><param name="Local" value="classalbaToolCamera.html#a69cdb779da437771059512afc34bb1ba"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Rotate"><param name="Local" value="classalbaToolCamera.html#ad4de844827a6ffbb74e28f8309c719b5"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Spin"><param name="Local" value="classalbaToolCamera.html#a7ff00de1bd57d95d1b200f104f5a59c3"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Pan"><param name="Local" value="classalbaToolCamera.html#a2f01f187782f9ee0810b3bd95743d6e8"><param name="ImageNumber" value="11"></OBJECT>
@@ -7440,8 +7372,11 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="CameraChanged"><param name="Local" value="classalbaToolCamera.html#a39f5643085d908f81de13fc7051a2f57"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="ResetClippingRange"><param name="Local" value="classalbaToolCamera.html#a373348a107055a4e83ccacd23c9c8d50"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Interacting"><param name="Local" value="classalbaToolCamera.html#a73607b0faf6f8e186a80007c92f8e926"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Renderer"><param name="Local" value="classalbaToolCamera.html#a518e482ea0e9ea4036fa2f0ddfcdf7e1"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_View"><param name="Local" value="classalbaToolCamera.html#a2b3e12ddfec80fc18b251fad6a5f93ce"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_CurrentCamera"><param name="Local" value="classalbaToolCamera.html#a089b85a1540695241213a3031e97112b"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Motion"><param name="Local" value="classalbaToolCamera.html#a243dd73bb6685be982d30bb84538c8f7"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_MotionButton"><param name="Local" value="classalbaToolCamera.html#af555fec4bd8f7566029eac88c8b4099a"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_MousePose"><param name="Local" value="classalbaToolCamera.html#adc8e803ad4665d1047b8c7411fa9fcc2"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_LastMousePose"><param name="Local" value="classalbaToolCamera.html#a2ceeb8af78d53a1a19113e3eb17f580e"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_MotionFactor"><param name="Local" value="classalbaToolCamera.html#aac94e92b353389ee9fcc26d58ae807d1"><param name="ImageNumber" value="11"></OBJECT>
@@ -7456,7 +7391,7 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="OnLeftButtonDownImpl"><param name="Local" value="classalbaToolDICOMImporter.html#ae332753bec7598a80358e3fad84d0d5a"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="OnDragImpl"><param name="Local" value="classalbaToolDICOMImporter.html#a47cb2f55135807e3884787a4b14fa892"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="OnLeftButtonUpImpl"><param name="Local" value="classalbaToolDICOMImporter.html#ab59062220d3ff6d737e8fd92ddd987ae"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRendererAndView"><param name="Local" value="classalbaToolDICOMImporter.html#a7ef1c41e60a9ee698c197a60c231a419"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRenderer"><param name="Local" value="classalbaToolDICOMImporter.html#aea71dcbeee14ba725b21ab4b756729f2"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="OnPush"><param name="Local" value="classalbaToolDICOMImporter.html#a549738c38b340f59d4cf1fee0a6ce9ce"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="OnPop"><param name="Local" value="classalbaToolDICOMImporter.html#a34f5dd5dfc7b2ca1f2f71c0f27a3b299"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="GetPlaneBounds"><param name="Local" value="classalbaToolDICOMImporter.html#a2cea27b2072974c4b4894d1a59fd26d7"><param name="ImageNumber" value="11"></OBJECT>
@@ -7471,6 +7406,7 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_SideToBeDragged"><param name="Local" value="classalbaToolDICOMImporter.html#ad08522935ebd4baf871e6dad7c8bb759"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_SliceSize"><param name="Local" value="classalbaToolDICOMImporter.html#a07a68e792c9fc214e3f81bbaceadcffa"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Delta"><param name="Local" value="classalbaToolDICOMImporter.html#af1763b0fcc6ab86f9368b0f9c6c0eb0c"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Renderer"><param name="Local" value="classalbaToolDICOMImporter.html#a04bb4fa95f3be261188e58bf7ac84dcd"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_CurrentArrow"><param name="Local" value="classalbaToolDICOMImporter.html#ac18e4ad4256cec2d47daf04354756f4a"><param name="ImageNumber" value="11"></OBJECT>
       </UL>
     <LI><OBJECT type="text/sitemap"><param name="Name" value="albaToolExtractIsosurface"><param name="Local" value="classalbaToolExtractIsosurface.html"><param name="ImageNumber" value="1"></OBJECT>
@@ -7526,7 +7462,7 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="OnRightButtonUpImpl"><param name="Local" value="classalbaToolSegmentation.html#a3eb24e0d5f5c815810bce3a1e6a64d92"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="OnDragImpl"><param name="Local" value="classalbaToolSegmentation.html#aba0949147e1329d415ff8886f493fc35"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="OnKey"><param name="Local" value="classalbaToolSegmentation.html#a0e08ba9ea705404c7610681e8de5862c"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="SendPickingInformation"><param name="Local" value="classalbaToolSegmentation.html#ab7230f07725040c0c986759f45cc5f4c"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="SendPickingInformation"><param name="Local" value="classalbaToolSegmentation.html#a08a1099acca49fafb625486f04ccb2bb"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_IsPicking"><param name="Local" value="classalbaToolSegmentation.html#a57208ed2451259307f6f52d706a3f860"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_PickPosition"><param name="Local" value="classalbaToolSegmentation.html#ad042e5ebc541b7b50a77ae565c669cf4"><param name="ImageNumber" value="11"></OBJECT>
       </UL>
@@ -9957,7 +9893,6 @@
         <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGizmoCrossTranslatePlane"><param name="Local" value="classalbaGizmoCrossTranslatePlane.html"><param name="ImageNumber" value="11"></OBJECT>
         <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGizmoInteractionDebugger"><param name="Local" value="classalbaGizmoInteractionDebugger.html"><param name="ImageNumber" value="11"></OBJECT>
         <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGizmoPath"><param name="Local" value="classalbaGizmoPath.html"><param name="ImageNumber" value="11"></OBJECT>
-        <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGizmoPathRuler"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="ImageNumber" value="11"></OBJECT>
         <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGizmoPolylineGraph"><param name="Local" value="classalbaGizmoPolylineGraph.html"><param name="ImageNumber" value="11"></OBJECT>
         <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGizmoROI"><param name="Local" value="classalbaGizmoROI.html"><param name="ImageNumber" value="11"></OBJECT>
         <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGizmoRotate"><param name="Local" value="classalbaGizmoRotate.html"><param name="ImageNumber" value="11"></OBJECT>
@@ -14294,6 +14229,7 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Initialize"><param name="Local" value="classalbaRWIBase.html#a29e227bb9dd61ae43973fb2f7c17707e"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Enable"><param name="Local" value="classalbaRWIBase.html#a721482da3395175f9b650aa0f0265581"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Disable"><param name="Local" value="classalbaRWIBase.html#a91a6b2b138eee82d1e4e62e4923cea7c"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="ReleaseButtons"><param name="Local" value="classalbaRWIBase.html#a868b0c59c71302902c19055e38d1623c"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Start"><param name="Local" value="classalbaRWIBase.html#a01b7ca5d885b07732ae8c9979ba5236f"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="UpdateSize"><param name="Local" value="classalbaRWIBase.html#aa567b93c8b0fa147a51fda6341616959"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="TerminateApp"><param name="Local" value="classalbaRWIBase.html#ae6ecca10786e8c8dae2f360fc1c1950f"><param name="ImageNumber" value="11"></OBJECT>
@@ -18958,7 +18894,6 @@
               </UL>
             <LI><OBJECT type="text/sitemap"><param name="Name" value="albaActor2dStackHelper"><param name="Local" value="classalbaActor2dStackHelper.html"><param name="ImageNumber" value="1"></OBJECT>
               <UL>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="albaActor2dStackHelper"><param name="Local" value="classalbaActor2dStackHelper.html#a70beb18a0357a20a099324ca51608a92"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="albaActor2dStackHelper"><param name="Local" value="classalbaActor2dStackHelper.html#ad1e8ebce645e24e9e39c4249a3eca95a"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="~albaActor2dStackHelper"><param name="Local" value="classalbaActor2dStackHelper.html#a80ad315c45fcd9b9bcd0846522f80453"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="GetSourceAlgorithm"><param name="Local" value="classalbaActor2dStackHelper.html#a75eef9ec395782e12e830b71f38855ea"><param name="ImageNumber" value="11"></OBJECT>
@@ -18968,7 +18903,6 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetColor"><param name="Local" value="classalbaActor2dStackHelper.html#ac43fc1f11a5dbcc8ea6ab63580ee84f3"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetVisibility"><param name="Local" value="classalbaActor2dStackHelper.html#a18e73a42506382281450b459c860f23d"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="GetRenderer"><param name="Local" value="classalbaActor2dStackHelper.html#abc95168cdc591e2038ef2a9ed2af3f07"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRenderer"><param name="Local" value="classalbaActor2dStackHelper.html#aeefbee060e86479eaf76a0c62f64d7c4"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Source"><param name="Local" value="classalbaActor2dStackHelper.html#aa8653e490dc71c7b20c6ee329b2823e5"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Mapper"><param name="Local" value="classalbaActor2dStackHelper.html#a08791dda6cbcf3ad7e9c6cbd3cacad53"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Actor"><param name="Local" value="classalbaActor2dStackHelper.html#a43550b721c0608040201377cef13acd0"><param name="ImageNumber" value="11"></OBJECT>
@@ -19028,7 +18962,6 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Set2DModality"><param name="Local" value="classalbaBehaviorProsthesis.html#aa2a10ebfcedd93e0d72865b164db21d6"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="PrepareTransform"><param name="Local" value="classalbaBehaviorProsthesis.html#ac502807732848daf200b04dcc97380c3"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="TrackballRotate"><param name="Local" value="classalbaBehaviorProsthesis.html#aa152748ab180fc9713f667039edae139"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="TrackballRoll"><param name="Local" value="classalbaBehaviorProsthesis.html#af47163d97cff7766413eb86473370481"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Modality2D"><param name="Local" value="classalbaBehaviorProsthesis.html#ac4d5aebb78fc87c5f131ac88c9de4b89"><param name="ImageNumber" value="11"></OBJECT>
               </UL>
             </UL>
@@ -19057,7 +18990,6 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRefSysVME"><param name="Local" value="classalbaBehaviorRotateTranslate.html#a32a50428f245b3c8d8e9e5ef69bed1d2"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRotationConstraint"><param name="Local" value="classalbaBehaviorRotateTranslate.html#a7c4c22205e7383f7e7df8e32e26aeb6a"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTranslationConstraint"><param name="Local" value="classalbaBehaviorRotateTranslate.html#a6f1d2737998538e925299db2daa4aebd"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRendererAndView"><param name="Local" value="classalbaBehaviorRotateTranslate.html#a97a38aa71abbdc35fe685ee1dc4ed7bd"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="PrepareTransform"><param name="Local" value="classalbaBehaviorRotateTranslate.html#a1a8e780e72a11536b9242db6e697a563"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_RollConstraint"><param name="Local" value="classalbaBehaviorRotateTranslate.html#a9eaafa72e092c5d8ff063ed0ca9a2706"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_RollEnabled"><param name="Local" value="classalbaBehaviorRotateTranslate.html#a89b6bef2a44eaea7366317f3988251bc"><param name="ImageNumber" value="11"></OBJECT>
@@ -19082,9 +19014,6 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="albaBehaviorTransform"><param name="Local" value="classalbaBehaviorTransform.html#abea2a4dc3789e9955a87d67b2d6cdd9e"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="~albaBehaviorTransform"><param name="Local" value="classalbaBehaviorTransform.html#aac448222e2d56254e218a810d3cb6970"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="albaTypeMacro"><param name="Local" value="classalbaBehaviorTransform.html#af0e891adba38e220a519070125c60731"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="GetTargetRefSys"><param name="Local" value="classalbaBehaviorTransform.html#a8894c12cd196dcb103f7a89ae65a146b"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTargetRefSys"><param name="Local" value="classalbaBehaviorTransform.html#a485b2210880d5056636fcc21f089d848"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTargetRefSys"><param name="Local" value="classalbaBehaviorTransform.html#ae6e527b6bf06358e4b0286cea59b2ccd"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetPivotRefSys"><param name="Local" value="classalbaBehaviorTransform.html#a1a03120add24b0baf0be3931a07b7522"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetPivotRefSys"><param name="Local" value="classalbaBehaviorTransform.html#ad3caf29e3a32916c24048e8f51f10fa7"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="GetPivotRefSys"><param name="Local" value="classalbaBehaviorTransform.html#ade5ac110b3dbd49ce35b99c09961d7ec"><param name="ImageNumber" value="11"></OBJECT>
@@ -19099,7 +19028,6 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="GetResultMatrix"><param name="Local" value="classalbaBehaviorTransform.html#a0c5df3b1a1ee1598c92bf630232fc4aa"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetResultTransform"><param name="Local" value="classalbaBehaviorTransform.html#a769d66db74576e9ef5da47d5561a22e4"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="GetResultTransform"><param name="Local" value="classalbaBehaviorTransform.html#adf2fa4ca82e7231e4d989833f30a66a6"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRendererAndView"><param name="Local" value="classalbaBehaviorTransform.html#ad91737e1ec1d7e94464bd003e6bc1ca9"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetVME"><param name="Local" value="classalbaBehaviorTransform.html#af8486211ddc49f412f32c0ef5b1a0038"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetSurfaceSnap"><param name="Local" value="classalbaBehaviorTransform.html#aff3a105d0316be9129e34b79a4eb06e7"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="GetSurfaceSnap"><param name="Local" value="classalbaBehaviorTransform.html#a7a46a2b9d2e433177b81ba753714de65"><param name="ImageNumber" value="11"></OBJECT>
@@ -19119,9 +19047,6 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="OnButtonUpAction"><param name="Local" value="classalbaBehaviorTransform.html#a3c395848ea2e86c8a59727b3bd3504e7"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SendTransformMatrix"><param name="Local" value="classalbaBehaviorTransform.html#a94c8a96ffa60021885eec93ab170f4dd"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetCurrentCamera"><param name="Local" value="classalbaBehaviorTransform.html#a057a44c88a845398ca9c3f13dd551cb9"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetResultMatrixConcatenationSemanticToPostMultiply"><param name="Local" value="classalbaBehaviorTransform.html#af91c7da6d7967188ee351fa6a76a8f0c"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetResultMatrixConcatenationSemanticToPreMultiply"><param name="Local" value="classalbaBehaviorTransform.html#ab724aa114fe0f879eacd5e44f7eb61cb"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="GetResultMatrixConcatenationSemantic"><param name="Local" value="classalbaBehaviorTransform.html#a163690d4c0357bf19e0cbfe72eeede3d"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetResultMatrixConcatenation"><param name="Local" value="classalbaBehaviorTransform.html#adcbb60986701ac13fa8206921cd74c8d"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="GetResultMatrixConcatenation"><param name="Local" value="classalbaBehaviorTransform.html#ad222d8efd8e0663a03f60d21dbfa787f"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="ResultMatrixConcatenationOn"><param name="Local" value="classalbaBehaviorTransform.html#a18ca7dcd0b5c418daf8dc65631dbfa73"><param name="ImageNumber" value="11"></OBJECT>
@@ -19131,7 +19056,6 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="StopTransform"><param name="Local" value="classalbaBehaviorTransform.html#aadacc8c3c8dc68c7552342eeab9c61c7"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Translate"><param name="Local" value="classalbaBehaviorTransform.html#abc30deea560e1cc77e9bd92855bc9138"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Rotate"><param name="Local" value="classalbaBehaviorTransform.html#ab23a6055ba46affe51f8522d6a22a921"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="Scale"><param name="Local" value="classalbaBehaviorTransform.html#ac562f3f6264d9f565fa7e6d172354706"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="BinarySearch"><param name="Local" value="classalbaBehaviorTransform.html#a666d859fd6853850a6baa8936a13d53c"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="TrackballRotate"><param name="Local" value="classalbaBehaviorTransform.html#a9ed953582e29d5bc3014600b795b3309"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="TrackballTranslate"><param name="Local" value="classalbaBehaviorTransform.html#a351dfc02989a484dad378e24586f1a76"><param name="ImageNumber" value="11"></OBJECT>
@@ -19140,6 +19064,8 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="PickUnderVME"><param name="Local" value="classalbaBehaviorTransform.html#a5e6a51b2ebacc4e46c71ebd3976a2c6e"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="NormalOnSurface"><param name="Local" value="classalbaBehaviorTransform.html#aad7941bdd010e2bc3f2b91ed9ddb323c"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TransformButton"><param name="Local" value="classalbaBehaviorTransform.html#a14f5f262f5e062f0618130e83af02d10"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Renderer"><param name="Local" value="classalbaBehaviorTransform.html#a2d8c684354fe2d7288d0bc32918e87d6"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_View"><param name="Local" value="classalbaBehaviorTransform.html#a052025ba9dd0307eafc2bddce9931605"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_CurrentRotationConstraint"><param name="Local" value="classalbaBehaviorTransform.html#a0c299521d12fc0531182575041b6d1bd"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_LastDragPos"><param name="Local" value="classalbaBehaviorTransform.html#a3b29f0d2d3ebd88ead61a4a408f243ab"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_HelperPointStatus"><param name="Local" value="classalbaBehaviorTransform.html#a86be4481fda20486f61ee70656ffda9d"><param name="ImageNumber" value="11"></OBJECT>
@@ -19147,7 +19073,6 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TranslationConstraint"><param name="Local" value="classalbaBehaviorTransform.html#a18e751a68d13f22b8dec594d72fa6031"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_RotationConstraint"><param name="Local" value="classalbaBehaviorTransform.html#a97b6cef2485828f8a90153ad36db5580"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ScaleConstraint"><param name="Local" value="classalbaBehaviorTransform.html#a897fa41bc22dc91aa9071bf4843c2356"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TargetRefSys"><param name="Local" value="classalbaBehaviorTransform.html#a665f32cadc7554d67a093ea897e530bc"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_PivotRefSys"><param name="Local" value="classalbaBehaviorTransform.html#a26ebc7bce9a6f6b4fb85c40306d6daf0"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ResultTransform"><param name="Local" value="classalbaBehaviorTransform.html#a918db9e0cc855abb638c5da84c21881c"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TranslationFlag"><param name="Local" value="classalbaBehaviorTransform.html#a4e2ae438b9cdb97fe7d885429bf75aa2"><param name="ImageNumber" value="11"></OBJECT>
@@ -19156,7 +19081,6 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_SurfaceNormal"><param name="Local" value="classalbaBehaviorTransform.html#a88a4bc2785842dfc06a7086e43033626"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ConstrainRefSys"><param name="Local" value="classalbaBehaviorTransform.html#a525e792b87f5876718520e6e3cfa61b0"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ResultMatrix"><param name="Local" value="classalbaBehaviorTransform.html#a1ffabb3ba191ce640979ca8b7a9130e6"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ResultMatrixConcatenationSemantic"><param name="Local" value="classalbaBehaviorTransform.html#ac308fc1cf3f967fae23d4ca9809f7f5e"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_LastX"><param name="Local" value="classalbaBehaviorTransform.html#aabf5534a98bace991df668631211410e"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_LastY"><param name="Local" value="classalbaBehaviorTransform.html#a45f75e3081c6456c9b0dfef871e61f73"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_MousePointer2DPosition"><param name="Local" value="classalbaBehaviorTransform.html#af4b015fc1b375024d410b2b14f17b7ad"><param name="ImageNumber" value="11"></OBJECT>
@@ -19939,49 +19863,6 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TextSidePosition"><param name="Local" value="classalbaGizmoPath.html#ae7a33444f564b30596de217c15a23e8d"><param name="ImageNumber" value="11"></OBJECT>
               </UL>
             </UL>
-          <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGizmoPathRuler.h"><param name="Local" value="albaGizmoPathRuler_8h.html"><param name="ImageNumber" value="1"></OBJECT>
-            <UL>
-            <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGizmoPathRuler"><param name="Local" value="classalbaGizmoPathRuler.html"><param name="ImageNumber" value="1"></OBJECT>
-              <UL>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGizmoPathRuler"><param name="Local" value="classalbaGizmoPathRuler.html#ae682e1b2139069c1095d2d4f77720724"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="~albaGizmoPathRuler"><param name="Local" value="classalbaGizmoPathRuler.html#a7d146d55d273371a3c254e53f065ab9e"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetCurvilinearAbscissa"><param name="Local" value="classalbaGizmoPathRuler.html#afbca70c786a738f3cfc10272efd504f6"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="GetCurvilinearAbscissa"><param name="Local" value="classalbaGizmoPathRuler.html#adb9a347464c316257ebcfb3a26d99e42"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="GetGizmoPathCurvilinearAbscissa"><param name="Local" value="classalbaGizmoPathRuler.html#a56b175c1206881c02a2d5885647d5477"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetConstraintPolyline"><param name="Local" value="classalbaGizmoPathRuler.html#a1410fbdec60e567d3bf9a52ff25db1e7"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTicksHeigth"><param name="Local" value="classalbaGizmoPathRuler.html#a1f684b02f415e729efc2ebfab382297b"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="GetTicksHeigth"><param name="Local" value="classalbaGizmoPathRuler.html#a069efb3f45ea063e78cc8e26bfd00494"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTicksDistance"><param name="Local" value="classalbaGizmoPathRuler.html#a9b6d8feca023e03a47ef56c43fed519a"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="GetTicksDistance"><param name="Local" value="classalbaGizmoPathRuler.html#a042e4c74cd6490426962e8f54e2ff7bd"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="GetTicksNumber"><param name="Local" value="classalbaGizmoPathRuler.html#addeb31caa93083071f800e8acee2e85b"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetColor"><param name="Local" value="classalbaGizmoPathRuler.html#ab71ff45ccf5d24fdf0e490ea14b42bed"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetColor"><param name="Local" value="classalbaGizmoPathRuler.html#a7430e2e2e66c079486d4a9c07037f51b"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetColor"><param name="Local" value="classalbaGizmoPathRuler.html#adc630f5d070de27aead67a0fad2f0d9d"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="HighlightExtremes"><param name="Local" value="classalbaGizmoPathRuler.html#a50feecdadfa3b8ed8822910bdb133c02"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="HighlightExtremes"><param name="Local" value="classalbaGizmoPathRuler.html#a76d93a061059f2a2f987a2ea22f32000"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetInput"><param name="Local" value="classalbaGizmoPathRuler.html#a458bd7c8e5d7ad0e7219bc4bbf7a20c9"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="OnEvent"><param name="Local" value="classalbaGizmoPathRuler.html#ad0fd20e3c1d1f808ab0fe118fdf29671"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="Show"><param name="Local" value="classalbaGizmoPathRuler.html#aed451833543c1ea91179ecacbf0da055"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="GetOutput"><param name="Local" value="classalbaGizmoPathRuler.html#a24bc5899a46da8698a6b2fe2679a72a5"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetAbsPose"><param name="Local" value="classalbaGizmoPathRuler.html#a524ed40d1b6ccc80cefdfbc875f343b5"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="GetAbsPose"><param name="Local" value="classalbaGizmoPathRuler.html#afe605ea6a8466a3befd4d88c1dc971a9"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="GetGui"><param name="Local" value="classalbaGizmoPathRuler.html#a655c8c8724338801f336de7768975319"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetGizmoLabelsVisibility"><param name="Local" value="classalbaGizmoPathRuler.html#afbe68aee908f580c236df25fe5867f47"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="ResetLabelsVisibility"><param name="Local" value="classalbaGizmoPathRuler.html#ae6e83770aa5a4e52e979caed8751e53f"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="CustomIndexLabelVisibility"><param name="Local" value="classalbaGizmoPathRuler.html#af005a852c75e750cc1edd1c1a8599029"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="BuildGizmos"><param name="Local" value="classalbaGizmoPathRuler.html#aebb820cade8d4fc5fa05a04983c3ab6c"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="DestroyGizmos"><param name="Local" value="classalbaGizmoPathRuler.html#a28a6b6ca0038ea68cf737ecfc8f1758d"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="OnEventGizmoGui"><param name="Local" value="classalbaGizmoPathRuler.html#aa7cdde8c8bf489d799b3c49b66604d2b"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="OnEventGizmoComponents"><param name="Local" value="classalbaGizmoPathRuler.html#ab1e8eeb86ae36879fff1b6d6aa58a2dd"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TicksNumber"><param name="Local" value="classalbaGizmoPathRuler.html#af3d278cb632d4c4668760a9ec92aa186"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_OriginTickID"><param name="Local" value="classalbaGizmoPathRuler.html#ab0b580267c9b1572827729105633e3aa"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TicksHeigth"><param name="Local" value="classalbaGizmoPathRuler.html#acaaf0b00f92cfaf6712e3a7f8d3d157d"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TicksDistance"><param name="Local" value="classalbaGizmoPathRuler.html#af484857ce2e6a5f15fc38ab1dc0ae677"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_CurvilinearAbscissa"><param name="Local" value="classalbaGizmoPathRuler.html#a86e73fa10d10602dd709f621a3ac6f41"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_EnableShorterTicks"><param name="Local" value="classalbaGizmoPathRuler.html#a6602bbb816b8ff3a0f82a83aa092816b"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_GizmoPathVector"><param name="Local" value="classalbaGizmoPathRuler.html#a4199ff04cd025e57763404caa5439cc0"><param name="ImageNumber" value="11"></OBJECT>
-              </UL>
-            </UL>
           <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGizmoPolylineGraph.h"><param name="Local" value="albaGizmoPolylineGraph_8h.html"><param name="ImageNumber" value="1"></OBJECT>
             <UL>
             <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGizmoPolylineGraph"><param name="Local" value="classalbaGizmoPolylineGraph.html"><param name="ImageNumber" value="1"></OBJECT>
@@ -20653,18 +20534,13 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="albaInteractionAgent"><param name="Local" value="classalbaInteractionAgent.html#a47765150c544eb02ceaba1cbc3e5f39d"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="~albaInteractionAgent"><param name="Local" value="classalbaInteractionAgent.html#ada89fbf9dcbe0aa0ba906301f1f8ad96"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="albaAbstractTypeMacro"><param name="Local" value="classalbaInteractionAgent.html#a1f369173a9c0b402d98d22bacec38502"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRendererAndView"><param name="Local" value="classalbaInteractionAgent.html#a317acbd800078ca95bf8386bad737f79"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="GetRenderer"><param name="Local" value="classalbaInteractionAgent.html#a3d626411809ba29da753959860278281"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="GetView"><param name="Local" value="classalbaInteractionAgent.html#a57218d7d0eef3a20d6759ca88045fc69"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetModifierKeys"><param name="Local" value="classalbaInteractionAgent.html#a2cb860248659972e6c43ab8d4b14d22c"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="GetCtrlDown"><param name="Local" value="classalbaInteractionAgent.html#a6da21f20e1b4f6c144abaccde5590ef4"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="GetAltDown"><param name="Local" value="classalbaInteractionAgent.html#a2174d4385635e572029114e5f6ce6d48"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="GetShiftDown"><param name="Local" value="classalbaInteractionAgent.html#ab781547a6be9710333f502353254f664"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="ComputeDisplayToWorld"><param name="Local" value="classalbaInteractionAgent.html#a0ad1a6467a9e0dd57792e7df614b53e1"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="ComputeWorldToDisplay"><param name="Local" value="classalbaInteractionAgent.html#adcf76abc009661ebe2d6f16b74b7db9d"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="ComputeDisplayToWorld"><param name="Local" value="classalbaInteractionAgent.html#a4d7e647f58d9d65e64761962d12b0b1a"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="ComputeWorldToDisplay"><param name="Local" value="classalbaInteractionAgent.html#a27de59eea20d9564aea68a9d5b5c1601"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SendPickedPointEvent"><param name="Local" value="classalbaInteractionAgent.html#adb052240ee4cbeb5d824411dff08ca1e"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_View"><param name="Local" value="classalbaInteractionAgent.html#a7bb6bbd1c0c6461b5eb7bdf22fafbd53"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Renderer"><param name="Local" value="classalbaInteractionAgent.html#a871e51f0850094b60dfab3e7c5b563b3"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_CtrlDown"><param name="Local" value="classalbaInteractionAgent.html#af3631058973216852a8842b8055d2eda"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_AltDown"><param name="Local" value="classalbaInteractionAgent.html#a08cfe3164b49e6b4efbe88013c8c55a8"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ShiftDown"><param name="Local" value="classalbaInteractionAgent.html#a2fc327da7f16fc605fec3610fbc031ec"><param name="ImageNumber" value="11"></OBJECT>
@@ -20773,7 +20649,7 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="GetLastEventTrace"><param name="Local" value="classalbaPositionalEventRouter.html#aa1ae3253b391cff07f7abede70db0cde"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="PickBehavior"><param name="Local" value="classalbaPositionalEventRouter.html#aa230d57e4beea7bfa847bf4561473536"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="BeginInteraction"><param name="Local" value="classalbaPositionalEventRouter.html#acc0fae56e0fa0f291006177a796536c5"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="EndInteraction"><param name="Local" value="classalbaPositionalEventRouter.html#a7ab165a650e8f03a80c6af0154c7011c"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="ReleaseButton"><param name="Local" value="classalbaPositionalEventRouter.html#a90c4b199346c19eb34d5749c67c6735f"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetHandler"><param name="Local" value="classalbaPositionalEventRouter.html#a418e0cb94d5bb53ba0b3a4b8c2b07313"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="TraceCurrentHandler"><param name="Local" value="classalbaPositionalEventRouter.html#a0356c26f371608d70b12d6514f94bb7e"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="TraceHandler"><param name="Local" value="classalbaPositionalEventRouter.html#a69b77f3b1f4cfd4017535b3c3655a1da"><param name="ImageNumber" value="11"></OBJECT>
@@ -20787,7 +20663,7 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Tools"><param name="Local" value="classalbaPositionalEventRouter.html#ac6948cbb9d7c7194566174d6f3e03be9"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Interacting"><param name="Local" value="classalbaPositionalEventRouter.html#a5ca845ced5ba4fbd2bfc0c01a37d7d32"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_RWI"><param name="Local" value="classalbaPositionalEventRouter.html#a0051298c510dc65832d66ea92eca49fa"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Button"><param name="Local" value="classalbaPositionalEventRouter.html#acb2dcc73768bed80e8364c04ccf14c90"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ButtonsDown"><param name="Local" value="classalbaPositionalEventRouter.html#ad3d46113b28763fb9b1f8aa4753f1da2"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Handler"><param name="Local" value="classalbaPositionalEventRouter.html#ab335fd517ed7411d5cf2045d3343f9ff"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_HandlerIsBehavior"><param name="Local" value="classalbaPositionalEventRouter.html#a2d1efb0f8a2aae9de84d7e4ad09f7bb5"><param name="ImageNumber" value="11"></OBJECT>
               </UL>
@@ -20800,7 +20676,6 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="albaRefSys"><param name="Local" value="classalbaRefSys.html#a605fbbfe320cf783db482963248cff91"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="albaRefSys"><param name="Local" value="classalbaRefSys.html#a3d7f5e5c33ac8ddd057b5475a1bdfff4"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="albaRefSys"><param name="Local" value="classalbaRefSys.html#a9d3d5c58538e8bcb7a0cf1c43814761e"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="albaRefSys"><param name="Local" value="classalbaRefSys.html#af92e14ee3e5c4167d5f418f35d315d02"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="albaRefSys"><param name="Local" value="classalbaRefSys.html#ad122f3741e3226afeada3c93d71276e8"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="~albaRefSys"><param name="Local" value="classalbaRefSys.html#a8cf1455685e0eff3532704476de57d19"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="operator="><param name="Local" value="classalbaRefSys.html#aa9f72022cb1f972724b052ade9bddc7a"><param name="ImageNumber" value="11"></OBJECT>
@@ -20808,7 +20683,7 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTypeToCustom"><param name="Local" value="classalbaRefSys.html#ac5c0c81af24147d8bb46ceafb0a2d432"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTypeToCustom"><param name="Local" value="classalbaRefSys.html#a8f17cbd7dbcce17304f236e82b1777dc"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTypeToLocal"><param name="Local" value="classalbaRefSys.html#a17e75ce8ca3e120b96c0ce6c56f3d082"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTypeToView"><param name="Local" value="classalbaRefSys.html#a6605474d6185874a9a2c6b3dc9f7bee3"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTypeToView"><param name="Local" value="classalbaRefSys.html#a7f6a89bab3cd1147c637117ed51bbd24"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTypeToParent"><param name="Local" value="classalbaRefSys.html#a83721fc8116628a123324e87ed504904"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetTypeToGlobal"><param name="Local" value="classalbaRefSys.html#a72d5948f813e076e24f50adfff602538"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetType"><param name="Local" value="classalbaRefSys.html#abb016ee82d06fb0af29a2dcc20c12157"><param name="ImageNumber" value="11"></OBJECT>
@@ -20818,8 +20693,6 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="GetMatrix"><param name="Local" value="classalbaRefSys.html#a2b2de42530fba070b9662befad2f2674"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetMatrix"><param name="Local" value="classalbaRefSys.html#a91602d3e28f46bab3026d63a88ff213e"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetMatrix"><param name="Local" value="classalbaRefSys.html#a7749861f4c26c733cbeb91a72b9d3bb2"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRenderer"><param name="Local" value="classalbaRefSys.html#afbb37f2ff16f50c964e41e47859f6075"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="GetRenderer"><param name="Local" value="classalbaRefSys.html#a107a4a61b75c29a4349e26b27a1d424a"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetVME"><param name="Local" value="classalbaRefSys.html#aa702c52bee4bcb486c74f9374aa97c72"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="GetVME"><param name="Local" value="classalbaRefSys.html#a502dd9d6adbe18ddf054d9d3143bafb1"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Print"><param name="Local" value="classalbaRefSys.html#a4059a3c626aa4c354ee71dfccf8456cf"><param name="ImageNumber" value="11"></OBJECT>
@@ -20828,8 +20701,7 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Initialize"><param name="Local" value="classalbaRefSys.html#a1c6b79bfe53fdf30ecd8efc9e8b67d5a"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Identity"><param name="Local" value="classalbaRefSys.html#aa583816ef8df3153d0aab2bc7b08f0ef"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Transform"><param name="Local" value="classalbaRefSys.html#a3801ccc327248067a13fb417009eb19e"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Renderer"><param name="Local" value="classalbaRefSys.html#a9c9ad9ac3e6c4383d80f1be0005d8815"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_VME"><param name="Local" value="classalbaRefSys.html#acb43d6940f566ca9ff6ed33b68526846"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_VME"><param name="Local" value="classalbaRefSys.html#a6ba7ebda1e81eefccd4c5be288a18348"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Type"><param name="Local" value="classalbaRefSys.html#ad0315ab327c078303342d9ff4471b893"><param name="ImageNumber" value="11"></OBJECT>
               </UL>
             </UL>
@@ -20900,7 +20772,6 @@
                 <LI><OBJECT type="text/sitemap"><param name="Name" value="Text"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html#a30f715333d7ebd9b5296ac7853a2756b"><param name="ImageNumber" value="11"></OBJECT>
                 <LI><OBJECT type="text/sitemap"><param name="Name" value="Label"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html#a4f74231a9f0156de5e642a1f28aadeac"><param name="ImageNumber" value="11"></OBJECT>
                 <LI><OBJECT type="text/sitemap"><param name="Name" value="Renderer"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html#a297e4e07b9b4492ffa744384d0dee239"><param name="ImageNumber" value="11"></OBJECT>
-                <LI><OBJECT type="text/sitemap"><param name="Name" value="Rwi"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html#a7930922a1e595a131bcbb0fd6a8ce786"><param name="ImageNumber" value="11"></OBJECT>
                 <LI><OBJECT type="text/sitemap"><param name="Name" value="Value"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html#ab90d3a1a1a303c60a6b33b3b99359444"><param name="ImageNumber" value="11"></OBJECT>
                 </UL>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="MEASURE_INTERACTIONS"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bc"><param name="ImageNumber" value="1"></OBJECT>
@@ -20909,7 +20780,6 @@
                 <LI><OBJECT type="text/sitemap"><param name="Name" value="ID_MEASURE_FINISHED"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bca40f4878960ffc80a5d39bdb8b7505890"><param name="ImageNumber" value="11"></OBJECT>
                 <LI><OBJECT type="text/sitemap"><param name="Name" value="ID_MEASURE_ADDED"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bca7f777b7896b9ac50f77f13c032d7f516"><param name="ImageNumber" value="11"></OBJECT>
                 <LI><OBJECT type="text/sitemap"><param name="Name" value="ID_MEASURE_CHANGED"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bca51db9d4e585ea2311f638700b9cc62d5"><param name="ImageNumber" value="11"></OBJECT>
-                <LI><OBJECT type="text/sitemap"><param name="Name" value="ID_MEASURE_MOVED"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bcad70a1c3429856c8ae04488aee7046d54"><param name="ImageNumber" value="11"></OBJECT>
                 <LI><OBJECT type="text/sitemap"><param name="Name" value="ID_MEASURE_SELECTED"><param name="Local" value="classalbaTool2DMeasure.html#a17354b87aa97fc815b075f7bdf9205bca06e749fdc77ed322f8fd435b75a2fc55"><param name="ImageNumber" value="11"></OBJECT>
                 </UL>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="MEASURE_ACTIONS"><param name="Local" value="classalbaTool2DMeasure.html#ac55262f8686d949bd4cb43fa9c976116"><param name="ImageNumber" value="1"></OBJECT>
@@ -20985,16 +20855,13 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Show"><param name="Local" value="classalbaTool2DMeasure.html#a50b62cf0c5c412ae6ad82a68b9410f6a"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="ShowText"><param name="Local" value="classalbaTool2DMeasure.html#abe3d8aebee8938163c5809a4768780e5"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="ShowText"><param name="Local" value="classalbaTool2DMeasure.html#ad10eed4a426f6fc408cd5472ba402de6"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRendererAndView"><param name="Local" value="classalbaTool2DMeasure.html#a7288f1b122d24697f750c73e8139a9bb"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRenderer"><param name="Local" value="classalbaTool2DMeasure.html#a44f6890c1f9e4250885bd20dfbc5adf0"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Render"><param name="Local" value="classalbaTool2DMeasure.html#abb3d2eea348606f8ff165567f5d8cb45"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="GetCurrentRwi"><param name="Local" value="classalbaTool2DMeasure.html#ae8bdc11a9182d17c66afa48903980fe6"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="GetCurrentRwi"><param name="Local" value="classalbaTool2DMeasure.html#ab4cb008b7e15e6147724d10a6820bc21"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="GetCurrPlane"><param name="Local" value="classalbaTool2DMeasure.html#a173c594925c033d12dc81984e3c106c5"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetCurrPlane"><param name="Local" value="classalbaTool2DMeasure.html#a084f8049ec1671ec07b725c5ad437eca"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="ReDrawAll"><param name="Local" value="classalbaTool2DMeasure.html#a29cf78e5d6bfd93012f384159bf48e72"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetUpdateDistance"><param name="Local" value="classalbaTool2DMeasure.html#aa730bd2e6a5c9c9423b9f4e0e4ae3ae6"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetAction"><param name="Local" value="classalbaTool2DMeasure.html#a02d9e24576d9b926176e8956ebe6f3e2"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="InitRenderer"><param name="Local" value="classalbaTool2DMeasure.html#a58af40f698aa08f0a8fbbe87f08cb72f"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="InitRenderer"><param name="Local" value="classalbaTool2DMeasure.html#ab6b5a9fb010b71853f0451559aec6d75"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="DrawNewMeasure"><param name="Local" value="classalbaTool2DMeasure.html#af87f5c74fd85065f53c4fa8c0d275ef5"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="MoveMeasure"><param name="Local" value="classalbaTool2DMeasure.html#aedab184c29ee16668c1cf69c603219d0"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="EditMeasure"><param name="Local" value="classalbaTool2DMeasure.html#a62aecf1859bbbd3fa64acbd3696c2c70"><param name="ImageNumber" value="11"></OBJECT>
@@ -21024,6 +20891,7 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="albaTool2DMeasureTest"><param name="Local" value="classalbaTool2DMeasure.html#af08820a536a4b37a247441ae62c60f7e"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Measure2DVector"><param name="Local" value="classalbaTool2DMeasure.html#a1115ecb3198d31ae75900d39f270bcf1"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_MaxMeasures"><param name="Local" value="classalbaTool2DMeasure.html#a96fc30c4a25106495f2e84c6c21f0899"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Renderer"><param name="Local" value="classalbaTool2DMeasure.html#aec823a1f2fd471bb9d8cc33abb69cee1"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_CurrentRenderer"><param name="Local" value="classalbaTool2DMeasure.html#a0c674ade0c014c3d0e3afffa120e67c4"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_AllRenderersVector"><param name="Local" value="classalbaTool2DMeasure.html#a2c1ea087bb0825d12b2eaa56d6546b7f"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Coordinate"><param name="Local" value="classalbaTool2DMeasure.html#a62a1ef6d877839b7943448e65df87718"><param name="ImageNumber" value="11"></OBJECT>
@@ -21034,15 +20902,11 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_CurrPoint"><param name="Local" value="classalbaTool2DMeasure.html#a3a7bfc5d3b9b2017023c34f6bb8d4205"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_OldLineP1"><param name="Local" value="classalbaTool2DMeasure.html#a6a061838c0f66fef2fbb3eb5434046b3"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_OldLineP2"><param name="Local" value="classalbaTool2DMeasure.html#abbea571cd53d2993fc375672efac2709"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Bounds"><param name="Local" value="classalbaTool2DMeasure.html#a563ccf57fcc6e7e05ffd0402e4841e16"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_IsInBound"><param name="Local" value="classalbaTool2DMeasure.html#ad2442b075a524e1fc3bb880703600892"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ButtonDownInside"><param name="Local" value="classalbaTool2DMeasure.html#a609fccd9b5dc2daf509a7381bcb87cea"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_StartMousePosition"><param name="Local" value="classalbaTool2DMeasure.html#ab8f5401fff955f416994afdb215cbe30"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_EndMeasure"><param name="Local" value="classalbaTool2DMeasure.html#ab70a668fb72994df098269deb255fe3b"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ParallelView"><param name="Local" value="classalbaTool2DMeasure.html#a071d08271d99c77c7fdf00c26025241d"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ViewPlaneNormal"><param name="Local" value="classalbaTool2DMeasure.html#a043df38d251c3873a0f73c5fc9bd11f8"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_CurrPlane"><param name="Local" value="classalbaTool2DMeasure.html#a1bf68ba5c6e5fa9c5890e2dbe012fbd3"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_ParallelScale_OnStart"><param name="Local" value="classalbaTool2DMeasure.html#a4408f25f643d03ca72baf42b384be3ce"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_CurrMeasure"><param name="Local" value="classalbaTool2DMeasure.html#acb5987b9ab51c329dd0b7b79a69df62e"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_AddMeasurePhase_Counter"><param name="Local" value="classalbaTool2DMeasure.html#a5b93a621c7dd2fe9e90142412a2bbc56"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_MeasureValue"><param name="Local" value="classalbaTool2DMeasure.html#acf97b364531b7d6b9b325f53e2dd6d51"><param name="ImageNumber" value="11"></OBJECT>
@@ -21067,7 +20931,6 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Text"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html#a30f715333d7ebd9b5296ac7853a2756b"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Label"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html#a4f74231a9f0156de5e642a1f28aadeac"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Renderer"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html#a297e4e07b9b4492ffa744384d0dee239"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="Rwi"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html#a7930922a1e595a131bcbb0fd6a8ce786"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Value"><param name="Local" value="structalbaTool2DMeasure_1_1Measure2D.html#ab90d3a1a1a303c60a6b33b3b99359444"><param name="ImageNumber" value="11"></OBJECT>
               </UL>
             <LI><OBJECT type="text/sitemap"><param name="Name" value="TEXT_W_SHIFT"><param name="Local" value="albaTool2DMeasure_8h.html#ab6a7331cee2c0773018160ed43c61d05"><param name="ImageNumber" value="11"></OBJECT>
@@ -21528,8 +21391,8 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="IsInteracting"><param name="Local" value="classalbaToolCamera.html#a3c751d6e7929d02fddb1b4c7ea76b33e"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="GetMotion"><param name="Local" value="classalbaToolCamera.html#a64d90f0e7ffe54be8de1a85072608632"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="SetAutoResetClippingRange"><param name="Local" value="classalbaToolCamera.html#a8ec9c51098535a5444d0dd40eb3a021a"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="Start"><param name="Local" value="classalbaToolCamera.html#a84c2c92162edd6dfa71a4c3a8eaef64b"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="Stop"><param name="Local" value="classalbaToolCamera.html#ace05b1c0204a646d8c0823273c0c5a80"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="Start"><param name="Local" value="classalbaToolCamera.html#a760872742902e8dad34ca1bf598c1f66"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="Stop"><param name="Local" value="classalbaToolCamera.html#a69cdb779da437771059512afc34bb1ba"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Rotate"><param name="Local" value="classalbaToolCamera.html#ad4de844827a6ffbb74e28f8309c719b5"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Spin"><param name="Local" value="classalbaToolCamera.html#a7ff00de1bd57d95d1b200f104f5a59c3"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Pan"><param name="Local" value="classalbaToolCamera.html#a2f01f187782f9ee0810b3bd95743d6e8"><param name="ImageNumber" value="11"></OBJECT>
@@ -21537,8 +21400,11 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="CameraChanged"><param name="Local" value="classalbaToolCamera.html#a39f5643085d908f81de13fc7051a2f57"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="ResetClippingRange"><param name="Local" value="classalbaToolCamera.html#a373348a107055a4e83ccacd23c9c8d50"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Interacting"><param name="Local" value="classalbaToolCamera.html#a73607b0faf6f8e186a80007c92f8e926"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Renderer"><param name="Local" value="classalbaToolCamera.html#a518e482ea0e9ea4036fa2f0ddfcdf7e1"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_View"><param name="Local" value="classalbaToolCamera.html#a2b3e12ddfec80fc18b251fad6a5f93ce"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_CurrentCamera"><param name="Local" value="classalbaToolCamera.html#a089b85a1540695241213a3031e97112b"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Motion"><param name="Local" value="classalbaToolCamera.html#a243dd73bb6685be982d30bb84538c8f7"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_MotionButton"><param name="Local" value="classalbaToolCamera.html#af555fec4bd8f7566029eac88c8b4099a"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_MousePose"><param name="Local" value="classalbaToolCamera.html#adc8e803ad4665d1047b8c7411fa9fcc2"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_LastMousePose"><param name="Local" value="classalbaToolCamera.html#a2ceeb8af78d53a1a19113e3eb17f580e"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_MotionFactor"><param name="Local" value="classalbaToolCamera.html#aac94e92b353389ee9fcc26d58ae807d1"><param name="ImageNumber" value="11"></OBJECT>
@@ -21556,7 +21422,7 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="OnLeftButtonDownImpl"><param name="Local" value="classalbaToolDICOMImporter.html#ae332753bec7598a80358e3fad84d0d5a"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="OnDragImpl"><param name="Local" value="classalbaToolDICOMImporter.html#a47cb2f55135807e3884787a4b14fa892"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="OnLeftButtonUpImpl"><param name="Local" value="classalbaToolDICOMImporter.html#ab59062220d3ff6d737e8fd92ddd987ae"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRendererAndView"><param name="Local" value="classalbaToolDICOMImporter.html#a7ef1c41e60a9ee698c197a60c231a419"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="SetRenderer"><param name="Local" value="classalbaToolDICOMImporter.html#aea71dcbeee14ba725b21ab4b756729f2"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="OnPush"><param name="Local" value="classalbaToolDICOMImporter.html#a549738c38b340f59d4cf1fee0a6ce9ce"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="OnPop"><param name="Local" value="classalbaToolDICOMImporter.html#a34f5dd5dfc7b2ca1f2f71c0f27a3b299"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="GetPlaneBounds"><param name="Local" value="classalbaToolDICOMImporter.html#a2cea27b2072974c4b4894d1a59fd26d7"><param name="ImageNumber" value="11"></OBJECT>
@@ -21571,6 +21437,7 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_SideToBeDragged"><param name="Local" value="classalbaToolDICOMImporter.html#ad08522935ebd4baf871e6dad7c8bb759"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_SliceSize"><param name="Local" value="classalbaToolDICOMImporter.html#a07a68e792c9fc214e3f81bbaceadcffa"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Delta"><param name="Local" value="classalbaToolDICOMImporter.html#af1763b0fcc6ab86f9368b0f9c6c0eb0c"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Renderer"><param name="Local" value="classalbaToolDICOMImporter.html#a04bb4fa95f3be261188e58bf7ac84dcd"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_CurrentArrow"><param name="Local" value="classalbaToolDICOMImporter.html#ac18e4ad4256cec2d47daf04354756f4a"><param name="ImageNumber" value="11"></OBJECT>
               </UL>
             </UL>
@@ -21638,7 +21505,7 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="OnRightButtonUpImpl"><param name="Local" value="classalbaToolSegmentation.html#a3eb24e0d5f5c815810bce3a1e6a64d92"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="OnDragImpl"><param name="Local" value="classalbaToolSegmentation.html#aba0949147e1329d415ff8886f493fc35"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="OnKey"><param name="Local" value="classalbaToolSegmentation.html#a0e08ba9ea705404c7610681e8de5862c"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="SendPickingInformation"><param name="Local" value="classalbaToolSegmentation.html#ab7230f07725040c0c986759f45cc5f4c"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="SendPickingInformation"><param name="Local" value="classalbaToolSegmentation.html#a08a1099acca49fafb625486f04ccb2bb"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_IsPicking"><param name="Local" value="classalbaToolSegmentation.html#a57208ed2451259307f6f52d706a3f860"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_PickPosition"><param name="Local" value="classalbaToolSegmentation.html#ad042e5ebc541b7b50a77ae565c669cf4"><param name="ImageNumber" value="11"></OBJECT>
               </UL>

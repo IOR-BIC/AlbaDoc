@@ -33,7 +33,7 @@
 <area shape="rect" id="node29" href="$classalbaObjectFactory.html" title="Create instances of classes using an object factory." alt="" coords="405,499,533,524"/>
 <area shape="rect" id="node32" href="$classalbaTransformBase.html" title="Superclass for Homogeneous transformations." alt="" coords="403,548,536,573"/>
 <area shape="rect" id="node35" href="$classalbaVME.html" title="albaVME &#45;" alt="" coords="432,597,507,623"/>
-<area shape="rect" id="node20" href="$classalbaInteractionAgent.html" title="Common base class of interactors and interaction tools." alt="" coords="610,203,750,228"/>
+<area shape="rect" id="node20" href="$classalbaInteractionAgent.html" title="Common base class of the interaction tools and behaviors." alt="" coords="610,203,750,228"/>
 <area shape="rect" id="node22" href="$classalbaAttributeTraceability.html" title="Set trials information about operations which created or modified VME." alt="" coords="599,252,761,277"/>
 <area shape="rect" id="node23" href="$classalbaTagArray.html" title="An attribute used to store an associtive array of &lt;key,value&gt; pairs, where value is multi component." alt="" coords="631,301,729,327"/>
 <area shape="rect" id="node24" href="$classmmaApplicationLayout.html" title=" " alt="" coords="603,351,757,376"/>

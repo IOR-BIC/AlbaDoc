@@ -256,8 +256,6 @@ albaGizmoInterfaceGUI_8h.html
 albaGizmoInterfaceGUI_8h_source.html
 albaGizmoInterface_8h.html
 albaGizmoInterface_8h_source.html
-albaGizmoPathRuler_8h.html
-albaGizmoPathRuler_8h_source.html
 albaGizmoPath_8h.html
 albaGizmoPath_8h_source.html
 albaGizmoPolylineGraph_8h.html
@@ -804,8 +802,6 @@ classalbaGizmoInterfaceGUI-members.html
 classalbaGizmoInterfaceGUI.html
 classalbaGizmoPath-members.html
 classalbaGizmoPath.html
-classalbaGizmoPathRuler-members.html
-classalbaGizmoPathRuler.html
 classalbaGizmoPolylineGraph-members.html
 classalbaGizmoPolylineGraph.html
 classalbaGizmoROI-members.html
@@ -1597,8 +1593,6 @@ albaGizmoInterfaceGUI_8h__dep__incl.png
 albaGizmoInterfaceGUI_8h__incl.png
 albaGizmoInterface_8h__dep__incl.png
 albaGizmoInterface_8h__incl.png
-albaGizmoPathRuler_8h__incl.png
-albaGizmoPath_8h__dep__incl.png
 albaGizmoPath_8h__incl.png
 albaGizmoPolylineGraph_8h__incl.png
 albaGizmoROI_8h__incl.png
@@ -2057,8 +2051,6 @@ classalbaGizmoInterfaceGUI__coll__graph.png
 classalbaGizmoInterfaceGUI__inherit__graph.png
 classalbaGizmoInterface__coll__graph.png
 classalbaGizmoInterface__inherit__graph.png
-classalbaGizmoPathRuler__coll__graph.png
-classalbaGizmoPathRuler__inherit__graph.png
 classalbaGizmoPath__coll__graph.png
 classalbaGizmoPath__inherit__graph.png
 classalbaGizmoPolylineGraph__coll__graph.png

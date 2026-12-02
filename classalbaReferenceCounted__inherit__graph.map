@@ -8,7 +8,7 @@
 <area shape="rect" id="node42" href="$classalbaTransformBase.html" title="Superclass for Homogeneous transformations." alt="" coords="337,943,471,968"/>
 <area shape="rect" id="node48" href="$classalbaVME.html" title="albaVME &#45;" alt="" coords="367,1041,441,1067"/>
 <area shape="rect" id="node2" href="$classalbaObject.html" title="Abstract superclass for all ALBA classes implementing RTTI APIs." alt="" coords="5,771,89,796"/>
-<area shape="rect" id="node4" href="$classalbaInteractionAgent.html" title="Common base class of interactors and interaction tools." alt="" coords="538,499,678,524"/>
+<area shape="rect" id="node4" href="$classalbaInteractionAgent.html" title="Common base class of the interaction tools and behaviors." alt="" coords="538,499,678,524"/>
 <area shape="rect" id="node5" href="$classalbaInteractionTool.html" title="Base class of the tools pushed on the stack of the PER." alt="" coords="767,475,897,500"/>
 <area shape="rect" id="node30" href="$classalbaPositionalEventRouter.html" title="Router of the mouse events of the render windows." alt="" coords="745,524,919,549"/>
 <area shape="rect" id="node6" href="$classalbaInteractionBehavior.html" title="Base class of the behaviors: a behavior is the interaction tool of a VME." alt="" coords="975,104,1129,129"/>

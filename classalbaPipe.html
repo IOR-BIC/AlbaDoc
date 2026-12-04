@@ -54,7 +54,7 @@
 <a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="#pro-attribs">Protected Attributes</a> &#124;
 <a href="classalbaPipe-members.html">List of all members</a>  </div>
-  <div class="headertitle"><div class="title">albaPipe Class Reference</div></div>
+  <div class="headertitle"><div class="title">albaPipe Class Reference<span class="mlabels"><span class="mlabel">abstract</span></span></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -137,8 +137,8 @@ Public Types</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a059dbe53cf3918baac5f20605f8c0f10"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaPipe.html#a059dbe53cf3918baac5f20605f8c0f10">albaTypeMacro</a> (<a class="el" href="classalbaPipe.html">albaPipe</a>, <a class="el" href="classalbaObject.html">albaObject</a>)</td></tr>
-<tr class="separator:a059dbe53cf3918baac5f20605f8c0f10"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a83b97bfef7ac35782096340f0a99bfd5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaPipe.html#a83b97bfef7ac35782096340f0a99bfd5">albaAbstractTypeMacro</a> (<a class="el" href="classalbaPipe.html">albaPipe</a>, <a class="el" href="classalbaObject.html">albaObject</a>)</td></tr>
+<tr class="separator:a83b97bfef7ac35782096340f0a99bfd5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5e038448b0621653e6de2dabb4069b10"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaPipe.html#a5e038448b0621653e6de2dabb4069b10">albaPipe</a> ()</td></tr>
 <tr class="separator:a5e038448b0621653e6de2dabb4069b10"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7c2db8f88c0a79e0e8575a33aeba34a9"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaPipe.html#a7c2db8f88c0a79e0e8575a33aeba34a9">~albaPipe</a> ()</td></tr>
@@ -153,6 +153,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a3ca8411bb9cca1b768c15f6d21dd02d0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a77a3612c5706028c5ed660a11231fb33"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaPipe.html#a77a3612c5706028c5ed660a11231fb33">UpdateProperty</a> (bool fromTag=false)</td></tr>
 <tr class="separator:a77a3612c5706028c5ed660a11231fb33"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afd4bd13f139bc41c96b46c1a6f3cb4a9"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaPipe.html#afd4bd13f139bc41c96b46c1a6f3cb4a9">UpdatePickable</a> ()=0</td></tr>
+<tr class="separator:afd4bd13f139bc41c96b46c1a6f3cb4a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2339e7e12d67b940c84cc1811d31166b"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classvtkALBAAssembly.html">vtkALBAAssembly</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaPipe.html#a2339e7e12d67b940c84cc1811d31166b">GetAssemblyFront</a> ()</td></tr>
 <tr class="separator:a2339e7e12d67b940c84cc1811d31166b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a342e8db5ecfc8a79478ec2331604deec"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="classvtkALBAAssembly.html">vtkALBAAssembly</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaPipe.html#a342e8db5ecfc8a79478ec2331604deec">GetAssemblyBack</a> ()</td></tr>
@@ -224,6 +226,8 @@ Protected Member Functions</h2></td></tr>
 Protected Attributes</h2></td></tr>
 <tr class="memitem:a41e13cdf483b3ebf4fe796785a7cc683"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaObserver.html">albaObserver</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaPipe.html#a41e13cdf483b3ebf4fe796785a7cc683">m_Listener</a></td></tr>
 <tr class="separator:a41e13cdf483b3ebf4fe796785a7cc683"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9cbde5ea13fbd8edf13fd43545d72030"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaPipe.html#a9cbde5ea13fbd8edf13fd43545d72030">m_VmeObserved</a></td></tr>
+<tr class="separator:a9cbde5ea13fbd8edf13fd43545d72030"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pro_attribs_classalbaObject"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_classalbaObject')"><img src="closed.png" alt="-"/>&#160;Protected Attributes inherited from <a class="el" href="classalbaObject.html">albaObject</a></td></tr>
 <tr class="memitem:a51254e5c45ad82017c0029e7375deca5 inherit pro_attribs_classalbaObject"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaObject.html#a51254e5c45ad82017c0029e7375deca5">m_HeapFlag</a></td></tr>
 <tr class="separator:a51254e5c45ad82017c0029e7375deca5 inherit pro_attribs_classalbaObject"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -244,7 +248,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00049">49</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00048">48</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
 </div><h2 class="groupheader">Member Enumeration Documentation</h2>
 <a id="a25c0068382e3edae3e4f9e48b095903b" name="a25c0068382e3edae3e4f9e48b095903b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a25c0068382e3edae3e4f9e48b095903b">&#9670;&#160;</a></span>VISUAL_PIPE_WIDGET_ID</h2>
@@ -264,7 +268,7 @@ Additional Inherited Members</h2></td></tr>
 <tr><td class="fieldname"><a id="a25c0068382e3edae3e4f9e48b095903baff2336bfc1b312dd76ef933168aa3498" name="a25c0068382e3edae3e4f9e48b095903baff2336bfc1b312dd76ef933168aa3498"></a>ID_LAST&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00076">76</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00080">80</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
 
 </div>
 </div>
@@ -312,14 +316,14 @@ Additional Inherited Members</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
-<a id="a059dbe53cf3918baac5f20605f8c0f10" name="a059dbe53cf3918baac5f20605f8c0f10"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a059dbe53cf3918baac5f20605f8c0f10">&#9670;&#160;</a></span>albaTypeMacro()</h2>
+<a id="a83b97bfef7ac35782096340f0a99bfd5" name="a83b97bfef7ac35782096340f0a99bfd5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a83b97bfef7ac35782096340f0a99bfd5">&#9670;&#160;</a></span>albaAbstractTypeMacro()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">albaPipe::albaTypeMacro </td>
+          <td class="memname">albaPipe::albaAbstractTypeMacro </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="classalbaPipe.html">albaPipe</a>&#160;</td>
           <td class="paramname">, </td>
@@ -359,18 +363,17 @@ Additional Inherited Members</h2></td></tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>process events coming from gui </p>
+<p>Process the events: the pipe observes its VME, it handles VME_PICKABLE_MODIFIED and NODE_DESTROYED. </p>
+<p >The subclasses pass to Superclass::OnEvent the events they do not handle. </p>
 
 <p>Implements <a class="el" href="classalbaObserver.html#a5a166f2c27972abbcb856dcc97e54512">albaObserver</a>.</p>
 
 <p>Reimplemented in <a class="el" href="classalbaPipeBox.html#a257e99f41663018d2ba94ffd1da9bf5f">albaPipeBox</a>.</p>
-
-<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00058">58</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
 
 </div>
 </div>
@@ -496,6 +499,36 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="afd4bd13f139bc41c96b46c1a6f3cb4a9" name="afd4bd13f139bc41c96b46c1a6f3cb4a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd4bd13f139bc41c96b46c1a6f3cb4a9">&#9670;&#160;</a></span>UpdatePickable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void albaPipe::UpdatePickable </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Apply the pickable flag of the VME to the actors: called on VME_PICKABLE_MODIFIED. </p>
+<p >Every pipe must implement it, and call it at the end of its Create if it draws pickable actors. </p>
+
+<p>Implemented in <a class="el" href="classalbaPipeBox.html#a01470ae29fffd5c5a4b03ae3b08efef9">albaPipeBox</a>.</p>
+
+</div>
+</div>
 <a id="a2339e7e12d67b940c84cc1811d31166b" name="a2339e7e12d67b940c84cc1811d31166b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2339e7e12d67b940c84cc1811d31166b">&#9670;&#160;</a></span>GetAssemblyFront()</h2>
 
@@ -521,7 +554,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Get assembly front/back. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00072">72</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00076">76</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
 
 </div>
 </div>
@@ -548,7 +581,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00073">73</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00077">77</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
 
 </div>
 </div>
@@ -577,7 +610,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>create and return the GUI for changing the node parameters </p>
 
-<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00083">83</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00087">87</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
 
 </div>
 </div>
@@ -623,7 +656,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00094">94</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00098">98</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
 
 </div>
 </div>
@@ -672,7 +705,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>User Interface. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00096">96</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00100">100</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
 
 </div>
 </div>
@@ -690,7 +723,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>VME used as input for the visual pipe. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00097">97</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00101">101</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
 
 </div>
 </div>
@@ -708,7 +741,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Assembly used to contain the actor in the front layer. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00098">98</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00102">102</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
 
 </div>
 </div>
@@ -726,7 +759,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Assembly used to contain the actor in the background layer. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00099">99</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00103">103</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
 
 </div>
 </div>
@@ -742,7 +775,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00100">100</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00104">104</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
 
 </div>
 </div>
@@ -760,7 +793,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Pointer to the SceneGraph. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00101">101</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00105">105</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
 
 </div>
 </div>
@@ -778,7 +811,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Flag used to say if the rendered VME is selected. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00102">102</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00106">106</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
 
 </div>
 </div>
@@ -796,7 +829,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Renderer associated to the front layer. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00103">103</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00107">107</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
 
 </div>
 </div>
@@ -814,7 +847,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>Renderer associated to the background layer. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00104">104</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00108">108</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
 
 </div>
 </div>
@@ -830,7 +863,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00105">105</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00109">109</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
 
 </div>
 </div>
@@ -854,7 +887,33 @@ Additional Inherited Members</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00117">117</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00121">121</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
+
+</div>
+</div>
+<a id="a9cbde5ea13fbd8edf13fd43545d72030" name="a9cbde5ea13fbd8edf13fd43545d72030"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9cbde5ea13fbd8edf13fd43545d72030">&#9670;&#160;</a></span>m_VmeObserved</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool albaPipe::m_VmeObserved</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>true while the pipe is an observer of its VME, false after the VME is destroyed </p>
+
+<p class="definition">Definition at line <a class="el" href="albaPipe_8h_source.html#l00122">122</a> of file <a class="el" href="albaPipe_8h_source.html">albaPipe.h</a>.</p>
 
 </div>
 </div>

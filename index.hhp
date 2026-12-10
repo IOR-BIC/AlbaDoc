@@ -18,8 +18,6 @@ albaAbsSideBar_8h.html
 albaAbsSideBar_8h_source.html
 albaActor2dStackHelper_8h.html
 albaActor2dStackHelper_8h_source.html
-albaAgent_8h.html
-albaAgent_8h_source.html
 albaAnimate_8h.html
 albaAnimate_8h_source.html
 albaAttachCamera_8h.html
@@ -565,8 +563,6 @@ classalbaAbsSideBar-members.html
 classalbaAbsSideBar.html
 classalbaActor2dStackHelper-members.html
 classalbaActor2dStackHelper.html
-classalbaAgent-members.html
-classalbaAgent.html
 classalbaAnimate-members.html
 classalbaAnimate.html
 classalbaAttachCamera-members.html
@@ -1448,8 +1444,6 @@ albaAbsSideBar_8h__dep__incl.png
 albaAbsSideBar_8h__incl.png
 albaActor2dStackHelper_8h__dep__incl.png
 albaActor2dStackHelper_8h__incl.png
-albaAgent_8h__dep__incl.png
-albaAgent_8h__incl.png
 albaAnimate_8h__incl.png
 albaAttachCamera_8h__incl.png
 albaAttributeTraceability_8h__incl.png
@@ -1810,8 +1804,6 @@ classProStorable__inherit__graph.png
 classalbaAbsMatrixPipe__coll__graph.png
 classalbaAbsMatrixPipe__inherit__graph.png
 classalbaAbsSideBar__inherit__graph.png
-classalbaAgent__coll__graph.png
-classalbaAgent__inherit__graph.png
 classalbaAnimate__coll__graph.png
 classalbaAnimate__inherit__graph.png
 classalbaAttachCamera__coll__graph.png
@@ -2169,6 +2161,7 @@ classalbaObjectFactory__inherit__graph.png
 classalbaObject__inherit__graph.png
 classalbaObserverCallback__coll__graph.png
 classalbaObserverCallback__inherit__graph.png
+classalbaObserver__inherit__graph.png
 classalbaOpCopy__coll__graph.png
 classalbaOpCopy__inherit__graph.png
 classalbaOpCut__coll__graph.png
@@ -2311,7 +2304,7 @@ classalbaToolVTKPicker__coll__graph.png
 classalbaToolVTKPicker__inherit__graph.png
 classalbaTransformBase__coll__graph.png
 classalbaTransformBase__inherit__graph.png
-classalbaTransformBase_a53487cd6235e386be255f3ba496544c1_cgraph.png
+classalbaTransformBase_a440d6f90306746150880f0c57ff2dbdf_cgraph.png
 classalbaTransformBase_a9d46b3c99d2b0d1e21df7fc6e60bf3dc_cgraph.png
 classalbaTransformConstraint__coll__graph.png
 classalbaTransformFrame__coll__graph.png
@@ -2356,7 +2349,6 @@ classalbaVMEIterator__coll__graph.png
 classalbaVMEIterator__inherit__graph.png
 classalbaVMEIterator_abd30e38580d30b73e91d4de2964491d7_cgraph.png
 classalbaVMEManager__coll__graph.png
-classalbaVMEManager__inherit__graph.png
 classalbaVMEOutputNULL__coll__graph.png
 classalbaVMEOutputNULL__inherit__graph.png
 classalbaVMEOutput__coll__graph.png
@@ -2406,14 +2398,11 @@ classalbaWizardBlockYesNoSelection__coll__graph.png
 classalbaWizardBlockYesNoSelection__inherit__graph.png
 classalbaWizardBlock__coll__graph.png
 classalbaWizardBlock__inherit__graph.png
-classalbaWizardManager__coll__graph.png
-classalbaWizardManager__inherit__graph.png
 classalbaWizardSettings__coll__graph.png
 classalbaWizardSettings__inherit__graph.png
 classalbaWizardWaitOp__coll__graph.png
 classalbaWizardWaitOp__inherit__graph.png
 classalbaWizard__coll__graph.png
-classalbaWizard__inherit__graph.png
 classalbaXMLElement__coll__graph.png
 classalbaXMLElement__inherit__graph.png
 classalbaXMLStorage__coll__graph.png
@@ -2587,6 +2576,9 @@ inherit_graph_87.png
 inherit_graph_88.png
 inherit_graph_89.png
 inherit_graph_9.png
+inherit_graph_90.png
+inherit_graph_91.png
+inherit_graph_92.png
 mmaApplicationLayout_8h__incl.png
 mmaMaterial_8h__incl.png
 mmaVolumeMaterial_8h__incl.png

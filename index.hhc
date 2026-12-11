@@ -3489,7 +3489,6 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="OnCloseWindow"><param name="Local" value="classalbaGUIMainFrame.html#a380b20f8ce8ee3157e8c65293aa9cd51"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="OnSashDrag"><param name="Local" value="classalbaGUIMainFrame.html#ac9c216cd8750f816c84d5214f3da83c7"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="OnLayout"><param name="Local" value="classalbaGUIMainFrame.html#a4357e33bb8cc90e0322e2f5934945b08"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="OnIdle"><param name="Local" value="classalbaGUIMainFrame.html#a213d9a8fd3e41056b07de5616c2680ff"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="FreeMemorySizeOnIdle"><param name="Local" value="classalbaGUIMainFrame.html#a80917891b45a0226b4604f9590ad9533"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="OnDropFile"><param name="Local" value="classalbaGUIMainFrame.html#ad9d4a0338524e47544f677ab0858ebf2"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="LayoutWindow"><param name="Local" value="classalbaGUIMainFrame.html#aba02ddf617f09780e4b55fb7938e0c6f"><param name="ImageNumber" value="11"></OBJECT>
@@ -17617,7 +17616,6 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="OnCloseWindow"><param name="Local" value="classalbaGUIMainFrame.html#a380b20f8ce8ee3157e8c65293aa9cd51"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="OnSashDrag"><param name="Local" value="classalbaGUIMainFrame.html#ac9c216cd8750f816c84d5214f3da83c7"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="OnLayout"><param name="Local" value="classalbaGUIMainFrame.html#a4357e33bb8cc90e0322e2f5934945b08"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="OnIdle"><param name="Local" value="classalbaGUIMainFrame.html#a213d9a8fd3e41056b07de5616c2680ff"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="FreeMemorySizeOnIdle"><param name="Local" value="classalbaGUIMainFrame.html#a80917891b45a0226b4604f9590ad9533"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="OnDropFile"><param name="Local" value="classalbaGUIMainFrame.html#ad9d4a0338524e47544f677ab0858ebf2"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="LayoutWindow"><param name="Local" value="classalbaGUIMainFrame.html#aba02ddf617f09780e4b55fb7938e0c6f"><param name="ImageNumber" value="11"></OBJECT>

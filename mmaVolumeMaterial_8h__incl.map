@@ -1,11 +1,11 @@
 <map id="mmaVolumeMaterial.h" name="mmaVolumeMaterial.h">
-<area shape="rect" id="node1" title=" " alt="" coords="423,5,575,31"/>
-<area shape="rect" id="node2" href="$albaAttribute_8h.html" title=" " alt="" coords="445,79,552,104"/>
-<area shape="rect" id="node3" href="$albaReferenceCounted_8h.html" title=" " alt="" coords="292,152,455,177"/>
-<area shape="rect" id="node13" href="$albaStorable_8h.html" title=" " alt="" coords="599,152,705,177"/>
-<area shape="rect" id="node14" href="$albaString_8h.html" title=" " alt="" coords="453,225,544,251"/>
-<area shape="rect" id="node4" href="$albaObject_8h.html" title=" " alt="" coords="314,225,409,251"/>
-<area shape="rect" id="node5" href="$albaDefines_8h.html" title=" " alt="" coords="305,299,405,324"/>
+<area shape="rect" id="node1" title=" " alt="" coords="389,5,541,31"/>
+<area shape="rect" id="node2" href="$albaAttribute_8h.html" title=" " alt="" coords="412,79,519,104"/>
+<area shape="rect" id="node3" href="$albaReferenceCounted_8h.html" title=" " alt="" coords="245,152,408,177"/>
+<area shape="rect" id="node13" href="$albaStorable_8h.html" title=" " alt="" coords="579,152,685,177"/>
+<area shape="rect" id="node14" href="$albaString_8h.html" title=" " alt="" coords="420,225,511,251"/>
+<area shape="rect" id="node4" href="$albaObject_8h.html" title=" " alt="" coords="241,225,335,251"/>
+<area shape="rect" id="node5" href="$albaDefines_8h.html" title=" " alt="" coords="218,299,318,324"/>
 <area shape="rect" id="node6" title=" " alt="" coords="5,372,64,397"/>
 <area shape="rect" id="node7" title=" " alt="" coords="498,372,563,397"/>
 <area shape="rect" id="node8" title=" " alt="" coords="88,372,155,397"/>
@@ -13,6 +13,7 @@
 <area shape="rect" id="node10" title=" " alt="" coords="261,372,331,397"/>
 <area shape="rect" id="node11" title=" " alt="" coords="587,372,698,397"/>
 <area shape="rect" id="node12" href="$albaIncludeWX_8h.html" title=" " alt="" coords="355,372,474,397"/>
-<area shape="rect" id="node15" href="$albaBase_8h.html" title=" " alt="" coords="481,299,567,324"/>
-<area shape="rect" id="node16" title=" " alt="" coords="592,299,677,324"/>
+<area shape="rect" id="node15" href="$albaBase_8h.html" title=" " alt="" coords="583,299,670,324"/>
+<area shape="rect" id="node16" title=" " alt="" coords="343,299,399,324"/>
+<area shape="rect" id="node17" title=" " alt="" coords="423,299,508,324"/>
 </map>

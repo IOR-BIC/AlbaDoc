@@ -1,15 +1,14 @@
 <map id="albaStorable" name="albaStorable">
-<area shape="rect" id="node1" title="albaStorable is an interface for serializable objects." alt="" coords="5,228,100,253"/>
-<area shape="rect" id="node2" href="$classalbaAttribute.html" title="An abstract class for objects representing an attribute for albaVMEs." alt="" coords="190,104,285,129"/>
-<area shape="rect" id="node8" href="$classalbaStorableDictionary.html" title="class name: albaStorableDictionary Utility object that supply the InternalStore and InternalRestore m..." alt="" coords="161,153,313,179"/>
-<area shape="rect" id="node9" href="$classalbaStorableMaterialLibrary.html" title=" " alt="" coords="148,203,327,228"/>
-<area shape="rect" id="node10" href="$classalbaTagItem.html" title="an utility class for storing &lt;key&#45;type&#45;array of values&gt; information." alt="" coords="191,252,283,277"/>
-<area shape="rect" id="node11" href="$classalbaVME.html" title="albaVME &#45;" alt="" coords="200,301,275,327"/>
-<area shape="rect" id="node13" href="$classmmuMSFDocument.html" title="utility class representing the MSF document." alt="" coords="168,351,307,376"/>
+<area shape="rect" id="node1" title="albaStorable is an interface for serializable objects." alt="" coords="5,203,100,228"/>
+<area shape="rect" id="node2" href="$classalbaAttribute.html" title="An abstract class for objects representing an attribute for albaVMEs." alt="" coords="190,79,285,104"/>
+<area shape="rect" id="node7" href="$classalbaStorableDictionary.html" title="class name: albaStorableDictionary Utility object that supply the InternalStore and InternalRestore m..." alt="" coords="161,128,313,153"/>
+<area shape="rect" id="node8" href="$classalbaStorableMaterialLibrary.html" title=" " alt="" coords="148,177,327,203"/>
+<area shape="rect" id="node9" href="$classalbaTagItem.html" title="an utility class for storing &lt;key&#45;type&#45;array of values&gt; information." alt="" coords="191,227,283,252"/>
+<area shape="rect" id="node10" href="$classalbaVME.html" title="albaVME &#45;" alt="" coords="200,276,275,301"/>
+<area shape="rect" id="node12" href="$classmmuMSFDocument.html" title="utility class representing the MSF document." alt="" coords="168,325,307,351"/>
 <area shape="rect" id="node3" href="$classalbaAttributeTraceability.html" title="Set trials information about operations which created or modified VME." alt="" coords="375,5,536,31"/>
 <area shape="rect" id="node4" href="$classalbaTagArray.html" title="An attribute used to store an associtive array of &lt;key,value&gt; pairs, where value is multi component." alt="" coords="406,55,505,80"/>
-<area shape="rect" id="node5" href="$classmmaApplicationLayout.html" title=" " alt="" coords="378,104,533,129"/>
-<area shape="rect" id="node6" href="$classmmaMaterial.html" title=" " alt="" coords="407,153,504,179"/>
-<area shape="rect" id="node7" href="$classmmaVolumeMaterial.html" title=" " alt="" coords="385,203,526,228"/>
-<area shape="rect" id="node12" href="$classalbaVMERoot.html" title="albaVMERoot &#45; a VME is the root of a tree of VME nodes." alt="" coords="404,301,507,327"/>
+<area shape="rect" id="node5" href="$classmmaMaterial.html" title=" " alt="" coords="407,104,504,129"/>
+<area shape="rect" id="node6" href="$classmmaVolumeMaterial.html" title=" " alt="" coords="385,153,526,179"/>
+<area shape="rect" id="node11" href="$classalbaVMERoot.html" title="albaVMERoot &#45; a VME is the root of a tree of VME nodes." alt="" coords="404,276,507,301"/>
 </map>

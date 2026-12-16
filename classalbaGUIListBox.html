@@ -48,10 +48,11 @@
 </div><!-- top -->
 <div class="header">
   <div class="summary">
+<a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
-<a href="#pub-attribs">Public Attributes</a> &#124;
 <a href="#pro-methods">Protected Member Functions</a> &#124;
 <a href="#pro-attribs">Protected Attributes</a> &#124;
+<a href="#friends">Friends</a> &#124;
 <a href="classalbaGUIListBox-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">albaGUIListBox Class Reference</div></div>
 </div><!--header-->
@@ -59,125 +60,224 @@
 
 <p><code>#include &lt;<a class="el" href="albaGUIListBox_8h_source.html">albaGUIListBox.h</a>&gt;</code></p>
 <div class="dynheader">
-Inheritance diagram for albaGUIListBox:</div>
-<div class="dyncontent">
-<div class="center"><img src="classalbaGUIListBox__inherit__graph.png" border="0" usemap="#aalbaGUIListBox_inherit__map" alt="Inheritance graph"/></div>
-<map name="aalbaGUIListBox_inherit__map" id="aalbaGUIListBox_inherit__map">
-<area shape="rect" title="a ListBox that send albaEventNotification in the form albaEvent(this, widget_id, item_id,..." alt="" coords="5,152,117,177"/>
-<area shape="rect" href="classalbaGUIPanel.html" title="class name: albaGUIPanel Inherits directly from wxPanel and adds the pointer to the next panel" alt="" coords="11,79,112,104"/>
-<area shape="rect" title=" " alt="" coords="26,5,97,31"/>
-</map>
-<center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
-<div class="dynheader">
 Collaboration diagram for albaGUIListBox:</div>
 <div class="dyncontent">
 <div class="center"><img src="classalbaGUIListBox__coll__graph.png" border="0" usemap="#aalbaGUIListBox_coll__map" alt="Collaboration graph"/></div>
 <map name="aalbaGUIListBox_coll__map" id="aalbaGUIListBox_coll__map">
-<area shape="rect" title="a ListBox that send albaEventNotification in the form albaEvent(this, widget_id, item_id,..." alt="" coords="115,168,227,193"/>
+<area shape="rect" title="albaGUIListBox &#45; list of strings created by albaGUI::ListBox, which owns it." alt="" coords="187,256,299,281"/>
+<area shape="rect" href="classalbaGUI.html" title="albaGUI is a panel with function to easily create GUI." alt="" coords="209,168,277,193"/>
 <area shape="rect" href="classalbaGUIPanel.html" title="class name: albaGUIPanel Inherits directly from wxPanel and adds the pointer to the next panel" alt="" coords="5,80,107,105"/>
 <area shape="rect" title=" " alt="" coords="21,5,91,31"/>
 <area shape="rect" href="classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="238,80,335,105"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
+Public Types</h2></td></tr>
+<tr class="memitem:aeed1d22d39e562c57c488bd814f813b9"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom">{ <a class="el" href="classalbaGUIListBox.html#aeed1d22d39e562c57c488bd814f813b9a854b87d4eb960c3fde34c42219c30b7c">NOT_FOUND</a> = -1
+ }</td></tr>
+<tr class="separator:aeed1d22d39e562c57c488bd814f813b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ab562a9fbeb5a113c78e95592c5aee157"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#ab562a9fbeb5a113c78e95592c5aee157">albaGUIListBox</a> (wxWindow *parent, wxWindowID id, const wxPoint &amp;pos=wxDefaultPosition, const wxSize &amp;size=wxDefaultSize, long style=wxTAB_TRAVERSAL|wxCLIP_CHILDREN)</td></tr>
-<tr class="separator:ab562a9fbeb5a113c78e95592c5aee157"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0c15cd193b8bf98c57a43f8701dd98bf"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a0c15cd193b8bf98c57a43f8701dd98bf">~albaGUIListBox</a> ()</td></tr>
-<tr class="separator:a0c15cd193b8bf98c57a43f8701dd98bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d1cb7bb8f41c702b449640d4264857d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a7d1cb7bb8f41c702b449640d4264857d">GetCount</a> ()</td></tr>
+<tr class="separator:a7d1cb7bb8f41c702b449640d4264857d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab26f36afa73d9310df48694cef36858e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#ab26f36afa73d9310df48694cef36858e">IsEmpty</a> ()</td></tr>
+<tr class="separator:ab26f36afa73d9310df48694cef36858e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaa63d9a85ee1c8af7e0dc0519e05b8ab"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaString.html">albaString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#aaa63d9a85ee1c8af7e0dc0519e05b8ab">GetString</a> (int n)</td></tr>
+<tr class="separator:aaa63d9a85ee1c8af7e0dc0519e05b8ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afe91af3e6a752e56ac2e44f5b6be700d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#afe91af3e6a752e56ac2e44f5b6be700d">SetString</a> (int n, const char *text)</td></tr>
+<tr class="separator:afe91af3e6a752e56ac2e44f5b6be700d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab962bd035177a8db9df307694df876d5"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#ab962bd035177a8db9df307694df876d5">FindString</a> (const char *text)</td></tr>
+<tr class="separator:ab962bd035177a8db9df307694df876d5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a36dd315ff8c4aaffa2213f955dbaf57b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a36dd315ff8c4aaffa2213f955dbaf57b">Append</a> (const char *text)</td></tr>
+<tr class="separator:a36dd315ff8c4aaffa2213f955dbaf57b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a53e009ee0d9f38de65f8100e067c841a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a53e009ee0d9f38de65f8100e067c841a">Insert</a> (const char *text, int pos)</td></tr>
+<tr class="separator:a53e009ee0d9f38de65f8100e067c841a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a21ef6faa5180ee1bec79744b00565bf8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a21ef6faa5180ee1bec79744b00565bf8">Append</a> (const char *text, void *clientData)</td></tr>
+<tr class="separator:a21ef6faa5180ee1bec79744b00565bf8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a70644f6f3e2bef3f7d8c55601b59ec72"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a70644f6f3e2bef3f7d8c55601b59ec72">GetClientData</a> (int n)</td></tr>
+<tr class="separator:a70644f6f3e2bef3f7d8c55601b59ec72"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a928e801eb557b8b938f78deffa21c846"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a928e801eb557b8b938f78deffa21c846">Delete</a> (int n)</td></tr>
+<tr class="separator:a928e801eb557b8b938f78deffa21c846"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adda89ec43e91be73c36755fd51b39030"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#adda89ec43e91be73c36755fd51b39030">Clear</a> ()</td></tr>
 <tr class="separator:adda89ec43e91be73c36755fd51b39030"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7dc51835f2fcd442bf626c6bdfa2689e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a7dc51835f2fcd442bf626c6bdfa2689e">AddItem</a> (wxString label, bool checked=false)</td></tr>
-<tr class="separator:a7dc51835f2fcd442bf626c6bdfa2689e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:add0d3837886ceb43af1676a6ce98797d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#add0d3837886ceb43af1676a6ce98797d">RemoveItem</a> (long id)</td></tr>
-<tr class="separator:add0d3837886ceb43af1676a6ce98797d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:acc8fa4be7f48f9dca2c46dd5661107ec"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#acc8fa4be7f48f9dca2c46dd5661107ec">IsChecked</a> ()</td></tr>
-<tr class="separator:acc8fa4be7f48f9dca2c46dd5661107ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7089366f7237746f10248c58f7a33b1e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a7089366f7237746f10248c58f7a33b1e">CheckItem</a> (long id)</td></tr>
-<tr class="separator:a7089366f7237746f10248c58f7a33b1e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a055469173f9ae2dec22b201cfb0eaed4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a055469173f9ae2dec22b201cfb0eaed4">CheckSelectedItem</a> ()</td></tr>
-<tr class="separator:a055469173f9ae2dec22b201cfb0eaed4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0f7f7115ce7cc41dcdab472cc71cf629"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a0f7f7115ce7cc41dcdab472cc71cf629">SetItemLabel</a> (long id, wxString label)</td></tr>
-<tr class="separator:a0f7f7115ce7cc41dcdab472cc71cf629"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8052406ba7790741d80851d86041a425"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a8052406ba7790741d80851d86041a425">SetItemLabel</a> (wxString label)</td></tr>
-<tr class="separator:a8052406ba7790741d80851d86041a425"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a233c9b7dd0ad3c40d3faccf784a0f288"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a233c9b7dd0ad3c40d3faccf784a0f288">GetStringSelection</a> ()</td></tr>
-<tr class="separator:a233c9b7dd0ad3c40d3faccf784a0f288"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3f1ee58d0d486c7d145b599568d7be7b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a3f1ee58d0d486c7d145b599568d7be7b">GetNumberOfItems</a> ()</td></tr>
-<tr class="separator:a3f1ee58d0d486c7d145b599568d7be7b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7c32d22a45d572676a2f72602e995a7b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a7c32d22a45d572676a2f72602e995a7b">SetListener</a> (<a class="el" href="classalbaObserver.html">albaObserver</a> *listener)</td></tr>
-<tr class="separator:a7c32d22a45d572676a2f72602e995a7b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abb609418c59159f6532c508cc8c15e42"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#abb609418c59159f6532c508cc8c15e42">Select</a> (int id)</td></tr>
-<tr class="separator:abb609418c59159f6532c508cc8c15e42"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="inherit_header pub_methods_classalbaGUIPanel"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classalbaGUIPanel')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classalbaGUIPanel.html">albaGUIPanel</a></td></tr>
-<tr class="memitem:a9a3363d9fcd1b6c549bad0e4c7802b94 inherit pub_methods_classalbaGUIPanel"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIPanel.html#a9a3363d9fcd1b6c549bad0e4c7802b94">albaGUIPanel</a> (wxWindow *parent, wxWindowID id, const wxPoint &amp;pos=wxDefaultPosition, const wxSize &amp;size=wxDefaultSize, long style=wxTAB_TRAVERSAL, const wxString &amp;name=&quot;panel&quot;)</td></tr>
-<tr class="separator:a9a3363d9fcd1b6c549bad0e4c7802b94 inherit pub_methods_classalbaGUIPanel"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
-Public Attributes</h2></td></tr>
-<tr class="memitem:a0860b4e558588528c7f1b2b325d6fb76"><td class="memItemLeft" align="right" valign="top">wxListBox *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a0860b4e558588528c7f1b2b325d6fb76">m_ListBox</a></td></tr>
-<tr class="separator:a0860b4e558588528c7f1b2b325d6fb76"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="inherit_header pub_attribs_classalbaGUIPanel"><td colspan="2" onclick="javascript:toggleInherit('pub_attribs_classalbaGUIPanel')"><img src="closed.png" alt="-"/>&#160;Public Attributes inherited from <a class="el" href="classalbaGUIPanel.html">albaGUIPanel</a></td></tr>
-<tr class="memitem:a78d8a8612ec4e9c3489e1ad2e31655ed inherit pub_attribs_classalbaGUIPanel"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaGUIPanel.html">albaGUIPanel</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIPanel.html#a78d8a8612ec4e9c3489e1ad2e31655ed">m_NextPanel</a></td></tr>
-<tr class="separator:a78d8a8612ec4e9c3489e1ad2e31655ed inherit pub_attribs_classalbaGUIPanel"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adaec7929c3c4a10a516537737229df56"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#adaec7929c3c4a10a516537737229df56">GetSelection</a> ()</td></tr>
+<tr class="separator:adaec7929c3c4a10a516537737229df56"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adb0e0ad047e6f2cd3a54f44034fceafa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#adb0e0ad047e6f2cd3a54f44034fceafa">SetSelection</a> (int n, bool select=true)</td></tr>
+<tr class="separator:adb0e0ad047e6f2cd3a54f44034fceafa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5321fa92493ea662d7422974174f300d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a5321fa92493ea662d7422974174f300d">Select</a> (int n)</td></tr>
+<tr class="separator:a5321fa92493ea662d7422974174f300d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab567ecb18c7dd3be7efa1f9cfc64ce0b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaString.html">albaString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#ab567ecb18c7dd3be7efa1f9cfc64ce0b">GetStringSelection</a> ()</td></tr>
+<tr class="separator:ab567ecb18c7dd3be7efa1f9cfc64ce0b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aec94b1065604521f51c2814c0adbdf62"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#aec94b1065604521f51c2814c0adbdf62">SetStringSelection</a> (const char *text)</td></tr>
+<tr class="separator:aec94b1065604521f51c2814c0adbdf62"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a46b1f4ae4ac80f0cac1f23ccedb51a53"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a46b1f4ae4ac80f0cac1f23ccedb51a53">NotifySelection</a> ()</td></tr>
+<tr class="separator:a46b1f4ae4ac80f0cac1f23ccedb51a53"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5e5bdc9728a71278a0cf84d0ffaa069d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a5e5bdc9728a71278a0cf84d0ffaa069d">TransferFromWindow</a> ()</td></tr>
+<tr class="separator:a5e5bdc9728a71278a0cf84d0ffaa069d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9139418e5b8a5d5becb3516317cac423"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a9139418e5b8a5d5becb3516317cac423">Enable</a> (bool enable)</td></tr>
+<tr class="separator:a9139418e5b8a5d5becb3516317cac423"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afcdb06d295eec459e84eb19653642aa7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#afcdb06d295eec459e84eb19653642aa7">Update</a> ()</td></tr>
+<tr class="separator:afcdb06d295eec459e84eb19653642aa7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
-<tr class="memitem:a491714b88e9765388f1f2abf65372831"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a491714b88e9765388f1f2abf65372831">OnSelect</a> (wxCommandEvent &amp;event)</td></tr>
-<tr class="separator:a491714b88e9765388f1f2abf65372831"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a19e552943d318493fb47e77d64e2ab39"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a19e552943d318493fb47e77d64e2ab39">OnSize</a> (wxSizeEvent &amp;event)</td></tr>
-<tr class="separator:a19e552943d318493fb47e77d64e2ab39"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad578d1b8da3635bb673ce323ec1efca2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#ad578d1b8da3635bb673ce323ec1efca2">albaGUIListBox</a> (<a class="el" href="classalbaGUI.html">albaGUI</a> *gui, int widgetId)</td></tr>
+<tr class="separator:ad578d1b8da3635bb673ce323ec1efca2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
-<tr class="memitem:aa8adfd61edff51a34433a58542a9932d"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#aa8adfd61edff51a34433a58542a9932d">m_ItemSelected</a></td></tr>
-<tr class="separator:aa8adfd61edff51a34433a58542a9932d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adf1c3c3c1385de99727306c77a736af2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaObserver.html">albaObserver</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#adf1c3c3c1385de99727306c77a736af2">m_Listener</a></td></tr>
-<tr class="separator:adf1c3c3c1385de99727306c77a736af2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7c34a03bd4d05f84df0f565805422880"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a7c34a03bd4d05f84df0f565805422880">m_PreventNotify</a></td></tr>
-<tr class="separator:a7c34a03bd4d05f84df0f565805422880"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a370263dc061942c545eb4b9d913e756c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaGUI.html">albaGUI</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a370263dc061942c545eb4b9d913e756c">m_Gui</a></td></tr>
+<tr class="separator:a370263dc061942c545eb4b9d913e756c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad4ebaffc64bc2fb4b5a62e5e89d3cd38"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#ad4ebaffc64bc2fb4b5a62e5e89d3cd38">m_WidgetId</a></td></tr>
+<tr class="separator:ad4ebaffc64bc2fb4b5a62e5e89d3cd38"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+Friends</h2></td></tr>
+<tr class="memitem:a93bc246d2e8ee353ac647859dc6fd7ef"><td class="memItemLeft" align="right" valign="top">class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIListBox.html#a93bc246d2e8ee353ac647859dc6fd7ef">albaGUI</a></td></tr>
+<tr class="separator:a93bc246d2e8ee353ac647859dc6fd7ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p >a ListBox that send albaEventNotification in the form <a class="el" href="classalbaEvent.html" title="albaEvent - Class implementing ALBA application events.">albaEvent(this, widget_id, item_id, checked)</a> </p>
+<div class="textblock"><p ><a class="el" href="classalbaGUIListBox.html" title="albaGUIListBox - list of strings created by albaGUI::ListBox, which owns it.">albaGUIListBox</a> - list of strings created by <a class="el" href="classalbaGUI.html#ad71185901ea96efd9adde27df64737a6" title="Listbox widget.">albaGUI::ListBox</a>, which owns it. </p>
+<p >Its interface exposes no wx type (see <a class="el" href="albaGUIDecl_8h.html">albaGUIDecl.h</a>). Indexes start from 0. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIListBox_8h_source.html#l00035">35</a> of file <a class="el" href="albaGUIListBox_8h_source.html">albaGUIListBox.h</a>.</p>
-</div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="ab562a9fbeb5a113c78e95592c5aee157" name="ab562a9fbeb5a113c78e95592c5aee157"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab562a9fbeb5a113c78e95592c5aee157">&#9670;&#160;</a></span>albaGUIListBox()</h2>
+<p class="definition">Definition at line <a class="el" href="albaGUIListBox_8h_source.html#l00026">26</a> of file <a class="el" href="albaGUIListBox_8h_source.html">albaGUIListBox.h</a>.</p>
+</div><h2 class="groupheader">Member Enumeration Documentation</h2>
+<a id="aeed1d22d39e562c57c488bd814f813b9" name="aeed1d22d39e562c57c488bd814f813b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeed1d22d39e562c57c488bd814f813b9">&#9670;&#160;</a></span>anonymous enum</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
+          <td class="memname">anonymous enum</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Value returned by FindString and by the selection methods when there is no such item. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="aeed1d22d39e562c57c488bd814f813b9a854b87d4eb960c3fde34c42219c30b7c" name="aeed1d22d39e562c57c488bd814f813b9a854b87d4eb960c3fde34c42219c30b7c"></a>NOT_FOUND&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+<p class="definition">Definition at line <a class="el" href="albaGUIListBox_8h_source.html#l00030">30</a> of file <a class="el" href="albaGUIListBox_8h_source.html">albaGUIListBox.h</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
+<a id="ad578d1b8da3635bb673ce323ec1efca2" name="ad578d1b8da3635bb673ce323ec1efca2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad578d1b8da3635bb673ce323ec1efca2">&#9670;&#160;</a></span>albaGUIListBox()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
           <td class="memname">albaGUIListBox::albaGUIListBox </td>
           <td>(</td>
-          <td class="paramtype">wxWindow *&#160;</td>
-          <td class="paramname"><em>parent</em>, </td>
+          <td class="paramtype"><a class="el" href="classalbaGUI.html">albaGUI</a> *&#160;</td>
+          <td class="paramname"><em>gui</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">wxWindowID&#160;</td>
-          <td class="paramname"><em>id</em>, </td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>widgetId</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Created only by <a class="el" href="classalbaGUI.html#ad71185901ea96efd9adde27df64737a6" title="Listbox widget.">albaGUI::ListBox</a>: the list is the widget of the gui with the given id. </p>
+
+</div>
+</div>
+<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a7d1cb7bb8f41c702b449640d4264857d" name="a7d1cb7bb8f41c702b449640d4264857d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d1cb7bb8f41c702b449640d4264857d">&#9670;&#160;</a></span>GetCount()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int albaGUIListBox::GetCount </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Number of items. </p>
+
+</div>
+</div>
+<a id="ab26f36afa73d9310df48694cef36858e" name="ab26f36afa73d9310df48694cef36858e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab26f36afa73d9310df48694cef36858e">&#9670;&#160;</a></span>IsEmpty()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool albaGUIListBox::IsEmpty </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aaa63d9a85ee1c8af7e0dc0519e05b8ab" name="aaa63d9a85ee1c8af7e0dc0519e05b8ab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa63d9a85ee1c8af7e0dc0519e05b8ab">&#9670;&#160;</a></span>GetString()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classalbaString.html">albaString</a> albaGUIListBox::GetString </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>n</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Text of an item. </p>
+
+</div>
+</div>
+<a id="afe91af3e6a752e56ac2e44f5b6be700d" name="afe91af3e6a752e56ac2e44f5b6be700d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe91af3e6a752e56ac2e44f5b6be700d">&#9670;&#160;</a></span>SetString()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIListBox::SetString </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>n</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const wxPoint &amp;&#160;</td>
-          <td class="paramname"><em>pos</em> = <code>wxDefaultPosition</code>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const wxSize &amp;&#160;</td>
-          <td class="paramname"><em>size</em> = <code>wxDefaultSize</code>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">long&#160;</td>
-          <td class="paramname"><em>style</em> = <code>wxTAB_TRAVERSAL|wxCLIP_CHILDREN</code>&#160;</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>text</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -189,32 +289,142 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a0c15cd193b8bf98c57a43f8701dd98bf" name="a0c15cd193b8bf98c57a43f8701dd98bf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0c15cd193b8bf98c57a43f8701dd98bf">&#9670;&#160;</a></span>~albaGUIListBox()</h2>
+<a id="ab962bd035177a8db9df307694df876d5" name="ab962bd035177a8db9df307694df876d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab962bd035177a8db9df307694df876d5">&#9670;&#160;</a></span>FindString()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual albaGUIListBox::~albaGUIListBox </td>
+          <td class="memname">int albaGUIListBox::FindString </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>text</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
-  </tr>
-</table>
+</div><div class="memdoc">
+
+<p>Index of the item with the given text, NOT_FOUND if there is none. </p>
+
+</div>
+</div>
+<a id="a36dd315ff8c4aaffa2213f955dbaf57b" name="a36dd315ff8c4aaffa2213f955dbaf57b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36dd315ff8c4aaffa2213f955dbaf57b">&#9670;&#160;</a></span>Append() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIListBox::Append </td>
+          <td>(</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>text</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Add an item at the end, or before position pos. </p>
+
+</div>
+</div>
+<a id="a53e009ee0d9f38de65f8100e067c841a" name="a53e009ee0d9f38de65f8100e067c841a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53e009ee0d9f38de65f8100e067c841a">&#9670;&#160;</a></span>Insert()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIListBox::Insert </td>
+          <td>(</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>text</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>pos</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<h2 class="groupheader">Member Function Documentation</h2>
+<a id="a21ef6faa5180ee1bec79744b00565bf8" name="a21ef6faa5180ee1bec79744b00565bf8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a21ef6faa5180ee1bec79744b00565bf8">&#9670;&#160;</a></span>Append() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIListBox::Append </td>
+          <td>(</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>text</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>clientData</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Add an item at the end with a pointer of the caller's data, returned by GetClientData. </p>
+
+</div>
+</div>
+<a id="a70644f6f3e2bef3f7d8c55601b59ec72" name="a70644f6f3e2bef3f7d8c55601b59ec72"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a70644f6f3e2bef3f7d8c55601b59ec72">&#9670;&#160;</a></span>GetClientData()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * albaGUIListBox::GetClientData </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>n</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a928e801eb557b8b938f78deffa21c846" name="a928e801eb557b8b938f78deffa21c846"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a928e801eb557b8b938f78deffa21c846">&#9670;&#160;</a></span>Delete()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIListBox::Delete </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>n</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Remove an item, or all the items. </p>
+
+</div>
+</div>
 <a id="adda89ec43e91be73c36755fd51b39030" name="adda89ec43e91be73c36755fd51b39030"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adda89ec43e91be73c36755fd51b39030">&#9670;&#160;</a></span>Clear()</h2>
 
@@ -232,23 +442,42 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a7dc51835f2fcd442bf626c6bdfa2689e" name="a7dc51835f2fcd442bf626c6bdfa2689e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7dc51835f2fcd442bf626c6bdfa2689e">&#9670;&#160;</a></span>AddItem()</h2>
+<a id="adaec7929c3c4a10a516537737229df56" name="adaec7929c3c4a10a516537737229df56"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adaec7929c3c4a10a516537737229df56">&#9670;&#160;</a></span>GetSelection()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void albaGUIListBox::AddItem </td>
+          <td class="memname">int albaGUIListBox::GetSelection </td>
           <td>(</td>
-          <td class="paramtype">wxString&#160;</td>
-          <td class="paramname"><em>label</em>, </td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Index of the selected item, NOT_FOUND if none is selected. </p>
+
+</div>
+</div>
+<a id="adb0e0ad047e6f2cd3a54f44034fceafa" name="adb0e0ad047e6f2cd3a54f44034fceafa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb0e0ad047e6f2cd3a54f44034fceafa">&#9670;&#160;</a></span>SetSelection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIListBox::SetSelection </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>n</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">bool&#160;</td>
-          <td class="paramname"><em>checked</em> = <code>false</code>&#160;</td>
+          <td class="paramname"><em>select</em> = <code>true</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -260,212 +489,8 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="add0d3837886ceb43af1676a6ce98797d" name="add0d3837886ceb43af1676a6ce98797d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#add0d3837886ceb43af1676a6ce98797d">&#9670;&#160;</a></span>RemoveItem()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void albaGUIListBox::RemoveItem </td>
-          <td>(</td>
-          <td class="paramtype">long&#160;</td>
-          <td class="paramname"><em>id</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="acc8fa4be7f48f9dca2c46dd5661107ec" name="acc8fa4be7f48f9dca2c46dd5661107ec"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acc8fa4be7f48f9dca2c46dd5661107ec">&#9670;&#160;</a></span>IsChecked()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool albaGUIListBox::IsChecked </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a7089366f7237746f10248c58f7a33b1e" name="a7089366f7237746f10248c58f7a33b1e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7089366f7237746f10248c58f7a33b1e">&#9670;&#160;</a></span>CheckItem()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void albaGUIListBox::CheckItem </td>
-          <td>(</td>
-          <td class="paramtype">long&#160;</td>
-          <td class="paramname"><em>id</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a055469173f9ae2dec22b201cfb0eaed4" name="a055469173f9ae2dec22b201cfb0eaed4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a055469173f9ae2dec22b201cfb0eaed4">&#9670;&#160;</a></span>CheckSelectedItem()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void albaGUIListBox::CheckSelectedItem </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a0f7f7115ce7cc41dcdab472cc71cf629" name="a0f7f7115ce7cc41dcdab472cc71cf629"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0f7f7115ce7cc41dcdab472cc71cf629">&#9670;&#160;</a></span>SetItemLabel() <span class="overload">[1/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void albaGUIListBox::SetItemLabel </td>
-          <td>(</td>
-          <td class="paramtype">long&#160;</td>
-          <td class="paramname"><em>id</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">wxString&#160;</td>
-          <td class="paramname"><em>label</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a8052406ba7790741d80851d86041a425" name="a8052406ba7790741d80851d86041a425"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8052406ba7790741d80851d86041a425">&#9670;&#160;</a></span>SetItemLabel() <span class="overload">[2/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void albaGUIListBox::SetItemLabel </td>
-          <td>(</td>
-          <td class="paramtype">wxString&#160;</td>
-          <td class="paramname"><em>label</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a233c9b7dd0ad3c40d3faccf784a0f288" name="a233c9b7dd0ad3c40d3faccf784a0f288"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a233c9b7dd0ad3c40d3faccf784a0f288">&#9670;&#160;</a></span>GetStringSelection()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">wxString albaGUIListBox::GetStringSelection </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p class="definition">Definition at line <a class="el" href="albaGUIListBox_8h_source.html#l00054">54</a> of file <a class="el" href="albaGUIListBox_8h_source.html">albaGUIListBox.h</a>.</p>
-
-<p class="reference">References <a class="el" href="albaGUIListBox_8h_source.html#l00059">m_ListBox</a>.</p>
-
-</div>
-</div>
-<a id="a3f1ee58d0d486c7d145b599568d7be7b" name="a3f1ee58d0d486c7d145b599568d7be7b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3f1ee58d0d486c7d145b599568d7be7b">&#9670;&#160;</a></span>GetNumberOfItems()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">int albaGUIListBox::GetNumberOfItems </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p class="definition">Definition at line <a class="el" href="albaGUIListBox_8h_source.html#l00055">55</a> of file <a class="el" href="albaGUIListBox_8h_source.html">albaGUIListBox.h</a>.</p>
-
-<p class="reference">References <a class="el" href="albaGUIListBox_8h_source.html#l00059">m_ListBox</a>.</p>
-
-</div>
-</div>
-<a id="a7c32d22a45d572676a2f72602e995a7b" name="a7c32d22a45d572676a2f72602e995a7b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7c32d22a45d572676a2f72602e995a7b">&#9670;&#160;</a></span>SetListener()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void albaGUIListBox::SetListener </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="classalbaObserver.html">albaObserver</a> *&#160;</td>
-          <td class="paramname"><em>listener</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p class="definition">Definition at line <a class="el" href="albaGUIListBox_8h_source.html#l00056">56</a> of file <a class="el" href="albaGUIListBox_8h_source.html">albaGUIListBox.h</a>.</p>
-
-<p class="reference">References <a class="el" href="albaGUIListBox_8h_source.html#l00066">m_Listener</a>.</p>
-
-</div>
-</div>
-<a id="abb609418c59159f6532c508cc8c15e42" name="abb609418c59159f6532c508cc8c15e42"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abb609418c59159f6532c508cc8c15e42">&#9670;&#160;</a></span>Select()</h2>
+<a id="a5321fa92493ea662d7422974174f300d" name="a5321fa92493ea662d7422974174f300d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5321fa92493ea662d7422974174f300d">&#9670;&#160;</a></span>Select()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -474,7 +499,7 @@ Protected Attributes</h2></td></tr>
           <td class="memname">void albaGUIListBox::Select </td>
           <td>(</td>
           <td class="paramtype">int&#160;</td>
-          <td class="paramname"><em>id</em></td><td>)</td>
+          <td class="paramname"><em>n</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -482,8 +507,123 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a491714b88e9765388f1f2abf65372831" name="a491714b88e9765388f1f2abf65372831"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a491714b88e9765388f1f2abf65372831">&#9670;&#160;</a></span>OnSelect()</h2>
+<a id="ab567ecb18c7dd3be7efa1f9cfc64ce0b" name="ab567ecb18c7dd3be7efa1f9cfc64ce0b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab567ecb18c7dd3be7efa1f9cfc64ce0b">&#9670;&#160;</a></span>GetStringSelection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classalbaString.html">albaString</a> albaGUIListBox::GetStringSelection </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Text of the selected item, "" if none is selected. </p>
+
+</div>
+</div>
+<a id="aec94b1065604521f51c2814c0adbdf62" name="aec94b1065604521f51c2814c0adbdf62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aec94b1065604521f51c2814c0adbdf62">&#9670;&#160;</a></span>SetStringSelection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool albaGUIListBox::SetStringSelection </td>
+          <td>(</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>text</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a46b1f4ae4ac80f0cac1f23ccedb51a53" name="a46b1f4ae4ac80f0cac1f23ccedb51a53"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a46b1f4ae4ac80f0cac1f23ccedb51a53">&#9670;&#160;</a></span>NotifySelection()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIListBox::NotifySelection </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Send the selection event of the selected item, as if the user had selected it. </p>
+
+</div>
+</div>
+<a id="a5e5bdc9728a71278a0cf84d0ffaa069d" name="a5e5bdc9728a71278a0cf84d0ffaa069d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e5bdc9728a71278a0cf84d0ffaa069d">&#9670;&#160;</a></span>TransferFromWindow()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIListBox::TransferFromWindow </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Copy the selection into the variable bound to the list, without sending events. </p>
+
+</div>
+</div>
+<a id="a9139418e5b8a5d5becb3516317cac423" name="a9139418e5b8a5d5becb3516317cac423"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9139418e5b8a5d5becb3516317cac423">&#9670;&#160;</a></span>Enable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIListBox::Enable </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>enable</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Enable or disable the list. </p>
+
+</div>
+</div>
+<a id="afcdb06d295eec459e84eb19653642aa7" name="afcdb06d295eec459e84eb19653642aa7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afcdb06d295eec459e84eb19653642aa7">&#9670;&#160;</a></span>Update()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIListBox::Update </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Redraw the list. </p>
+
+</div>
+</div>
+<h2 class="groupheader">Friends And Related Function Documentation</h2>
+<a id="a93bc246d2e8ee353ac647859dc6fd7ef" name="a93bc246d2e8ee353ac647859dc6fd7ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a93bc246d2e8ee353ac647859dc6fd7ef">&#9670;&#160;</a></span>albaGUI</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -492,69 +632,23 @@ Protected Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void albaGUIListBox::OnSelect </td>
-          <td>(</td>
-          <td class="paramtype">wxCommandEvent &amp;&#160;</td>
-          <td class="paramname"><em>event</em></td><td>)</td>
-          <td></td>
+          <td class="memname">friend class <a class="el" href="classalbaGUI.html">albaGUI</a></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+<span class="mlabels"><span class="mlabel">friend</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-</div>
-</div>
-<a id="a19e552943d318493fb47e77d64e2ab39" name="a19e552943d318493fb47e77d64e2ab39"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a19e552943d318493fb47e77d64e2ab39">&#9670;&#160;</a></span>OnSize()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void albaGUIListBox::OnSize </td>
-          <td>(</td>
-          <td class="paramtype">wxSizeEvent &amp;&#160;</td>
-          <td class="paramname"><em>event</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
+<p class="definition">Definition at line <a class="el" href="albaGUIListBox_8h_source.html#l00077">77</a> of file <a class="el" href="albaGUIListBox_8h_source.html">albaGUIListBox.h</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="a0860b4e558588528c7f1b2b325d6fb76" name="a0860b4e558588528c7f1b2b325d6fb76"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0860b4e558588528c7f1b2b325d6fb76">&#9670;&#160;</a></span>m_ListBox</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">wxListBox* albaGUIListBox::m_ListBox</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p class="definition">Definition at line <a class="el" href="albaGUIListBox_8h_source.html#l00059">59</a> of file <a class="el" href="albaGUIListBox_8h_source.html">albaGUIListBox.h</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="albaGUIListBox_8h_source.html#l00055">GetNumberOfItems()</a>, and <a class="el" href="albaGUIListBox_8h_source.html#l00054">GetStringSelection()</a>.</p>
-
-</div>
-</div>
-<a id="aa8adfd61edff51a34433a58542a9932d" name="aa8adfd61edff51a34433a58542a9932d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa8adfd61edff51a34433a58542a9932d">&#9670;&#160;</a></span>m_ItemSelected</h2>
+<a id="a370263dc061942c545eb4b9d913e756c" name="a370263dc061942c545eb4b9d913e756c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a370263dc061942c545eb4b9d913e756c">&#9670;&#160;</a></span>m_Gui</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -563,7 +657,7 @@ Protected Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">wxString albaGUIListBox::m_ItemSelected</td>
+          <td class="memname"><a class="el" href="classalbaGUI.html">albaGUI</a>* albaGUIListBox::m_Gui</td>
         </tr>
       </table>
   </td>
@@ -573,12 +667,12 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIListBox_8h_source.html#l00065">65</a> of file <a class="el" href="albaGUIListBox_8h_source.html">albaGUIListBox.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIListBox_8h_source.html#l00082">82</a> of file <a class="el" href="albaGUIListBox_8h_source.html">albaGUIListBox.h</a>.</p>
 
 </div>
 </div>
-<a id="adf1c3c3c1385de99727306c77a736af2" name="adf1c3c3c1385de99727306c77a736af2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adf1c3c3c1385de99727306c77a736af2">&#9670;&#160;</a></span>m_Listener</h2>
+<a id="ad4ebaffc64bc2fb4b5a62e5e89d3cd38" name="ad4ebaffc64bc2fb4b5a62e5e89d3cd38"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad4ebaffc64bc2fb4b5a62e5e89d3cd38">&#9670;&#160;</a></span>m_WidgetId</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -587,7 +681,7 @@ Protected Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classalbaObserver.html">albaObserver</a>* albaGUIListBox::m_Listener</td>
+          <td class="memname">int albaGUIListBox::m_WidgetId</td>
         </tr>
       </table>
   </td>
@@ -597,33 +691,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIListBox_8h_source.html#l00066">66</a> of file <a class="el" href="albaGUIListBox_8h_source.html">albaGUIListBox.h</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="albaGUIListBox_8h_source.html#l00056">SetListener()</a>.</p>
-
-</div>
-</div>
-<a id="a7c34a03bd4d05f84df0f565805422880" name="a7c34a03bd4d05f84df0f565805422880"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7c34a03bd4d05f84df0f565805422880">&#9670;&#160;</a></span>m_PreventNotify</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool albaGUIListBox::m_PreventNotify</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p class="definition">Definition at line <a class="el" href="albaGUIListBox_8h_source.html#l00067">67</a> of file <a class="el" href="albaGUIListBox_8h_source.html">albaGUIListBox.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIListBox_8h_source.html#l00083">83</a> of file <a class="el" href="albaGUIListBox_8h_source.html">albaGUIListBox.h</a>.</p>
 
 </div>
 </div>

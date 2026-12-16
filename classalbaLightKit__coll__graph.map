@@ -1,11 +1,13 @@
 <map id="albaLightKit" name="albaLightKit">
-<area shape="rect" id="node1" title=" " alt="" coords="332,271,423,296"/>
-<area shape="rect" id="node2" href="$classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="238,80,335,105"/>
-<area shape="rect" id="node4" href="$classalbaGUIButton.html" title="albaGUIButton inherit from wxButton." alt="" coords="324,168,431,193"/>
-<area shape="rect" id="node7" href="$classalbaGUI.html" title="albaGUI is a panel with function to easily create GUI." alt="" coords="155,168,223,193"/>
-<area shape="rect" id="node3" title=" " alt="" coords="455,168,577,193"/>
-<area shape="rect" id="node5" title=" " alt="" coords="382,80,458,105"/>
-<area shape="rect" id="node6" href="$classalbaLightKit_1_1LightItem.html" title=" " alt="" coords="601,168,751,193"/>
-<area shape="rect" id="node8" href="$classalbaGUIPanel.html" title="class name: albaGUIPanel Inherits directly from wxPanel and adds the pointer to the next panel" alt="" coords="5,80,107,105"/>
-<area shape="rect" id="node9" title=" " alt="" coords="21,5,91,31"/>
+<area shape="rect" id="node1" title=" " alt="" coords="837,223,928,248"/>
+<area shape="rect" id="node2" href="$classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="127,135,225,160"/>
+<area shape="rect" id="node4" href="$classalbaGUIButton.html" title="albaGUIButton inherit from wxButton." alt="" coords="344,223,451,248"/>
+<area shape="rect" id="node7" href="$classalbaGUI.html" title="albaGUI is a panel with function to easily create GUI." alt="" coords="363,77,431,103"/>
+<area shape="rect" id="node3" title=" " alt="" coords="556,284,677,309"/>
+<area shape="rect" id="node5" title=" " alt="" coords="138,235,214,260"/>
+<area shape="rect" id="node6" href="$classalbaGUIListBox.html" title="albaGUIListBox &#45; list of strings created by albaGUI::ListBox, which owns it." alt="" coords="561,105,673,131"/>
+<area shape="rect" id="node8" href="$classalbaGUIPanel.html" title="class name: albaGUIPanel Inherits directly from wxPanel and adds the pointer to the next panel" alt="" coords="125,44,227,69"/>
+<area shape="rect" id="node9" title=" " alt="" coords="5,44,76,69"/>
+<area shape="rect" id="node10" href="$classalbaLightKit_1_1LightItem.html" title=" " alt="" coords="541,333,692,359"/>
+<area shape="rect" id="node11" href="$classalbaColor.html" title="albaColor is a class representing an RGBA color:" alt="" coords="579,383,655,408"/>
 </map>

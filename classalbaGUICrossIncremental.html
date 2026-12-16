@@ -123,8 +123,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a2c1230cdee6131bd9803f4d88793307c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaa74a5cd509c4790fe1c4de618534d3d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUICrossIncremental.html#aaa74a5cd509c4790fe1c4de618534d3d">SetStepVariable</a> (double step)</td></tr>
 <tr class="separator:aaa74a5cd509c4790fe1c4de618534d3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab7a04b273343c4125803bee32f6385c9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUICrossIncremental.html#ab7a04b273343c4125803bee32f6385c9">SetComboBoxItems</a> (wxArrayString &amp;array, int selected=0)</td></tr>
-<tr class="separator:ab7a04b273343c4125803bee32f6385c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afc7bea4c1a324b42201bfe83b16bdca0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUICrossIncremental.html#afc7bea4c1a324b42201bfe83b16bdca0">SetComboBoxItems</a> (int count, const <a class="el" href="classalbaString.html">albaString</a> items[], int selected=0)</td></tr>
+<tr class="separator:afc7bea4c1a324b42201bfe83b16bdca0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a975efa02000929912ec660bb356318eb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUICrossIncremental.html#a975efa02000929912ec660bb356318eb">LayoutStyle</a> (const char *label)</td></tr>
 <tr class="separator:a975efa02000929912ec660bb356318eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5256e39da99cd87696485d99f0d951b3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUICrossIncremental.html#a5256e39da99cd87696485d99f0d951b3">SetTextButtonTop</a> (const char *text)</td></tr>
@@ -135,8 +135,6 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:adf8bb27d38f78564391c6cfeb9ca989f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2597172c1e1cc33199ac7522b6b149f0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUICrossIncremental.html#a2597172c1e1cc33199ac7522b6b149f0">SetTextButtonRight</a> (const char *text)</td></tr>
 <tr class="separator:a2597172c1e1cc33199ac7522b6b149f0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a32a467a5dd287dab9f07c23009bfe6f8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaGUIComboBox.html">albaGUIComboBox</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUICrossIncremental.html#a32a467a5dd287dab9f07c23009bfe6f8">GetComboBox</a> ()</td></tr>
-<tr class="separator:a32a467a5dd287dab9f07c23009bfe6f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af13f3277feddef983fa7405baba8c494"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUICrossIncremental.html#af13f3277feddef983fa7405baba8c494">SetComboValue</a> (int index)</td></tr>
 <tr class="separator:af13f3277feddef983fa7405baba8c494"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classalbaGUIPanel"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classalbaGUIPanel')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classalbaGUIPanel.html">albaGUIPanel</a></td></tr>
@@ -548,8 +546,8 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="ab7a04b273343c4125803bee32f6385c9" name="ab7a04b273343c4125803bee32f6385c9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab7a04b273343c4125803bee32f6385c9">&#9670;&#160;</a></span>SetComboBoxItems()</h2>
+<a id="afc7bea4c1a324b42201bfe83b16bdca0" name="afc7bea4c1a324b42201bfe83b16bdca0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc7bea4c1a324b42201bfe83b16bdca0">&#9670;&#160;</a></span>SetComboBoxItems()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -557,8 +555,14 @@ Additional Inherited Members</h2></td></tr>
         <tr>
           <td class="memname">void albaGUICrossIncremental::SetComboBoxItems </td>
           <td>(</td>
-          <td class="paramtype">wxArrayString &amp;&#160;</td>
-          <td class="paramname"><em>array</em>, </td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>count</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classalbaString.html">albaString</a>&#160;</td>
+          <td class="paramname"><em>items</em>[], </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -663,33 +667,6 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-
-</div>
-</div>
-<a id="a32a467a5dd287dab9f07c23009bfe6f8" name="a32a467a5dd287dab9f07c23009bfe6f8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a32a467a5dd287dab9f07c23009bfe6f8">&#9670;&#160;</a></span>GetComboBox()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="classalbaGUIComboBox.html">albaGUIComboBox</a> * albaGUICrossIncremental::GetComboBox </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p class="definition">Definition at line <a class="el" href="albaGUICrossIncremental_8h_source.html#l00120">120</a> of file <a class="el" href="albaGUICrossIncremental_8h_source.html">albaGUICrossIncremental.h</a>.</p>
 
 </div>
 </div>

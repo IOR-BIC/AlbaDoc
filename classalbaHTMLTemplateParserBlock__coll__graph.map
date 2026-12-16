@@ -1,3 +1,5 @@
 <map id="albaHTMLTemplateParserBlock" name="albaHTMLTemplateParserBlock">
-<area shape="rect" id="node1" title="class name: albaHTMLTemplateParserBlock sub&#45;class for Template parsing used by albaHTMLTemplateParser" alt="" coords="5,5,209,31"/>
+<area shape="rect" id="node1" title="class name: albaHTMLTemplateParserBlock sub&#45;class for Template parsing used by albaHTMLTemplateParser" alt="" coords="5,197,209,223"/>
+<area shape="rect" id="node2" href="$classalbaString.html" title="albaString &#45; performs common string operations on c&#45;strings." alt="" coords="67,80,147,105"/>
+<area shape="rect" id="node3" href="$classalbaBase.html" title="albaBase &#45; the pourpose of this class is just to groups utilities classes" alt="" coords="69,5,145,31"/>
 </map>

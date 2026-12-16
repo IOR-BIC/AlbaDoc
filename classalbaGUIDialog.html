@@ -108,6 +108,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a2e85440325c5ff11796da8e9cb243d32"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1cf8c73bd1c15645b980b04a52fa1af3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a1cf8c73bd1c15645b980b04a52fa1af3">Remove</a> (wxSizer *sizer)</td></tr>
 <tr class="separator:a1cf8c73bd1c15645b980b04a52fa1af3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a722dfcbafa982379de5b9d70efdaf688"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a722dfcbafa982379de5b9d70efdaf688">SetDialogSize</a> (int width, int height)</td></tr>
+<tr class="separator:a722dfcbafa982379de5b9d70efdaf688"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8ec30d6acf0325f9d20618d4cb9a1340"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a8ec30d6acf0325f9d20618d4cb9a1340">ShowModal</a> ()</td></tr>
 <tr class="separator:a8ec30d6acf0325f9d20618d4cb9a1340"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a23319803f235b097d23bfbcd2b17249a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a23319803f235b097d23bfbcd2b17249a">EnableOk</a> (bool enable)</td></tr>
@@ -153,7 +155,7 @@ Public Attributes</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p ><a class="el" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs.">albaGUIDialog</a> is the base class for albaDialogs. </p>
-<p ><a class="el" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs.">albaGUIDialog</a> can be constructed on the Stack as well as on the Heap ex1: {<a class="el" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs.">albaGUIDialog</a> dlg("foo"); dlg.ShowModal();} ex2: {albaGUIDialog* dlg = new <a class="el" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs.">albaGUIDialog</a>("foo"); dlg-&gt;<a class="el" href="classalbaGUIDialog.html#a8ec30d6acf0325f9d20618d4cb9a1340">ShowModal()</a>; <a class="el" href="albaDefines_8h.html#acc1ce4825a10ea07fd927cbac79867b8" title="delete a new() allocated object">cppDEL(dlg)</a>;}</p>
+<p ><a class="el" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs.">albaGUIDialog</a> can be constructed on the Stack as well as on the Heap ex1: {<a class="el" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs.">albaGUIDialog</a> dlg("foo"); dlg.ShowModal();} ex2: {albaGUIDialog* dlg = new <a class="el" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs.">albaGUIDialog</a>("foo"); dlg-&gt;<a class="el" href="classalbaGUIDialog.html#a8ec30d6acf0325f9d20618d4cb9a1340" title="Show the dialog and wait until it is closed; return albaDIALOG_OK or albaDIALOG_CANCEL.">ShowModal()</a>; <a class="el" href="albaDefines_8h.html#acc1ce4825a10ea07fd927cbac79867b8" title="delete a new() allocated object">cppDEL(dlg)</a>;}</p>
 <p >depending on the flag passed as the "Style" parameter <a class="el" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs.">albaGUIDialog</a> can be resizable or not, have a close button on the frame or nor, have an ok and/or cancel and/or close button.</p>
 <p >The Close button have the same behaviour of the Button on the Dialog Frame, both of them call wxWindow::Close(), wich in turn call wx::CloseWindow(), &ndash; that you can redefine &ndash; the default for CloseWindow is to call <a class="el" href="classalbaGUIDialog.html#a5458b6c0b2518806bfa34ca0401cec19" title="Virtual functions called to terminate ShowModal - these can be redefined without providing the Event ...">OnCancel()</a>.</p>
 <p ><a class="el" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs.">albaGUIDialog</a> is meant do be "Modal", to create non-modal Dialogs use a wxFrame instead.</p>
@@ -161,7 +163,7 @@ Public Attributes</h2></td></tr>
 <p >It is possible to place a <a class="el" href="classalbaGUI.html" title="albaGUI is a panel with function to easily create GUI.">albaGUI</a> on an <a class="el" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs.">albaGUIDialog</a> (call Add). Normally a <a class="el" href="classalbaGUI.html" title="albaGUI is a panel with function to easily create GUI.">albaGUI</a> send event to it's creator, but if you place an OkCancel button on the Gui, to be able to close the Dialog, then events from the Gui must go first to the Dialog. Example: -create GUI -Create Dialog -Dialog Add GUI -Gui SetListener Dialog -Dialog SetListener Me</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="classalbaGUIDialogPreview.html" title="albaGUIDialogPreview - a dialog widget with a render window.">albaGUIDialogPreview</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00075">75</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00082">82</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ad062384f5098cbae32f4108994153013" name="ad062384f5098cbae32f4108994153013"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad062384f5098cbae32f4108994153013">&#9670;&#160;</a></span>albaGUIDialog()</h2>
@@ -247,7 +249,7 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00080">80</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00087">87</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 </div>
 </div>
@@ -279,9 +281,9 @@ Public Attributes</h2></td></tr>
 
 <p>Implements <a class="el" href="classalbaObserver.html#a5a166f2c27972abbcb856dcc97e54512">albaObserver</a>.</p>
 
-<p>Reimplemented in <a class="el" href="classalbaGUIDialogFindVme.html#a9155279274affe3f37dbf03d7a7833f9">albaGUIDialogFindVme</a>, <a class="el" href="classalbaGUIDialogLogin.html#a6c860d3df01d891bcbc602356d072754">albaGUIDialogLogin</a>, <a class="el" href="classalbaGUIDialogProsthesisSelection.html#a603c9438d337cfa6ebb34d8f47002c90">albaGUIDialogProsthesisSelection</a>, <a class="el" href="classalbaGUIDialogTransferFunction2D.html#acc395ff155672b510f7c534b99ff0c5f">albaGUIDialogTransferFunction2D</a>, and <a class="el" href="classalbaGUILutHistogramEditor.html#a9550b647f13acaf7d3cbc2440fb8b2e4">albaGUILutHistogramEditor</a>.</p>
+<p>Reimplemented in <a class="el" href="classalbaGUIDialogFindVme.html#a9155279274affe3f37dbf03d7a7833f9">albaGUIDialogFindVme</a>, <a class="el" href="classalbaGUIDialogLogin.html#a6c860d3df01d891bcbc602356d072754">albaGUIDialogLogin</a>, <a class="el" href="classalbaGUIDialogProsthesisSelection.html#a603c9438d337cfa6ebb34d8f47002c90">albaGUIDialogProsthesisSelection</a>, <a class="el" href="classalbaGUIDialogTransferFunction2D.html#acc395ff155672b510f7c534b99ff0c5f">albaGUIDialogTransferFunction2D</a>, <a class="el" href="classalbaGUILutHistogramEditor.html#a9550b647f13acaf7d3cbc2440fb8b2e4">albaGUILutHistogramEditor</a>, and <a class="el" href="classalbaGUIVMEChooser.html#a752dc573f549dd3b6c1253c08b263439">albaGUIVMEChooser</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="albaGUIDialogTransferFunction2D_8h_source.html#l00092">albaGUIDialogTransferFunction2D::OnCommand()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="albaGUIDialogTransferFunction2D_8h_source.html#l00093">albaGUIDialogTransferFunction2D::OnCommand()</a>.</p>
 
 </div>
 </div>
@@ -333,7 +335,7 @@ Public Attributes</h2></td></tr>
 
 <p>Add a widget to the dialog. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00084">84</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00091">91</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 </div>
 </div>
@@ -386,7 +388,7 @@ Public Attributes</h2></td></tr>
 <p>Add a <a class="el" href="classalbaGUI.html" title="albaGUI is a panel with function to easily create GUI.">albaGUI</a> to the dialog. </p>
 <p >TECH: this is to force the calling of the correct reparent, is not virtual in wxWindow </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00087">87</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00094">94</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 <p class="reference">References <a class="el" href="classalbaGUI.html#a0575e205b537b850c282aca47a059b7e">albaGUI::FitGui()</a>, and <a class="el" href="classalbaGUI.html#afd5b5484cd792a477f326c56f88674e7">albaGUI::Reparent()</a>.</p>
 <div class="dynheader">
@@ -450,7 +452,7 @@ Here is the call graph for this function:</div>
 
 <p>Add a sizer to the dialog. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00090">90</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00097">97</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 </div>
 </div>
@@ -480,7 +482,7 @@ Here is the call graph for this function:</div>
 
 <p>Remove a widget from the dialog. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00093">93</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00100">100</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 </div>
 </div>
@@ -510,7 +512,47 @@ Here is the call graph for this function:</div>
 
 <p>Remove a sizer from the dialog. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00096">96</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00103">103</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+
+</div>
+</div>
+<a id="a722dfcbafa982379de5b9d70efdaf688" name="a722dfcbafa982379de5b9d70efdaf688"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a722dfcbafa982379de5b9d70efdaf688">&#9670;&#160;</a></span>SetDialogSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIDialog::SetDialogSize </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>width</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>height</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Sets the minimum size of the dialog and resizes it to that size. </p>
+
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00106">106</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 </div>
 </div>
@@ -528,6 +570,8 @@ Here is the call graph for this function:</div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Show the dialog and wait until it is closed; return albaDIALOG_OK or albaDIALOG_CANCEL. </p>
 
 </div>
 </div>
@@ -557,7 +601,7 @@ Here is the call graph for this function:</div>
 
 <p>Enable/Disable the default buttons &ndash; doesn't apply to user created buttons. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00101">101</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00112">112</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 </div>
 </div>
@@ -585,7 +629,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00102">102</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00113">113</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 </div>
 </div>
@@ -613,7 +657,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00103">103</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00114">114</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 </div>
 </div>
@@ -768,7 +812,7 @@ Here is the call graph for this function:</div>
 
 <p>Reimplemented in <a class="el" href="classalbaGUIDialogTransferFunction2D.html#a462e5c77a89244174219e0cea7efd217">albaGUIDialogTransferFunction2D</a>, and <a class="el" href="classalbaGUILutHistogramEditor.html#af85b41fc60bf0c7be6cebd2a49170464">albaGUILutHistogramEditor</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00124">124</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00135">135</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 </div>
 </div>
@@ -787,7 +831,7 @@ Here is the call graph for this function:</div>
 
 <p>Sizer for user widgets &ndash; Calling <a class="el" href="classalbaGUIDialog.html#a920ebb513ac0b0cab6487b35b5414634" title="Add a widget to the dialog.">Add()</a> insert a widget in this sizer. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00126">126</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00137">137</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 </div>
 </div>
@@ -805,7 +849,7 @@ Here is the call graph for this function:</div>
 
 <p>Sizer holding the ok,cancel,close button (if any) </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00127">127</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00138">138</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 </div>
 </div>
@@ -823,7 +867,7 @@ Here is the call graph for this function:</div>
 
 <p>Dialog sizer &ndash; manage the Dialog initial Size, and the other sizers. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00128">128</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00139">139</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 </div>
 </div>
@@ -841,7 +885,7 @@ Here is the call graph for this function:</div>
 
 <p>Button used to close the dialog with wxID_OK. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00129">129</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00140">140</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 </div>
 </div>
@@ -859,7 +903,7 @@ Here is the call graph for this function:</div>
 
 <p>Button used to close the dialog with wxID_CANCEL. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00130">130</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00141">141</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 </div>
 </div>
@@ -877,7 +921,7 @@ Here is the call graph for this function:</div>
 
 <p>Button used to close the dialog with wxID_CLOSE. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00131">131</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00142">142</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 </div>
 </div>
@@ -893,7 +937,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00133">133</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00144">144</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="albaGUILutHistogramEditor_8h_source.html#l00068">albaGUILutHistogramEditor::GetListener()</a>.</p>
 

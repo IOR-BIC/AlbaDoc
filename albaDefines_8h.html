@@ -52,6 +52,7 @@
   <div class="summary">
 <a href="#define-members">Macros</a> &#124;
 <a href="#typedef-members">Typedefs</a> &#124;
+<a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a> &#124;
 <a href="#var-members">Variables</a>  </div>
   <div class="headertitle"><div class="title">albaDefines.h File Reference</div></div>
@@ -139,6 +140,17 @@ Typedefs</h2></td></tr>
 <tr class="separator:adc9a24b37114d5cd6b5b09494006eba1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae605e8d81b3b8912dc9731d4fa25a50e"><td class="memItemLeft" align="right" valign="top">typedef std::type_info&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#ae605e8d81b3b8912dc9731d4fa25a50e">albaTypeID</a></td></tr>
 <tr class="separator:ae605e8d81b3b8912dc9731d4fa25a50e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a71ed835d79ff017eb576237142ea0fa6"><td class="memItemLeft" align="right" valign="top">typedef void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#a71ed835d79ff017eb576237142ea0fa6">albaMessageHandler</a>) (<a class="el" href="albaDefines_8h.html#a9e40887f7cc588cb289aac14e03249d4">albaMessageType</a> type, const char *message)</td></tr>
+<tr class="separator:a71ed835d79ff017eb576237142ea0fa6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerations</h2></td></tr>
+<tr class="memitem:a9e40887f7cc588cb289aac14e03249d4"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#a9e40887f7cc588cb289aac14e03249d4">albaMessageType</a> { <a class="el" href="albaDefines_8h.html#a9e40887f7cc588cb289aac14e03249d4a109591fcf898c0e8c95655f3b9032cc0">ALBA_MSG_LOG</a>
+, <a class="el" href="albaDefines_8h.html#a9e40887f7cc588cb289aac14e03249d4aef485cfeaed2c2c418a44d9f3b95c8f6">ALBA_MSG_INFORMATION</a>
+, <a class="el" href="albaDefines_8h.html#a9e40887f7cc588cb289aac14e03249d4a3013b6a75fb8edf10041ba09c5759019">ALBA_MSG_WARNING</a>
+, <a class="el" href="albaDefines_8h.html#a9e40887f7cc588cb289aac14e03249d4ad524735ec036fbc31569922992544675">ALBA_MSG_ERROR</a>
+ }</td></tr>
+<tr class="separator:a9e40887f7cc588cb289aac14e03249d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -150,6 +162,8 @@ Functions</h2></td></tr>
 <tr class="separator:a0cf9fc0b2a4c81a5f7a6f58129548547"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a99c0e5f9db87ea50f723b6a179500dc3"><td class="memItemLeft" align="right" valign="top">ALBA_EXPORT void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#a99c0e5f9db87ea50f723b6a179500dc3">albaMessage</a> (const char *format,...)</td></tr>
 <tr class="separator:a99c0e5f9db87ea50f723b6a179500dc3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abf79c441a5037c40a0a8f5325d66e588"><td class="memItemLeft" align="right" valign="top">ALBA_EXPORT void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#abf79c441a5037c40a0a8f5325d66e588">albaSetMessageHandler</a> (<a class="el" href="albaDefines_8h.html#a71ed835d79ff017eb576237142ea0fa6">albaMessageHandler</a> handler)</td></tr>
+<tr class="separator:abf79c441a5037c40a0a8f5325d66e588"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ace4d1c777eece6500b9083771c9e55b8"><td class="memItemLeft" align="right" valign="top">ALBA_EXPORT bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#ace4d1c777eece6500b9083771c9e55b8">albaEquals</a> (double x, double y)</td></tr>
 <tr class="separator:ace4d1c777eece6500b9083771c9e55b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1950ec859f99775eec1283d021ab2a1b"><td class="memItemLeft" align="right" valign="top">ALBA_EXPORT bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="albaDefines_8h.html#a1950ec859f99775eec1283d021ab2a1b">albaFloatEquals</a> (float x, float y)</td></tr>
@@ -306,7 +320,7 @@ Variables</h2></td></tr>
 
 <p>Delete a VTK object. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00122">122</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00137">137</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -328,7 +342,7 @@ Variables</h2></td></tr>
 
 <p>Allocate a new VTK object: don't worry, New is a static member function! </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00125">125</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00140">140</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -350,7 +364,7 @@ Variables</h2></td></tr>
 
 <p>Allocate a new ALBA object: don't worry, New is a static member function! </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00128">128</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00143">143</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -372,7 +386,7 @@ Variables</h2></td></tr>
 
 <p>Delete a ALBA object. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00131">131</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00146">146</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -394,7 +408,7 @@ Variables</h2></td></tr>
 
 <p>delete a new() allocated object </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00134">134</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00149">149</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -440,7 +454,7 @@ Variables</h2></td></tr>
 <p>Macro used by albaObjects for RTTI information. </p>
 <p >This macro must be placed in the class definition public section. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00139">139</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00154">154</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -474,12 +488,12 @@ Variables</h2></td></tr>
 <div class="line">  <span class="keyword">virtual</span> <a class="code hl_class" href="classalbaObject.html">albaObject</a> *NewObjectInstance() <span class="keyword">const</span>; \ \</div>
 <div class="line">  thisClass *NewInstance() <span class="keyword">const</span>; \ \</div>
 <div class="line">  <span class="keyword">static</span> thisClass *New();</div>
-<div class="ttc" id="aalbaDefines_8h_html_ab226561188f3feb8112636f085b3151f"><div class="ttname"><a href="albaDefines_8h.html#ab226561188f3feb8112636f085b3151f">albaAbstractTypeMacro</a></div><div class="ttdeci">#define albaAbstractTypeMacro(thisClass, superclass)</div><div class="ttdoc">Macro used by albaObjects for RTTI information.</div><div class="ttdef"><b>Definition:</b> <a href="albaDefines_8h_source.html#l00139">albaDefines.h:139</a></div></div>
+<div class="ttc" id="aalbaDefines_8h_html_ab226561188f3feb8112636f085b3151f"><div class="ttname"><a href="albaDefines_8h.html#ab226561188f3feb8112636f085b3151f">albaAbstractTypeMacro</a></div><div class="ttdeci">#define albaAbstractTypeMacro(thisClass, superclass)</div><div class="ttdoc">Macro used by albaObjects for RTTI information.</div><div class="ttdef"><b>Definition:</b> <a href="albaDefines_8h_source.html#l00154">albaDefines.h:154</a></div></div>
 </div><!-- fragment -->
 <p>Macro used by albaObjects for RTTI information. </p>
 <p >This macro must be placed in the class definition public section. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00165">165</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00180">180</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -514,7 +528,7 @@ Variables</h2></td></tr>
 <p>Macro used by albaObjects for RTTI information. </p>
 <p >This macor must be placed in the .cpp file. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00179">179</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00194">194</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -546,13 +560,13 @@ Variables</h2></td></tr>
 <div class="line">  { <span class="keywordflow">return</span> (thisClass *)NewObject(); } \</div>
 <div class="line">  thisClass *thisClass::NewInstance() const \</div>
 <div class="line">  { <span class="keywordflow">return</span> (thisClass *)NewObjectInstance(); }</div>
-<div class="ttc" id="aalbaDefines_8h_html_a9e0231e363f9461a4ae15a13b135d0f8"><div class="ttname"><a href="albaDefines_8h.html#a9e0231e363f9461a4ae15a13b135d0f8">albaCxxAbstractTypeMacro</a></div><div class="ttdeci">#define albaCxxAbstractTypeMacro(thisClass)</div><div class="ttdoc">Macro used by albaObjects for RTTI information.</div><div class="ttdef"><b>Definition:</b> <a href="albaDefines_8h_source.html#l00179">albaDefines.h:179</a></div></div>
+<div class="ttc" id="aalbaDefines_8h_html_a9e0231e363f9461a4ae15a13b135d0f8"><div class="ttname"><a href="albaDefines_8h.html#a9e0231e363f9461a4ae15a13b135d0f8">albaCxxAbstractTypeMacro</a></div><div class="ttdeci">#define albaCxxAbstractTypeMacro(thisClass)</div><div class="ttdoc">Macro used by albaObjects for RTTI information.</div><div class="ttdef"><b>Definition:</b> <a href="albaDefines_8h_source.html#l00194">albaDefines.h:194</a></div></div>
 <div class="ttc" id="aclassalbaObject_html_a51254e5c45ad82017c0029e7375deca5"><div class="ttname"><a href="classalbaObject.html#a51254e5c45ad82017c0029e7375deca5">albaObject::m_HeapFlag</a></div><div class="ttdeci">bool m_HeapFlag</div><div class="ttdoc">Internally used to mark objects created on the Heap with New()</div><div class="ttdef"><b>Definition:</b> <a href="albaObject_8h_source.html#l00090">albaObject.h:90</a></div></div>
 </div><!-- fragment -->
 <p>Macro used by albaObjects for RTTI information. </p>
 <p >This macro must be placed in the .cpp file. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00196">196</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00211">211</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -574,7 +588,7 @@ Variables</h2></td></tr>
 
 <p>Shortcut for type checking. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00212">212</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00227">227</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -597,7 +611,7 @@ Variables</h2></td></tr>
 <p>The ids of the events are static: add them to MAIN_EVENT_ID in <a class="el" href="albaDecl_8h.html">albaDecl.h</a>. </p>
 <p >Use <a class="el" href="classmmuIdFactory.html" title="Factory for Ids used to generate unique Ids at runtime.">mmuIdFactory</a> only for ids that are really dynamic, see its comment. albaEventMacro is an handy shortcut to send an Event. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00218">218</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00233">233</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -626,7 +640,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p>Helper macro used for testing. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00221">221</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00236">236</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -655,7 +669,7 @@ Variables</h2></td></tr>
 <p>Macro for printing Warning messages in log area. </p>
 <p >This macro also displays line at which error was printed. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00231">231</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00246">246</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -684,7 +698,7 @@ Variables</h2></td></tr>
 <p>Macro for printing Error messages in log area. </p>
 <p >This macro also displays line at which error was printed. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00242">242</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00257">257</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -711,7 +725,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p>Macro for displaying Warning messages. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00252">252</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00267">267</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -738,7 +752,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p>Macro for displaying Error messages. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00261">261</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00276">276</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -765,7 +779,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p>Macro for displaying messages. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00270">270</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00285">285</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -807,7 +821,7 @@ Variables</h2></td></tr>
 </div><!-- fragment -->
 <p>Macro for formatted printing to string (adapted from wxWidgets IMPLEMENT_LOG_FUNCTION) To use it you will need to include &lt;stdio.h&gt;, &lt;stdarg.h&gt; and &lt;varargs.h&gt; This is less safe since it can't limit output string size. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00281">281</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00296">296</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -864,6 +878,53 @@ Variables</h2></td></tr>
 <p>type for <a class="el" href="classalbaObject.html" title="Abstract superclass for all ALBA classes implementing RTTI APIs.">albaObject</a>'s class type IDs </p>
 
 <p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00062">62</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+
+</div>
+</div>
+<a id="a71ed835d79ff017eb576237142ea0fa6" name="a71ed835d79ff017eb576237142ea0fa6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71ed835d79ff017eb576237142ea0fa6">&#9670;&#160;</a></span>albaMessageHandler</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef void(* albaMessageHandler) (<a class="el" href="albaDefines_8h.html#a9e40887f7cc588cb289aac14e03249d4">albaMessageType</a> type, const char *message)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Function that shows or logs the messages of albaLogMessage, albaMessage, albaWarningMessage and albaErrorMessage. </p>
+
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00112">112</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Enumeration Type Documentation</h2>
+<a id="a9e40887f7cc588cb289aac14e03249d4" name="a9e40887f7cc588cb289aac14e03249d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e40887f7cc588cb289aac14e03249d4">&#9670;&#160;</a></span>albaMessageType</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="albaDefines_8h.html#a9e40887f7cc588cb289aac14e03249d4">albaMessageType</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Kind of message passed to the message handler. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a9e40887f7cc588cb289aac14e03249d4a109591fcf898c0e8c95655f3b9032cc0" name="a9e40887f7cc588cb289aac14e03249d4a109591fcf898c0e8c95655f3b9032cc0"></a>ALBA_MSG_LOG&#160;</td><td class="fielddoc"><p >albaLogMessage: write in the log area </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a9e40887f7cc588cb289aac14e03249d4aef485cfeaed2c2c418a44d9f3b95c8f6" name="a9e40887f7cc588cb289aac14e03249d4aef485cfeaed2c2c418a44d9f3b95c8f6"></a>ALBA_MSG_INFORMATION&#160;</td><td class="fielddoc"><p >albaMessage: information dialog </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a9e40887f7cc588cb289aac14e03249d4a3013b6a75fb8edf10041ba09c5759019" name="a9e40887f7cc588cb289aac14e03249d4a3013b6a75fb8edf10041ba09c5759019"></a>ALBA_MSG_WARNING&#160;</td><td class="fielddoc"><p >albaWarningMessage: warning dialog </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a9e40887f7cc588cb289aac14e03249d4ad524735ec036fbc31569922992544675" name="a9e40887f7cc588cb289aac14e03249d4ad524735ec036fbc31569922992544675"></a>ALBA_MSG_ERROR&#160;</td><td class="fielddoc"><p >albaErrorMessage: error dialog </p>
+</td></tr>
+</table>
+
+<p class="definition">Definition at line <a class="el" href="albaDefines_8h_source.html#l00103">103</a> of file <a class="el" href="albaDefines_8h_source.html">albaDefines.h</a>.</p>
 
 </div>
 </div>
@@ -987,6 +1048,26 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>open a message dialog and write a message </p>
+
+</div>
+</div>
+<a id="abf79c441a5037c40a0a8f5325d66e588" name="abf79c441a5037c40a0a8f5325d66e588"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf79c441a5037c40a0a8f5325d66e588">&#9670;&#160;</a></span>albaSetMessageHandler()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ALBA_EXPORT void albaSetMessageHandler </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="albaDefines_8h.html#a71ed835d79ff017eb576237142ea0fa6">albaMessageHandler</a>&#160;</td>
+          <td class="paramname"><em>handler</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Set the message handler (installed by the GUI library); NULL restores the default one, which writes to the console. </p>
 
 </div>
 </div>

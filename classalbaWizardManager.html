@@ -73,8 +73,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a0d554900688ffde3544aaa6547dbacac"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aff72425827f2fed1d017b1b971c8c696"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaWizardManager.html#aff72425827f2fed1d017b1b971c8c696">SetShowInformationBoxes</a> (bool show)</td></tr>
 <tr class="separator:aff72425827f2fed1d017b1b971c8c696"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab6c4904a03e040f2c82446cf666a5c28"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaWizardManager.html#ab6c4904a03e040f2c82446cf666a5c28">SetProgressGauge</a> (wxGauge *gauge, wxStaticText *label)</td></tr>
-<tr class="separator:ab6c4904a03e040f2c82446cf666a5c28"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2380d16be83aeac2db88a40dafa96417"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaWizardManager.html#a2380d16be83aeac2db88a40dafa96417">SetProgressBar</a> (<a class="el" href="classalbaGUIProgressBar.html">albaGUIProgressBar</a> *progressBar)</td></tr>
+<tr class="separator:a2380d16be83aeac2db88a40dafa96417"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a72230609e51e800149d5fc111ba36457"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaWizardManager.html#a72230609e51e800149d5fc111ba36457">ShowProgress</a> (bool show)</td></tr>
 <tr class="separator:a72230609e51e800149d5fc111ba36457"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af616d1a834892ea610e0615652da455e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaWizardManager.html#af616d1a834892ea610e0615652da455e">SetProgress</a> (int progress)</td></tr>
@@ -91,7 +91,7 @@ Friends</h2></td></tr>
 <div class="textblock"><p >Class Name: <a class="el" href="classalbaWizardManager.html" title="Class Name: albaWizardManager.">albaWizardManager</a>. </p>
 <p >Class for wizards management This class creates the menu, starts the wizards and manage wizard related events </p>
 
-<p class="definition">Definition at line <a class="el" href="albaWizardManager_8h_source.html#l00045">45</a> of file <a class="el" href="albaWizardManager_8h_source.html">albaWizardManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaWizardManager_8h_source.html#l00047">47</a> of file <a class="el" href="albaWizardManager_8h_source.html">albaWizardManager.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a6063fbc8e5584f2bf050bd2f9cf75b8a" name="a6063fbc8e5584f2bf050bd2f9cf75b8a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6063fbc8e5584f2bf050bd2f9cf75b8a">&#9670;&#160;</a></span>albaWizardManager()</h2>
@@ -238,34 +238,34 @@ Friends</h2></td></tr>
 
 </div>
 </div>
-<a id="ab6c4904a03e040f2c82446cf666a5c28" name="ab6c4904a03e040f2c82446cf666a5c28"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab6c4904a03e040f2c82446cf666a5c28">&#9670;&#160;</a></span>SetProgressGauge()</h2>
+<a id="a2380d16be83aeac2db88a40dafa96417" name="a2380d16be83aeac2db88a40dafa96417"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2380d16be83aeac2db88a40dafa96417">&#9670;&#160;</a></span>SetProgressBar()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void albaWizardManager::SetProgressGauge </td>
+          <td class="memname">void albaWizardManager::SetProgressBar </td>
           <td>(</td>
-          <td class="paramtype">wxGauge *&#160;</td>
-          <td class="paramname"><em>gauge</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype"><a class="el" href="classalbaGUIProgressBar.html">albaGUIProgressBar</a> *&#160;</td>
+          <td class="paramname"><em>progressBar</em></td><td>)</td>
           <td></td>
-          <td class="paramtype">wxStaticText *&#160;</td>
-          <td class="paramname"><em>label</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>Set the gauge and the label that show the progress of the wizards: the logic sets them when it creates them. </p>
-<p >Without them (e.g. in the tests) the progress is not shown </p>
+<p>Set the progress bar of the wizards: the logic sets it when it creates it. </p>
+<p >Without it (e.g. in the tests) the progress is not shown </p>
+
+<p class="definition">Definition at line <a class="el" href="albaWizardManager_8h_source.html#l00075">75</a> of file <a class="el" href="albaWizardManager_8h_source.html">albaWizardManager.h</a>.</p>
 
 </div>
 </div>
@@ -330,7 +330,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaWizardManager_8h_source.html#l00138">138</a> of file <a class="el" href="albaWizardManager_8h_source.html">albaWizardManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaWizardManager_8h_source.html#l00130">130</a> of file <a class="el" href="albaWizardManager_8h_source.html">albaWizardManager.h</a>.</p>
 
 </div>
 </div>
@@ -354,7 +354,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaWizardManager_8h_source.html#l00139">139</a> of file <a class="el" href="albaWizardManager_8h_source.html">albaWizardManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaWizardManager_8h_source.html#l00131">131</a> of file <a class="el" href="albaWizardManager_8h_source.html">albaWizardManager.h</a>.</p>
 
 </div>
 </div>

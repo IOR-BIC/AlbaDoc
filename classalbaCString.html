@@ -89,6 +89,16 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a4f2e393c3a9b7286c71621d53b1876af inherit pub_methods_classalbaString"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8c4116abb8834180d2052a5776956471 inherit pub_methods_classalbaString"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaString.html#a8c4116abb8834180d2052a5776956471">Erase</a> (int start, int end=-1)</td></tr>
 <tr class="separator:a8c4116abb8834180d2052a5776956471 inherit pub_methods_classalbaString"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f8d2eff68f30c8f707c119d73bc3e17 inherit pub_methods_classalbaString"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaString.html#a2f8d2eff68f30c8f707c119d73bc3e17">Trim</a> (bool fromRight=true)</td></tr>
+<tr class="separator:a2f8d2eff68f30c8f707c119d73bc3e17 inherit pub_methods_classalbaString"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6ac7893ec04e9dda38868ad780b97f65 inherit pub_methods_classalbaString"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaString.html">albaString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaString.html#a6ac7893ec04e9dda38868ad780b97f65">SubString</a> (int from, int to) const</td></tr>
+<tr class="separator:a6ac7893ec04e9dda38868ad780b97f65 inherit pub_methods_classalbaString"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a076841303e4e624746c0a758ff836ee7 inherit pub_methods_classalbaString"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaString.html#a076841303e4e624746c0a758ff836ee7">ToLower</a> ()</td></tr>
+<tr class="separator:a076841303e4e624746c0a758ff836ee7 inherit pub_methods_classalbaString"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4097b10ed5d4fcb54bd471ade5809d7c inherit pub_methods_classalbaString"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaString.html#a4097b10ed5d4fcb54bd471ade5809d7c">ToLong</a> (long &amp;value) const</td></tr>
+<tr class="separator:a4097b10ed5d4fcb54bd471ade5809d7c inherit pub_methods_classalbaString"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aedd7a7d31adfd4973e382f0ca1b858c0 inherit pub_methods_classalbaString"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="classalbaString.html">albaString</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaString.html#aedd7a7d31adfd4973e382f0ca1b858c0">Tokenize</a> (const char *delimiters) const</td></tr>
+<tr class="separator:aedd7a7d31adfd4973e382f0ca1b858c0 inherit pub_methods_classalbaString"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5691b05dc73c9ef1dcbf2d35ca09b535 inherit pub_methods_classalbaString"><td class="memItemLeft" align="right" valign="top">char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaString.html#a5691b05dc73c9ef1dcbf2d35ca09b535">Duplicate</a> () const</td></tr>
 <tr class="separator:a5691b05dc73c9ef1dcbf2d35ca09b535 inherit pub_methods_classalbaString"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afedf9ea9d6f2f6a584c788d00a6a8e73 inherit pub_methods_classalbaString"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaString.html#afedf9ea9d6f2f6a584c788d00a6a8e73">Compare</a> (const char *str) const</td></tr>
@@ -244,7 +254,7 @@ Additional Inherited Members</h2></td></tr>
 <div class="textblock"><p >Class Name : <a class="el" href="classalbaCString.html" title="Class Name : albaCString.">albaCString</a>. </p>
 <p >this string class is thought to simply wrap a c-string: no memory copy. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00290">290</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00318">318</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a62b287f670cf5c676d570c330ea47463" name="a62b287f670cf5c676d570c330ea47463"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a62b287f670cf5c676d570c330ea47463">&#9670;&#160;</a></span>albaCString()</h2>
@@ -272,7 +282,7 @@ Additional Inherited Members</h2></td></tr>
 
 <p>constructor. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00294">294</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00322">322</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
 
 <p class="reference">References <a class="el" href="classalbaString.html#a4afb63e95e8827307ae3bb5361b2551f">albaString::Set()</a>.</p>
 <div class="dynheader">

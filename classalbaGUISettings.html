@@ -90,8 +90,8 @@ Collaboration diagram for albaGUISettings:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:aa19c5a7836333fc311b52cbc5019912a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUISettings.html#aa19c5a7836333fc311b52cbc5019912a">albaGUISettings</a> (const <a class="el" href="classalbaString.html">albaString</a> &amp;label=_(&quot;Settings&quot;))</td></tr>
-<tr class="separator:aa19c5a7836333fc311b52cbc5019912a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afc1e68c51c751e1d36869fb4fd066a46"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUISettings.html#afc1e68c51c751e1d36869fb4fd066a46">albaGUISettings</a> (const <a class="el" href="classalbaString.html">albaString</a> &amp;label=&quot;Settings&quot;)</td></tr>
+<tr class="separator:afc1e68c51c751e1d36869fb4fd066a46"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4e3ed943b8fbab10831e0e8651795eac"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUISettings.html#a4e3ed943b8fbab10831e0e8651795eac">~albaGUISettings</a> ()</td></tr>
 <tr class="separator:a4e3ed943b8fbab10831e0e8651795eac"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af887c7e271d41e036b301a37691990c5"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUISettings.html#af887c7e271d41e036b301a37691990c5">OnEvent</a> (<a class="el" href="classalbaEventBase.html">albaEventBase</a> *alba_event)</td></tr>
@@ -114,6 +114,10 @@ Protected Member Functions</h2></td></tr>
 <tr class="separator:aaf1cd14e4027d7b586f4809ef7baeb72"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0efce52256f67aa5724dd2be84d43ee6"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUISettings.html#a0efce52256f67aa5724dd2be84d43ee6">InitializeSettings</a> ()</td></tr>
 <tr class="separator:a0efce52256f67aa5724dd2be84d43ee6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa0bb1891fa739fd6707071f9a6778682"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUISettings.html#aa0bb1891fa739fd6707071f9a6778682">ReadSetting</a> (const char *key, int &amp;value)</td></tr>
+<tr class="separator:aa0bb1891fa739fd6707071f9a6778682"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a55fe797c7fe0ed6ceb37b3bc321f7762"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUISettings.html#a55fe797c7fe0ed6ceb37b3bc321f7762">WriteSetting</a> (const char *key, int value)</td></tr>
+<tr class="separator:a55fe797c7fe0ed6ceb37b3bc321f7762"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
@@ -121,8 +125,8 @@ Protected Attributes</h2></td></tr>
 <tr class="separator:a1d0e021bf9d630ec38780000766ea824"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af50c88af773232ecf15463db374efc7b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaString.html">albaString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUISettings.html#af50c88af773232ecf15463db374efc7b">m_Label</a></td></tr>
 <tr class="separator:af50c88af773232ecf15463db374efc7b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ace8deb247a73b41463ce18e59f097a46"><td class="memItemLeft" align="right" valign="top">wxConfig *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUISettings.html#ace8deb247a73b41463ce18e59f097a46">m_Config</a></td></tr>
-<tr class="separator:ace8deb247a73b41463ce18e59f097a46"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac8e91db5f135cc8a621c80c4c950c6f0"><td class="memItemLeft" align="right" valign="top">wxConfigBase *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUISettings.html#ac8e91db5f135cc8a621c80c4c950c6f0">m_Config</a></td></tr>
+<tr class="separator:ac8e91db5f135cc8a621c80c4c950c6f0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p >class name: <a class="el" href="classalbaGUISettings.html" title="class name: albaGUISettings base class for more complex specified classes regarding the setting of ap...">albaGUISettings</a> base class for more complex specified classes regarding the setting of application. </p>
@@ -130,8 +134,8 @@ Protected Attributes</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="albaGUISettings_8h_source.html#l00033">33</a> of file <a class="el" href="albaGUISettings_8h_source.html">albaGUISettings.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="aa19c5a7836333fc311b52cbc5019912a" name="aa19c5a7836333fc311b52cbc5019912a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa19c5a7836333fc311b52cbc5019912a">&#9670;&#160;</a></span>albaGUISettings()</h2>
+<a id="afc1e68c51c751e1d36869fb4fd066a46" name="afc1e68c51c751e1d36869fb4fd066a46"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc1e68c51c751e1d36869fb4fd066a46">&#9670;&#160;</a></span>albaGUISettings()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -140,7 +144,7 @@ Protected Attributes</h2></td></tr>
           <td class="memname">albaGUISettings::albaGUISettings </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="classalbaString.html">albaString</a> &amp;&#160;</td>
-          <td class="paramname"><em>label</em> = <code>_(&quot;Settings&quot;)</code></td><td>)</td>
+          <td class="paramname"><em>label</em> = <code>&quot;Settings&quot;</code></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -308,6 +312,85 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="aa0bb1891fa739fd6707071f9a6778682" name="aa0bb1891fa739fd6707071f9a6778682"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0bb1891fa739fd6707071f9a6778682">&#9670;&#160;</a></span>ReadSetting()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool albaGUISettings::ReadSetting </td>
+          <td>(</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>key</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int &amp;&#160;</td>
+          <td class="paramname"><em>value</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Read the setting with the given key into value; if the key is missing, value is written as its default. </p>
+<p >Return true if the key was found. </p>
+
+</div>
+</div>
+<a id="a55fe797c7fe0ed6ceb37b3bc321f7762" name="a55fe797c7fe0ed6ceb37b3bc321f7762"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55fe797c7fe0ed6ceb37b3bc321f7762">&#9670;&#160;</a></span>WriteSetting()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUISettings::WriteSetting </td>
+          <td>(</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>key</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>value</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Write the setting with the given key and save the settings. </p>
+
+<p class="reference">Referenced by <a class="el" href="albaGUIDicomSettings_8h_source.html#l00130">albaGUIDicomSettings::SetAcquisitionNumberStrategy()</a>, <a class="el" href="albaGUIDicomSettings_8h_source.html#l00154">albaGUIDicomSettings::SetAutoResample()</a>, <a class="el" href="albaGUIDicomSettings_8h_source.html#l00148">albaGUIDicomSettings::SetAutoVMEType()</a>, <a class="el" href="albaGUIDicomSettings_8h_source.html#l00136">albaGUIDicomSettings::SetDCMImagePositionPatientExceptionHandling()</a>, <a class="el" href="albaGUIDicomSettings_8h_source.html#l00160">albaGUIDicomSettings::SetOutputType()</a>, and <a class="el" href="albaGUIDicomSettings_8h_source.html#l00142">albaGUIDicomSettings::SetSkipCrop()</a>.</p>
+
+</div>
+</div>
 <h2 class="groupheader">Member Data Documentation</h2>
 <a id="a1d0e021bf9d630ec38780000766ea824" name="a1d0e021bf9d630ec38780000766ea824"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1d0e021bf9d630ec38780000766ea824">&#9670;&#160;</a></span>m_Gui</h2>
@@ -329,7 +412,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUISettings_8h_source.html#l00057">57</a> of file <a class="el" href="albaGUISettings_8h_source.html">albaGUISettings.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUISettings_8h_source.html#l00064">64</a> of file <a class="el" href="albaGUISettings_8h_source.html">albaGUISettings.h</a>.</p>
 
 </div>
 </div>
@@ -353,12 +436,12 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUISettings_8h_source.html#l00058">58</a> of file <a class="el" href="albaGUISettings_8h_source.html">albaGUISettings.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUISettings_8h_source.html#l00065">65</a> of file <a class="el" href="albaGUISettings_8h_source.html">albaGUISettings.h</a>.</p>
 
 </div>
 </div>
-<a id="ace8deb247a73b41463ce18e59f097a46" name="ace8deb247a73b41463ce18e59f097a46"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ace8deb247a73b41463ce18e59f097a46">&#9670;&#160;</a></span>m_Config</h2>
+<a id="ac8e91db5f135cc8a621c80c4c950c6f0" name="ac8e91db5f135cc8a621c80c4c950c6f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac8e91db5f135cc8a621c80c4c950c6f0">&#9670;&#160;</a></span>m_Config</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -367,7 +450,7 @@ Protected Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">wxConfig* albaGUISettings::m_Config</td>
+          <td class="memname">wxConfigBase* albaGUISettings::m_Config</td>
         </tr>
       </table>
   </td>
@@ -377,7 +460,9 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUISettings_8h_source.html#l00060">60</a> of file <a class="el" href="albaGUISettings_8h_source.html">albaGUISettings.h</a>.</p>
+<p>User settings (in the Gui classes only) </p>
+
+<p class="definition">Definition at line <a class="el" href="albaGUISettings_8h_source.html#l00067">67</a> of file <a class="el" href="albaGUISettings_8h_source.html">albaGUISettings.h</a>.</p>
 
 </div>
 </div>

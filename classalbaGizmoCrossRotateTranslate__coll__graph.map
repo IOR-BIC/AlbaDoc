@@ -1,52 +1,52 @@
 <map id="albaGizmoCrossRotateTranslate" name="albaGizmoCrossRotateTranslate">
 <area shape="rect" id="node1" title="Gizmo used to perform constrained roto&#45;translation on a given plane." alt="" coords="4616,315,4825,341"/>
-<area shape="rect" id="node2" href="$classalbaGizmoInterface.html" title="Base class for operations and views gizmos." alt="" coords="2796,457,2929,482"/>
+<area shape="rect" id="node2" href="$classalbaGizmoInterface.html" title="Base class for operations and views gizmos." alt="" coords="2796,455,2929,481"/>
 <area shape="rect" id="node37" href="$classalbaGizmoCrossTranslate.html" title="Gizmo used to perform constrained translation." alt="" coords="4249,315,4420,341"/>
 <area shape="rect" id="node40" href="$classalbaGizmoCrossTranslateAxis.html" title="Basic gizmo component used to perform constrained translation on one axis." alt="" coords="3819,450,4017,475"/>
 <area shape="rect" id="node46" href="$classalbaGizmoCrossTranslatePlane.html" title="Basic gizmo component used to perform constrained translation on a plane." alt="" coords="3816,315,4020,341"/>
-<area shape="rect" id="node47" href="$classalbaGizmoCrossRotate.html" title="Gizmo used to perform constrained rotation around an axis." alt="" coords="4257,1621,4413,1646"/>
-<area shape="rect" id="node49" href="$classalbaGizmoCrossRotateAxis.html" title="Basic gizmo component used to perform constrained rotation around an axis." alt="" coords="3827,1563,4009,1589"/>
-<area shape="rect" id="node50" href="$classalbaGizmoCrossRotateFan.html" title="Basic gizmo component used to give rotation angle feedback." alt="" coords="3063,1625,3241,1650"/>
-<area shape="rect" id="node3" href="$classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="693,1050,791,1075"/>
-<area shape="rect" id="node7" href="$classalbaVME.html" title="albaVME &#45;" alt="" coords="1652,1222,1727,1247"/>
-<area shape="rect" id="node11" href="$classalbaEventSender.html" title="class acting as an interface for objects using ALBA hierarchical event communication model This objec..." alt="" coords="940,1162,1059,1187"/>
-<area shape="rect" id="node15" href="$classalbaGUI.html" title="albaGUI is a panel with function to easily create GUI." alt="" coords="1291,1050,1359,1075"/>
-<area shape="rect" id="node36" href="$classalbaView.html" title="albaView is the base class for Views in alba." alt="" coords="2018,767,2093,793"/>
-<area shape="rect" id="node39" href="$classalbaGizmoInterfaceGUI.html" title="abstract base class for gizmo gui" alt="" coords="1612,1515,1767,1541"/>
-<area shape="rect" id="node4" title=" " alt="" coords="1264,677,1385,702"/>
-<area shape="rect" id="node5" href="$classalbaString.html" title="albaString &#45; performs common string operations on c&#45;strings." alt="" coords="1285,833,1365,858"/>
-<area shape="rect" id="node30" href="$classalbaVMEOutput.html" title="albaVMEOutput &#45; the output data structure of a VME node." alt="" coords="2417,1174,2532,1199"/>
-<area shape="rect" id="node35" href="$classalbaRWIBase.html" title="albaRWIBase is a vtkRenderWindowInteractor placed on a wxWindow" alt="" coords="2424,857,2525,882"/>
-<area shape="rect" id="node6" href="$classalbaBase.html" title="albaBase &#45; the pourpose of this class is just to groups utilities classes" alt="" coords="9,1835,85,1861"/>
-<area shape="rect" id="node14" href="$classalbaMTime.html" title="albaMTime &#45; record modification timestamp." alt="" coords="172,1607,257,1633"/>
-<area shape="rect" id="node18" href="$classalbaAutoPointer.html" title=" " alt="" coords="1236,1616,1413,1656"/>
-<area shape="rect" id="node20" href="$classalbaOBB.html" title="This class simply stores a Box boundary (i.e." alt="" coords="705,1587,779,1613"/>
-<area shape="rect" id="node22" href="$classalbaAutoPointer.html" title="Hold a reference to a T instance." alt="" coords="927,1894,1072,1919"/>
-<area shape="rect" id="node23" href="$classalbaAutoPointer.html" title=" " alt="" coords="2381,2111,2568,2151"/>
-<area shape="rect" id="node26" href="$classalbaAutoPointer.html" title=" " alt="" coords="1225,1963,1424,1989"/>
-<area shape="rect" id="node27" href="$classalbaAutoPointer.html" title=" " alt="" coords="2776,2143,2949,2183"/>
-<area shape="rect" id="node31" href="$classalbaAutoPointer.html" title=" " alt="" coords="1952,1348,2159,1388"/>
-<area shape="rect" id="node44" href="$classalbaAutoPointer.html" title=" " alt="" coords="2365,1451,2584,1477"/>
-<area shape="rect" id="node19" href="$classalbaDataPipe.html" title="abstract class for process objects producing data as output of a VME." alt="" coords="950,1594,1049,1619"/>
-<area shape="rect" id="node24" href="$classalbaMatrixPipe.html" title="bridge class between albaTransform pipeline and VME to compute VME output matrix." alt="" coords="2001,2082,2109,2107"/>
-<area shape="rect" id="node32" href="$classalbaInteractionBehavior.html" title="Base class of the behaviors: a behavior is the interaction tool of a VME." alt="" coords="3075,1021,3229,1046"/>
-<area shape="rect" id="node43" href="$classalbaRefSys.html" title="class representing reference system" alt="" coords="2819,1381,2907,1406"/>
-<area shape="rect" id="node8" href="$classalbaReferenceCounted.html" title="albaReferenceCounted &#45; abstract base class for ALBA objects with reference counting." alt="" coords="139,1385,291,1410"/>
-<area shape="rect" id="node21" href="$classalbaMatrix.html" title="albaMatrix &#45; Time stamped 4x4 Matrix." alt="" coords="422,1463,505,1489"/>
-<area shape="rect" id="node25" href="$classalbaTransformBase.html" title="Superclass for Homogeneous transformations." alt="" coords="1623,2009,1756,2034"/>
-<area shape="rect" id="node34" href="$classalbaInteractionAgent.html" title="Common base class of the interaction tools and behaviors." alt="" coords="1619,591,1759,617"/>
-<area shape="rect" id="node9" href="$classalbaObject.html" title="Abstract superclass for all ALBA classes implementing RTTI APIs." alt="" coords="5,291,89,317"/>
-<area shape="rect" id="node10" href="$classalbaEventBroadcaster.html" title="This class inerith form albaEventSender and extends albaEventSender with the capacity of send events ..." alt="" coords="1251,1187,1399,1213"/>
-<area shape="rect" id="node12" href="$classalbaStorable.html" title="albaStorable is an interface for serializable objects." alt="" coords="1277,1301,1372,1326"/>
-<area shape="rect" id="node13" href="$classalbaTimeStamped.html" title="class acting as an interface for timestamped objects This object simply defines few methods for manag..." alt="" coords="400,1543,527,1569"/>
-<area shape="rect" id="node16" href="$classalbaGUIPanel.html" title="class name: albaGUIPanel Inherits directly from wxPanel and adds the pointer to the next panel" alt="" coords="949,1250,1050,1275"/>
-<area shape="rect" id="node17" title=" " alt="" coords="707,1250,777,1275"/>
-<area shape="rect" id="node41" href="$classalbaBehaviorTransform.html" title="Constrained interaction with mouse device: the left button moves the VME (see OnLeftButtonDown)." alt="" coords="3461,1021,3613,1046"/>
-<area shape="rect" id="node28" href="$classalbaAbsMatrixPipe.html" title="albaAbsMatrixPipe &#45; this class implements VME tree direct cinematic (AbsMatrix)." alt="" coords="2409,2054,2540,2079"/>
-<area shape="rect" id="node29" href="$classalbaTransformFrame.html" title="albaTransformFrame &#45; class for multi frame homogeneous transformations." alt="" coords="1985,2033,2125,2058"/>
-<area shape="rect" id="node45" href="$classalbaTransform.html" title="albaTransform &#45; class for homogeneous transformations." alt="" coords="2004,1514,2107,1539"/>
-<area shape="rect" id="node33" href="$classalbaInteractionTool.html" title="Base class of the tools pushed on the stack of the PER." alt="" coords="2797,857,2928,882"/>
-<area shape="rect" id="node38" href="$classalbaGizmoTranslateGUI.html" title="gui class for translation gizmo" alt="" coords="2183,1671,2341,1697"/>
-<area shape="rect" id="node48" href="$classalbaGizmoRotateGUI.html" title="gui class for rotation gizmo" alt="" coords="2608,1821,2752,1846"/>
-<area shape="rect" id="node42" href="$classalbaTransformConstraint.html" title="class representing a constraint for the interaction This class is used to store constraint modality p..." alt="" coords="3071,1355,3233,1381"/>
+<area shape="rect" id="node47" href="$classalbaGizmoCrossRotate.html" title="Gizmo used to perform constrained rotation around an axis." alt="" coords="4257,1619,4413,1645"/>
+<area shape="rect" id="node49" href="$classalbaGizmoCrossRotateAxis.html" title="Basic gizmo component used to perform constrained rotation around an axis." alt="" coords="3827,1562,4009,1587"/>
+<area shape="rect" id="node50" href="$classalbaGizmoCrossRotateFan.html" title="Basic gizmo component used to give rotation angle feedback." alt="" coords="3063,1623,3241,1649"/>
+<area shape="rect" id="node3" href="$classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="693,1049,791,1074"/>
+<area shape="rect" id="node7" href="$classalbaVME.html" title="albaVME &#45;" alt="" coords="1652,1223,1727,1249"/>
+<area shape="rect" id="node11" href="$classalbaEventSender.html" title="class acting as an interface for objects using ALBA hierarchical event communication model This objec..." alt="" coords="940,1161,1059,1186"/>
+<area shape="rect" id="node15" href="$classalbaGUI.html" title="albaGUI is a panel with function to easily create GUI." alt="" coords="1291,1049,1359,1074"/>
+<area shape="rect" id="node36" href="$classalbaView.html" title="albaView is the base class for Views in alba." alt="" coords="2018,766,2093,791"/>
+<area shape="rect" id="node39" href="$classalbaGizmoInterfaceGUI.html" title="abstract base class for gizmo gui" alt="" coords="1612,1514,1767,1539"/>
+<area shape="rect" id="node4" title=" " alt="" coords="1264,674,1385,699"/>
+<area shape="rect" id="node5" href="$classalbaString.html" title="albaString &#45; performs common string operations on c&#45;strings." alt="" coords="1285,853,1365,878"/>
+<area shape="rect" id="node30" href="$classalbaVMEOutput.html" title="albaVMEOutput &#45; the output data structure of a VME node." alt="" coords="2417,1173,2532,1198"/>
+<area shape="rect" id="node35" href="$classalbaRWIBase.html" title="albaRWIBase is a vtkRenderWindowInteractor placed on a wxWindow" alt="" coords="2424,855,2525,881"/>
+<area shape="rect" id="node6" href="$classalbaBase.html" title="albaBase &#45; the pourpose of this class is just to groups utilities classes" alt="" coords="9,1834,85,1859"/>
+<area shape="rect" id="node14" href="$classalbaMTime.html" title="albaMTime &#45; record modification timestamp." alt="" coords="172,1606,257,1631"/>
+<area shape="rect" id="node18" href="$classalbaAutoPointer.html" title=" " alt="" coords="1236,1615,1413,1655"/>
+<area shape="rect" id="node20" href="$classalbaOBB.html" title="This class simply stores a Box boundary (i.e." alt="" coords="705,1586,779,1611"/>
+<area shape="rect" id="node22" href="$classalbaAutoPointer.html" title="Hold a reference to a T instance." alt="" coords="927,1895,1072,1921"/>
+<area shape="rect" id="node23" href="$classalbaAutoPointer.html" title=" " alt="" coords="2381,2109,2568,2149"/>
+<area shape="rect" id="node26" href="$classalbaAutoPointer.html" title=" " alt="" coords="1225,1965,1424,1990"/>
+<area shape="rect" id="node27" href="$classalbaAutoPointer.html" title=" " alt="" coords="2776,2132,2949,2172"/>
+<area shape="rect" id="node31" href="$classalbaAutoPointer.html" title=" " alt="" coords="1952,1347,2159,1387"/>
+<area shape="rect" id="node44" href="$classalbaAutoPointer.html" title=" " alt="" coords="2365,1450,2584,1475"/>
+<area shape="rect" id="node19" href="$classalbaDataPipe.html" title="abstract class for process objects producing data as output of a VME." alt="" coords="950,1593,1049,1618"/>
+<area shape="rect" id="node24" href="$classalbaMatrixPipe.html" title="bridge class between albaTransform pipeline and VME to compute VME output matrix." alt="" coords="2001,2081,2109,2106"/>
+<area shape="rect" id="node32" href="$classalbaInteractionBehavior.html" title="Base class of the behaviors: a behavior is the interaction tool of a VME." alt="" coords="3075,1019,3229,1045"/>
+<area shape="rect" id="node43" href="$classalbaRefSys.html" title="class representing reference system" alt="" coords="2819,1346,2907,1371"/>
+<area shape="rect" id="node8" href="$classalbaReferenceCounted.html" title="albaReferenceCounted &#45; abstract base class for ALBA objects with reference counting." alt="" coords="139,1382,291,1407"/>
+<area shape="rect" id="node21" href="$classalbaMatrix.html" title="albaMatrix &#45; Time stamped 4x4 Matrix." alt="" coords="422,1465,505,1490"/>
+<area shape="rect" id="node25" href="$classalbaTransformBase.html" title="Superclass for Homogeneous transformations." alt="" coords="1623,2007,1756,2033"/>
+<area shape="rect" id="node34" href="$classalbaInteractionAgent.html" title="Common base class of the interaction tools and behaviors." alt="" coords="1619,589,1759,614"/>
+<area shape="rect" id="node9" href="$classalbaObject.html" title="Abstract superclass for all ALBA classes implementing RTTI APIs." alt="" coords="5,301,89,326"/>
+<area shape="rect" id="node10" href="$classalbaEventBroadcaster.html" title="This class inerith form albaEventSender and extends albaEventSender with the capacity of send events ..." alt="" coords="1251,1189,1399,1214"/>
+<area shape="rect" id="node12" href="$classalbaStorable.html" title="albaStorable is an interface for serializable objects." alt="" coords="1277,1299,1372,1325"/>
+<area shape="rect" id="node13" href="$classalbaTimeStamped.html" title="class acting as an interface for timestamped objects This object simply defines few methods for manag..." alt="" coords="400,1545,527,1570"/>
+<area shape="rect" id="node16" href="$classalbaGUIPanel.html" title="class name: albaGUIPanel Inherits directly from wxPanel and adds the pointer to the next panel" alt="" coords="949,1249,1050,1274"/>
+<area shape="rect" id="node17" title=" " alt="" coords="707,1249,777,1274"/>
+<area shape="rect" id="node41" href="$classalbaBehaviorTransform.html" title="Constrained interaction with mouse device: the left button moves the VME (see OnLeftButtonDown)." alt="" coords="3461,1019,3613,1045"/>
+<area shape="rect" id="node28" href="$classalbaAbsMatrixPipe.html" title="albaAbsMatrixPipe &#45; this class implements VME tree direct cinematic (AbsMatrix)." alt="" coords="2409,2053,2540,2078"/>
+<area shape="rect" id="node29" href="$classalbaTransformFrame.html" title="albaTransformFrame &#45; class for multi frame homogeneous transformations." alt="" coords="1985,2031,2125,2057"/>
+<area shape="rect" id="node45" href="$classalbaTransform.html" title="albaTransform &#45; class for homogeneous transformations." alt="" coords="2004,1513,2107,1538"/>
+<area shape="rect" id="node33" href="$classalbaInteractionTool.html" title="Base class of the tools pushed on the stack of the PER." alt="" coords="2797,855,2928,881"/>
+<area shape="rect" id="node38" href="$classalbaGizmoTranslateGUI.html" title="gui class for translation gizmo" alt="" coords="2183,1670,2341,1695"/>
+<area shape="rect" id="node48" href="$classalbaGizmoRotateGUI.html" title="gui class for rotation gizmo" alt="" coords="2608,1819,2752,1845"/>
+<area shape="rect" id="node42" href="$classalbaTransformConstraint.html" title="class representing a constraint for the interaction This class is used to store constraint modality p..." alt="" coords="3071,1335,3233,1361"/>
 </map>

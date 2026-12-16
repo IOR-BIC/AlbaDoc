@@ -72,13 +72,15 @@ Collaboration diagram for albaLicenceManager:</div>
 <div class="dyncontent">
 <div class="center"><img src="classalbaLicenceManager__coll__graph.png" border="0" usemap="#aalbaLicenceManager_coll__map" alt="Collaboration graph"/></div>
 <map name="aalbaLicenceManager_coll__map" id="aalbaLicenceManager_coll__map">
-<area shape="rect" title=" " alt="" coords="145,196,287,221"/>
-<area shape="rect" href="classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="183,5,281,31"/>
-<area shape="rect" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs." alt="" coords="253,93,357,119"/>
-<area shape="rect" href="classalbaGUIButton.html" title="albaGUIButton inherit from wxButton." alt="" coords="5,93,112,119"/>
-<area shape="rect" title=" " alt="" coords="468,5,543,31"/>
-<area shape="rect" title=" " alt="" coords="322,5,443,31"/>
-<area shape="rect" title=" " alt="" coords="21,5,97,31"/>
+<area shape="rect" title=" " alt="" coords="150,269,291,295"/>
+<area shape="rect" href="classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="268,5,365,31"/>
+<area shape="rect" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs." alt="" coords="237,93,341,119"/>
+<area shape="rect" href="classalbaGUIButton.html" title="albaGUIButton inherit from wxButton." alt="" coords="378,93,485,119"/>
+<area shape="rect" href="classalbaString.html" title="albaString &#45; performs common string operations on c&#45;strings." alt="" coords="7,93,87,119"/>
+<area shape="rect" href="classalbaBase.html" title="albaBase &#45; the pourpose of this class is just to groups utilities classes" alt="" coords="5,5,81,31"/>
+<area shape="rect" title=" " alt="" coords="429,5,503,31"/>
+<area shape="rect" title=" " alt="" coords="105,5,227,31"/>
+<area shape="rect" title=" " alt="" coords="528,5,604,31"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -127,8 +129,8 @@ Public Types</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a7d632d47a8ef1fe82ecb2948ec26e2dd"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a7d632d47a8ef1fe82ecb2948ec26e2dd">albaLicenceManager</a> (wxString appName)</td></tr>
-<tr class="separator:a7d632d47a8ef1fe82ecb2948ec26e2dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5f20b595d05abf71fbd5bc44bf679a3c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a5f20b595d05abf71fbd5bc44bf679a3c">albaLicenceManager</a> (<a class="el" href="classalbaString.html">albaString</a> appName)</td></tr>
+<tr class="separator:a5f20b595d05abf71fbd5bc44bf679a3c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1ff25e1f8e93307db417177001a65992"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a1ff25e1f8e93307db417177001a65992">~albaLicenceManager</a> ()</td></tr>
 <tr class="separator:a1ff25e1f8e93307db417177001a65992"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:abac27ec3d85bd4d0d36600b59c52fac5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaLicenceManager.html#a6498e09cbc35240d5414df759106170c">licenceStatuses</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#abac27ec3d85bd4d0d36600b59c52fac5">GetCurrentMode</a> ()</td></tr>
@@ -141,16 +143,16 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a0a0c3088717b2edc4d8ea50b6ae9ed7c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2138c512a30aa7ee7f0a68c6526c1589"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a2138c512a30aa7ee7f0a68c6526c1589">OnEvent</a> (<a class="el" href="classalbaEventBase.html">albaEventBase</a> *alba_event)</td></tr>
 <tr class="separator:a2138c512a30aa7ee7f0a68c6526c1589"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a40b82c426324c43975cea950aad35c2b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a40b82c426324c43975cea950aad35c2b">GetExpireDate</a> (wxDateTime &amp;dateExpire)</td></tr>
-<tr class="separator:a40b82c426324c43975cea950aad35c2b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ade7f6503651f76ef55a898049c9754c0"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#ade7f6503651f76ef55a898049c9754c0">GetExpireDate</a> (int &amp;day, int &amp;month, int &amp;year)</td></tr>
+<tr class="separator:ade7f6503651f76ef55a898049c9754c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a162f91d956f96f4341ddb2d46249e249"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a162f91d956f96f4341ddb2d46249e249">IsRegistred</a> ()</td></tr>
 <tr class="separator:a162f91d956f96f4341ddb2d46249e249"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:add69ab48864259ba3ac9b0321c681fab"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#add69ab48864259ba3ac9b0321c681fab">SetCryptKey</a> (wxString cryptKey)</td></tr>
-<tr class="separator:add69ab48864259ba3ac9b0321c681fab"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a04d2d6911c13261c19109feb7658e102"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a04d2d6911c13261c19109feb7658e102">SetRegistrationMail</a> (wxString mail)</td></tr>
-<tr class="separator:a04d2d6911c13261c19109feb7658e102"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a348e58aa58f9c69558e8eccffbfaa949"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a348e58aa58f9c69558e8eccffbfaa949">SetImagePath</a> (wxString path)</td></tr>
-<tr class="separator:a348e58aa58f9c69558e8eccffbfaa949"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2de7b29a35e97f6e202b4c12d0e592dd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a2de7b29a35e97f6e202b4c12d0e592dd">SetCryptKey</a> (<a class="el" href="classalbaString.html">albaString</a> cryptKey)</td></tr>
+<tr class="separator:a2de7b29a35e97f6e202b4c12d0e592dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b9d443da90493c9db9f27963e59547b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a8b9d443da90493c9db9f27963e59547b">SetRegistrationMail</a> (<a class="el" href="classalbaString.html">albaString</a> mail)</td></tr>
+<tr class="separator:a8b9d443da90493c9db9f27963e59547b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a77feeb4d07d0331c542a68d4a1dc8a40"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a77feeb4d07d0331c542a68d4a1dc8a40">SetImagePath</a> (<a class="el" href="classalbaString.html">albaString</a> path)</td></tr>
+<tr class="separator:a77feeb4d07d0331c542a68d4a1dc8a40"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9f34bbd00d6f9ef2066dacc3e07b5059"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaLicenceManager.html#a37443e4e77a6d2dff3fa18f3ba268311">albaLicenceManager::licenceModalities</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a9f34bbd00d6f9ef2066dacc3e07b5059">GetLicModality</a> () const</td></tr>
 <tr class="separator:a9f34bbd00d6f9ef2066dacc3e07b5059"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae769e899e3b269c10c81e8ef393d0b5d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#ae769e899e3b269c10c81e8ef393d0b5d">SetLicModality</a> (<a class="el" href="classalbaLicenceManager.html#a37443e4e77a6d2dff3fa18f3ba268311">albaLicenceManager::licenceModalities</a> licModality)</td></tr>
@@ -169,20 +171,22 @@ Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
-<tr class="memitem:afccad26dc9adad93a36296c79a81e967"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#afccad26dc9adad93a36296c79a81e967">EncryptStr</a> (wxString plainStr)</td></tr>
-<tr class="separator:afccad26dc9adad93a36296c79a81e967"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad40a35052f8d7da1e023132b7c0553a7"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#ad40a35052f8d7da1e023132b7c0553a7">DecryptStr</a> (wxString plainStr)</td></tr>
-<tr class="separator:ad40a35052f8d7da1e023132b7c0553a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3290ae0181f59274d0dfadd3871abcaf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaLicenceManager.html#abdcfe7ed1d0cadce12ecddff88c0147f">CreateNewLicenceStatuses</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a3290ae0181f59274d0dfadd3871abcaf">CreateNewTimeLicence</a> (wxString RegCode, wxDateTime expirationDate, wxString &amp;newLicence)</td></tr>
-<tr class="separator:a3290ae0181f59274d0dfadd3871abcaf"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad091507e23d66d06df4146f0f0cb9acc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaLicenceManager.html#abdcfe7ed1d0cadce12ecddff88c0147f">CreateNewLicenceStatuses</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#ad091507e23d66d06df4146f0f0cb9acc">CreateNewBinaryLicence</a> (wxString RegCode, wxString &amp;newLicence)</td></tr>
-<tr class="separator:ad091507e23d66d06df4146f0f0cb9acc"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abe7909bbcdfe9e6adc4e2689a102730f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaLicenceManager.html#a9e24ec63f90d8b76e39e0323ae8733ab">addLicenceStatuses</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#abe7909bbcdfe9e6adc4e2689a102730f">CheckCreateLicence</a> (wxString registrationString)</td></tr>
-<tr class="separator:abe7909bbcdfe9e6adc4e2689a102730f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa81da087d6e4bdd5f6ab13d364313624"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaString.html">albaString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#aa81da087d6e4bdd5f6ab13d364313624">EncryptStr</a> (const char *plainStr)</td></tr>
+<tr class="separator:aa81da087d6e4bdd5f6ab13d364313624"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acce81ad3db3a91b07f63d837456fd16c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaString.html">albaString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#acce81ad3db3a91b07f63d837456fd16c">DecryptStr</a> (const char *plainStr)</td></tr>
+<tr class="separator:acce81ad3db3a91b07f63d837456fd16c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af8eb2e3d9cdfd08cc1f32192956bd6b7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaLicenceManager.html#abdcfe7ed1d0cadce12ecddff88c0147f">CreateNewLicenceStatuses</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#af8eb2e3d9cdfd08cc1f32192956bd6b7">CreateNewTimeLicence</a> (<a class="el" href="classalbaString.html">albaString</a> regCode, const wxDateTime &amp;expirationDate, <a class="el" href="classalbaString.html">albaString</a> &amp;newLicence)</td></tr>
+<tr class="separator:af8eb2e3d9cdfd08cc1f32192956bd6b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af01cc82efdda015b3293d0b47cf82c72"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaLicenceManager.html#abdcfe7ed1d0cadce12ecddff88c0147f">CreateNewLicenceStatuses</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#af01cc82efdda015b3293d0b47cf82c72">CreateNewBinaryLicence</a> (<a class="el" href="classalbaString.html">albaString</a> regCode, <a class="el" href="classalbaString.html">albaString</a> &amp;newLicence)</td></tr>
+<tr class="separator:af01cc82efdda015b3293d0b47cf82c72"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad305fd1359e0107c23403667bc21a589"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaLicenceManager.html#a9e24ec63f90d8b76e39e0323ae8733ab">addLicenceStatuses</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#ad305fd1359e0107c23403667bc21a589">CheckCreateLicence</a> (<a class="el" href="classalbaString.html">albaString</a> registrationString)</td></tr>
+<tr class="separator:ad305fd1359e0107c23403667bc21a589"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6913633014f02802ab96a0b3b9a0b613"><td class="memItemLeft" align="right" valign="top">unsigned long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a6913633014f02802ab96a0b3b9a0b613">SecondsInThisMillennium</a> ()</td></tr>
 <tr class="separator:a6913633014f02802ab96a0b3b9a0b613"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9eae9feb94e20f6da47df0485eebcda2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a9eae9feb94e20f6da47df0485eebcda2">AddTimeLicence</a> (wxDateTime expireDate)</td></tr>
-<tr class="separator:a9eae9feb94e20f6da47df0485eebcda2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7950f52b1582ed32ce9f092fba9a342e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a7950f52b1582ed32ce9f092fba9a342e">AddTimeLicence</a> (const wxDateTime &amp;expireDate)</td></tr>
+<tr class="separator:a7950f52b1582ed32ce9f092fba9a342e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad6045dc74007e4576f98eaed76e463b9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#ad6045dc74007e4576f98eaed76e463b9">ReadExpireDate</a> (wxDateTime &amp;dateExpire)</td></tr>
+<tr class="separator:ad6045dc74007e4576f98eaed76e463b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2076e9e433231658640c529a6c783e6d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a2076e9e433231658640c529a6c783e6d">AddBinaryLicence</a> ()</td></tr>
 <tr class="separator:a2076e9e433231658640c529a6c783e6d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac6752445acb911ebb316e61968004d3f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#ac6752445acb911ebb316e61968004d3f">OnTextFieldChanged</a> (wxEvent &amp;event)</td></tr>
@@ -192,22 +196,22 @@ Protected Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
-<tr class="memitem:a7448c243dacd01d4c666f2ce3cedee9d"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a7448c243dacd01d4c666f2ce3cedee9d">m_AppName</a></td></tr>
-<tr class="separator:a7448c243dacd01d4c666f2ce3cedee9d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af7b9d40ad6bce81a8d19ff6c01880390"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#af7b9d40ad6bce81a8d19ff6c01880390">m_CryptKey</a></td></tr>
-<tr class="separator:af7b9d40ad6bce81a8d19ff6c01880390"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a98894a6f3969c9a024b691960d55a49f"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a98894a6f3969c9a024b691960d55a49f">m_RegistryBaseKey</a></td></tr>
-<tr class="separator:a98894a6f3969c9a024b691960d55a49f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a31f88f76802c9789159fb38155f0f1f3"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a31f88f76802c9789159fb38155f0f1f3">m_RegMail</a></td></tr>
-<tr class="separator:a31f88f76802c9789159fb38155f0f1f3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aff6562dc0533932df5e6566e9eedb5f3"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#aff6562dc0533932df5e6566e9eedb5f3">m_RegImagePath</a></td></tr>
-<tr class="separator:aff6562dc0533932df5e6566e9eedb5f3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad30a79e94f23311e117c1f888417ae19"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaString.html">albaString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#ad30a79e94f23311e117c1f888417ae19">m_AppName</a></td></tr>
+<tr class="separator:ad30a79e94f23311e117c1f888417ae19"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa0f46453a2e2c0b39294f5450df71e68"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaString.html">albaString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#aa0f46453a2e2c0b39294f5450df71e68">m_CryptKey</a></td></tr>
+<tr class="separator:aa0f46453a2e2c0b39294f5450df71e68"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a38f14c76443be42afc76e8af32f94cf8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaString.html">albaString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a38f14c76443be42afc76e8af32f94cf8">m_RegistryBaseKey</a></td></tr>
+<tr class="separator:a38f14c76443be42afc76e8af32f94cf8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a57be9297b486ddd46a3523ec308b1886"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaString.html">albaString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a57be9297b486ddd46a3523ec308b1886">m_RegMail</a></td></tr>
+<tr class="separator:a57be9297b486ddd46a3523ec308b1886"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae995e20720d92e5d5b2f9ad53cc4ea46"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaString.html">albaString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#ae995e20720d92e5d5b2f9ad53cc4ea46">m_RegImagePath</a></td></tr>
+<tr class="separator:ae995e20720d92e5d5b2f9ad53cc4ea46"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab9a1672c65d7e37aeb86e0c752f91133"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#ab9a1672c65d7e37aeb86e0c752f91133">m_RegistrationDialogIsOpened</a></td></tr>
 <tr class="separator:ab9a1672c65d7e37aeb86e0c752f91133"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a36ec96086f9f702f83382ee81ca0b051"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a36ec96086f9f702f83382ee81ca0b051">m_FirstKey</a></td></tr>
-<tr class="separator:a36ec96086f9f702f83382ee81ca0b051"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a55208395a2362e6e9128194635f563a6"><td class="memItemLeft" align="right" valign="top">wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a55208395a2362e6e9128194635f563a6">m_SecondKey</a></td></tr>
-<tr class="separator:a55208395a2362e6e9128194635f563a6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2bf7bfd4255e86e6dcc8e2701b544837"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaString.html">albaString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a2bf7bfd4255e86e6dcc8e2701b544837">m_FirstKey</a></td></tr>
+<tr class="separator:a2bf7bfd4255e86e6dcc8e2701b544837"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a81989c1b3ebabb2548cdeddf76a79d58"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaString.html">albaString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a81989c1b3ebabb2548cdeddf76a79d58">m_SecondKey</a></td></tr>
+<tr class="separator:a81989c1b3ebabb2548cdeddf76a79d58"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a244913110af0e67f095674caa4b73b93"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a244913110af0e67f095674caa4b73b93">m_ReadUserData</a></td></tr>
 <tr class="separator:a244913110af0e67f095674caa4b73b93"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a091c93ef100fdd4ced42bd5191f9ea29"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaGUIDialog.html">albaGUIDialog</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLicenceManager.html#a091c93ef100fdd4ced42bd5191f9ea29">m_RegistrationDialog</a></td></tr>
@@ -239,7 +243,7 @@ Protected Attributes</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00027">27</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00030">30</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 </div><h2 class="groupheader">Member Enumeration Documentation</h2>
 <a id="a6498e09cbc35240d5414df759106170c" name="a6498e09cbc35240d5414df759106170c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6498e09cbc35240d5414df759106170c">&#9670;&#160;</a></span>licenceStatuses</h2>
@@ -258,7 +262,7 @@ Protected Attributes</h2></td></tr>
 <tr><td class="fieldname"><a id="a6498e09cbc35240d5414df759106170ca4855938c06fa853f8b7b54018b186a44" name="a6498e09cbc35240d5414df759106170ca4855938c06fa853f8b7b54018b186a44"></a>EXPIRED_MODE&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00034">34</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00037">37</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -278,7 +282,7 @@ Protected Attributes</h2></td></tr>
 <tr><td class="fieldname"><a id="a37443e4e77a6d2dff3fa18f3ba268311a2889750eebef68156199c526411aa6ce" name="a37443e4e77a6d2dff3fa18f3ba268311a2889750eebef68156199c526411aa6ce"></a>BINARY_LICENCE&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00040">40</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00043">43</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -298,7 +302,7 @@ Protected Attributes</h2></td></tr>
 <tr><td class="fieldname"><a id="a5a39a9b5a42bdc6602fc091185b56c3caf8f16f363ddd01b649ef9d4c5a394592" name="a5a39a9b5a42bdc6602fc091185b56c3caf8f16f363ddd01b649ef9d4c5a394592"></a>MACHINE_LICENCE&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00045">45</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00048">48</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -320,7 +324,7 @@ Protected Attributes</h2></td></tr>
 <tr><td class="fieldname"><a id="a9e24ec63f90d8b76e39e0323ae8733abacb96959b54ec56665b3049f937ba680c" name="a9e24ec63f90d8b76e39e0323ae8733abacb96959b54ec56665b3049f937ba680c"></a>ALREADY_REGISTERED&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00051">51</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00054">54</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -342,7 +346,7 @@ Protected Attributes</h2></td></tr>
 <tr><td class="fieldname"><a id="abdcfe7ed1d0cadce12ecddff88c0147fa3ad60d2aead39139eca41f0b1f8b9df1" name="abdcfe7ed1d0cadce12ecddff88c0147fa3ad60d2aead39139eca41f0b1f8b9df1"></a>LICENCE_CREATED&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00058">58</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00061">61</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -369,13 +373,13 @@ Protected Attributes</h2></td></tr>
 <tr><td class="fieldname"><a id="a197c0b47b4092cf21a36200d92bc06d8a23477eb9f2e00190b86c112cf3c12c9d" name="a197c0b47b4092cf21a36200d92bc06d8a23477eb9f2e00190b86c112cf3c12c9d"></a>ID_GENERATE_REGISTRATION&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00068">68</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00071">71</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a7d632d47a8ef1fe82ecb2948ec26e2dd" name="a7d632d47a8ef1fe82ecb2948ec26e2dd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7d632d47a8ef1fe82ecb2948ec26e2dd">&#9670;&#160;</a></span>albaLicenceManager()</h2>
+<a id="a5f20b595d05abf71fbd5bc44bf679a3c" name="a5f20b595d05abf71fbd5bc44bf679a3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f20b595d05abf71fbd5bc44bf679a3c">&#9670;&#160;</a></span>albaLicenceManager()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -383,7 +387,7 @@ Protected Attributes</h2></td></tr>
         <tr>
           <td class="memname">albaLicenceManager::albaLicenceManager </td>
           <td>(</td>
-          <td class="paramtype">wxString&#160;</td>
+          <td class="paramtype"><a class="el" href="classalbaString.html">albaString</a>&#160;</td>
           <td class="paramname"><em>appName</em></td><td>)</td>
           <td></td>
         </tr>
@@ -510,8 +514,8 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a40b82c426324c43975cea950aad35c2b" name="a40b82c426324c43975cea950aad35c2b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a40b82c426324c43975cea950aad35c2b">&#9670;&#160;</a></span>GetExpireDate()</h2>
+<a id="ade7f6503651f76ef55a898049c9754c0" name="ade7f6503651f76ef55a898049c9754c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade7f6503651f76ef55a898049c9754c0">&#9670;&#160;</a></span>GetExpireDate()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -519,14 +523,30 @@ Protected Attributes</h2></td></tr>
         <tr>
           <td class="memname">bool albaLicenceManager::GetExpireDate </td>
           <td>(</td>
-          <td class="paramtype">wxDateTime &amp;&#160;</td>
-          <td class="paramname"><em>dateExpire</em></td><td>)</td>
+          <td class="paramtype">int &amp;&#160;</td>
+          <td class="paramname"><em>day</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">int &amp;&#160;</td>
+          <td class="paramname"><em>month</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int &amp;&#160;</td>
+          <td class="paramname"><em>year</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>set expire date to the argument, return false if there is no expire date </p>
+<p>Set the expire date (month from 1 to 12), return false if there is no expire date. </p>
 
 </div>
 </div>
@@ -545,12 +565,12 @@ Protected Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>set expire date to the argument, return false if there is no expire date </p>
+<p>Return true if a binary licence is registered. </p>
 
 </div>
 </div>
-<a id="add69ab48864259ba3ac9b0321c681fab" name="add69ab48864259ba3ac9b0321c681fab"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#add69ab48864259ba3ac9b0321c681fab">&#9670;&#160;</a></span>SetCryptKey()</h2>
+<a id="a2de7b29a35e97f6e202b4c12d0e592dd" name="a2de7b29a35e97f6e202b4c12d0e592dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2de7b29a35e97f6e202b4c12d0e592dd">&#9670;&#160;</a></span>SetCryptKey()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -561,7 +581,7 @@ Protected Attributes</h2></td></tr>
         <tr>
           <td class="memname">void albaLicenceManager::SetCryptKey </td>
           <td>(</td>
-          <td class="paramtype">wxString&#160;</td>
+          <td class="paramtype"><a class="el" href="classalbaString.html">albaString</a>&#160;</td>
           <td class="paramname"><em>cryptKey</em></td><td>)</td>
           <td></td>
         </tr>
@@ -575,12 +595,12 @@ Protected Attributes</h2></td></tr>
 
 <p>Sets CryptKey, if not set the alba default key will be used for enc/decryption. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00103">103</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00106">106</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
-<a id="a04d2d6911c13261c19109feb7658e102" name="a04d2d6911c13261c19109feb7658e102"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a04d2d6911c13261c19109feb7658e102">&#9670;&#160;</a></span>SetRegistrationMail()</h2>
+<a id="a8b9d443da90493c9db9f27963e59547b" name="a8b9d443da90493c9db9f27963e59547b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b9d443da90493c9db9f27963e59547b">&#9670;&#160;</a></span>SetRegistrationMail()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -591,7 +611,7 @@ Protected Attributes</h2></td></tr>
         <tr>
           <td class="memname">void albaLicenceManager::SetRegistrationMail </td>
           <td>(</td>
-          <td class="paramtype">wxString&#160;</td>
+          <td class="paramtype"><a class="el" href="classalbaString.html">albaString</a>&#160;</td>
           <td class="paramname"><em>mail</em></td><td>)</td>
           <td></td>
         </tr>
@@ -603,12 +623,12 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00106">106</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00109">109</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
-<a id="a348e58aa58f9c69558e8eccffbfaa949" name="a348e58aa58f9c69558e8eccffbfaa949"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a348e58aa58f9c69558e8eccffbfaa949">&#9670;&#160;</a></span>SetImagePath()</h2>
+<a id="a77feeb4d07d0331c542a68d4a1dc8a40" name="a77feeb4d07d0331c542a68d4a1dc8a40"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a77feeb4d07d0331c542a68d4a1dc8a40">&#9670;&#160;</a></span>SetImagePath()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -619,7 +639,7 @@ Protected Attributes</h2></td></tr>
         <tr>
           <td class="memname">void albaLicenceManager::SetImagePath </td>
           <td>(</td>
-          <td class="paramtype">wxString&#160;</td>
+          <td class="paramtype"><a class="el" href="classalbaString.html">albaString</a>&#160;</td>
           <td class="paramname"><em>path</em></td><td>)</td>
           <td></td>
         </tr>
@@ -631,7 +651,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00109">109</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00112">112</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -660,7 +680,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Returns LicModality. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00113">113</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00116">116</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -690,7 +710,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Sets LicModality. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00116">116</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00119">119</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -738,12 +758,12 @@ Protected Attributes</h2></td></tr>
 
 <p>Sets Read User Data, if true a. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00121">121</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00124">124</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
-<a id="afccad26dc9adad93a36296c79a81e967" name="afccad26dc9adad93a36296c79a81e967"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afccad26dc9adad93a36296c79a81e967">&#9670;&#160;</a></span>EncryptStr()</h2>
+<a id="aa81da087d6e4bdd5f6ab13d364313624" name="aa81da087d6e4bdd5f6ab13d364313624"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa81da087d6e4bdd5f6ab13d364313624">&#9670;&#160;</a></span>EncryptStr()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -752,9 +772,9 @@ Protected Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">wxString albaLicenceManager::EncryptStr </td>
+          <td class="memname"><a class="el" href="classalbaString.html">albaString</a> albaLicenceManager::EncryptStr </td>
           <td>(</td>
-          <td class="paramtype">wxString&#160;</td>
+          <td class="paramtype">const char *&#160;</td>
           <td class="paramname"><em>plainStr</em></td><td>)</td>
           <td></td>
         </tr>
@@ -770,8 +790,8 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="ad40a35052f8d7da1e023132b7c0553a7" name="ad40a35052f8d7da1e023132b7c0553a7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad40a35052f8d7da1e023132b7c0553a7">&#9670;&#160;</a></span>DecryptStr()</h2>
+<a id="acce81ad3db3a91b07f63d837456fd16c" name="acce81ad3db3a91b07f63d837456fd16c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acce81ad3db3a91b07f63d837456fd16c">&#9670;&#160;</a></span>DecryptStr()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -780,9 +800,9 @@ Protected Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">wxString albaLicenceManager::DecryptStr </td>
+          <td class="memname"><a class="el" href="classalbaString.html">albaString</a> albaLicenceManager::DecryptStr </td>
           <td>(</td>
-          <td class="paramtype">wxString&#160;</td>
+          <td class="paramtype">const char *&#160;</td>
           <td class="paramname"><em>plainStr</em></td><td>)</td>
           <td></td>
         </tr>
@@ -798,8 +818,8 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a3290ae0181f59274d0dfadd3871abcaf" name="a3290ae0181f59274d0dfadd3871abcaf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3290ae0181f59274d0dfadd3871abcaf">&#9670;&#160;</a></span>CreateNewTimeLicence()</h2>
+<a id="af8eb2e3d9cdfd08cc1f32192956bd6b7" name="af8eb2e3d9cdfd08cc1f32192956bd6b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af8eb2e3d9cdfd08cc1f32192956bd6b7">&#9670;&#160;</a></span>CreateNewTimeLicence()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -810,19 +830,19 @@ Protected Attributes</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="classalbaLicenceManager.html#abdcfe7ed1d0cadce12ecddff88c0147f">CreateNewLicenceStatuses</a> albaLicenceManager::CreateNewTimeLicence </td>
           <td>(</td>
-          <td class="paramtype">wxString&#160;</td>
-          <td class="paramname"><em>RegCode</em>, </td>
+          <td class="paramtype"><a class="el" href="classalbaString.html">albaString</a>&#160;</td>
+          <td class="paramname"><em>regCode</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">wxDateTime&#160;</td>
+          <td class="paramtype">const wxDateTime &amp;&#160;</td>
           <td class="paramname"><em>expirationDate</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">wxString &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="classalbaString.html">albaString</a> &amp;&#160;</td>
           <td class="paramname"><em>newLicence</em>&#160;</td>
         </tr>
         <tr>
@@ -842,8 +862,8 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="ad091507e23d66d06df4146f0f0cb9acc" name="ad091507e23d66d06df4146f0f0cb9acc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad091507e23d66d06df4146f0f0cb9acc">&#9670;&#160;</a></span>CreateNewBinaryLicence()</h2>
+<a id="af01cc82efdda015b3293d0b47cf82c72" name="af01cc82efdda015b3293d0b47cf82c72"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af01cc82efdda015b3293d0b47cf82c72">&#9670;&#160;</a></span>CreateNewBinaryLicence()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -854,13 +874,13 @@ Protected Attributes</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="classalbaLicenceManager.html#abdcfe7ed1d0cadce12ecddff88c0147f">CreateNewLicenceStatuses</a> albaLicenceManager::CreateNewBinaryLicence </td>
           <td>(</td>
-          <td class="paramtype">wxString&#160;</td>
-          <td class="paramname"><em>RegCode</em>, </td>
+          <td class="paramtype"><a class="el" href="classalbaString.html">albaString</a>&#160;</td>
+          <td class="paramname"><em>regCode</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">wxString &amp;&#160;</td>
+          <td class="paramtype"><a class="el" href="classalbaString.html">albaString</a> &amp;&#160;</td>
           <td class="paramname"><em>newLicence</em>&#160;</td>
         </tr>
         <tr>
@@ -880,8 +900,8 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="abe7909bbcdfe9e6adc4e2689a102730f" name="abe7909bbcdfe9e6adc4e2689a102730f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abe7909bbcdfe9e6adc4e2689a102730f">&#9670;&#160;</a></span>CheckCreateLicence()</h2>
+<a id="ad305fd1359e0107c23403667bc21a589" name="ad305fd1359e0107c23403667bc21a589"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad305fd1359e0107c23403667bc21a589">&#9670;&#160;</a></span>CheckCreateLicence()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -892,7 +912,7 @@ Protected Attributes</h2></td></tr>
         <tr>
           <td class="memname"><a class="el" href="classalbaLicenceManager.html#a9e24ec63f90d8b76e39e0323ae8733ab">addLicenceStatuses</a> albaLicenceManager::CheckCreateLicence </td>
           <td>(</td>
-          <td class="paramtype">wxString&#160;</td>
+          <td class="paramtype"><a class="el" href="classalbaString.html">albaString</a>&#160;</td>
           <td class="paramname"><em>registrationString</em></td><td>)</td>
           <td></td>
         </tr>
@@ -935,8 +955,8 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a9eae9feb94e20f6da47df0485eebcda2" name="a9eae9feb94e20f6da47df0485eebcda2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9eae9feb94e20f6da47df0485eebcda2">&#9670;&#160;</a></span>AddTimeLicence()</h2>
+<a id="a7950f52b1582ed32ce9f092fba9a342e" name="a7950f52b1582ed32ce9f092fba9a342e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7950f52b1582ed32ce9f092fba9a342e">&#9670;&#160;</a></span>AddTimeLicence()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -947,7 +967,7 @@ Protected Attributes</h2></td></tr>
         <tr>
           <td class="memname">void albaLicenceManager::AddTimeLicence </td>
           <td>(</td>
-          <td class="paramtype">wxDateTime&#160;</td>
+          <td class="paramtype">const wxDateTime &amp;&#160;</td>
           <td class="paramname"><em>expireDate</em></td><td>)</td>
           <td></td>
         </tr>
@@ -960,6 +980,34 @@ Protected Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>license the software to expireDate </p>
+
+</div>
+</div>
+<a id="ad6045dc74007e4576f98eaed76e463b9" name="ad6045dc74007e4576f98eaed76e463b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6045dc74007e4576f98eaed76e463b9">&#9670;&#160;</a></span>ReadExpireDate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool albaLicenceManager::ReadExpireDate </td>
+          <td>(</td>
+          <td class="paramtype">wxDateTime &amp;&#160;</td>
+          <td class="paramname"><em>dateExpire</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Read the expire date from the registry, return false if there is no expire date. </p>
 
 </div>
 </div>
@@ -1055,8 +1103,8 @@ Protected Attributes</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="a7448c243dacd01d4c666f2ce3cedee9d" name="a7448c243dacd01d4c666f2ce3cedee9d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7448c243dacd01d4c666f2ce3cedee9d">&#9670;&#160;</a></span>m_AppName</h2>
+<a id="ad30a79e94f23311e117c1f888417ae19" name="ad30a79e94f23311e117c1f888417ae19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad30a79e94f23311e117c1f888417ae19">&#9670;&#160;</a></span>m_AppName</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1065,7 +1113,7 @@ Protected Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">wxString albaLicenceManager::m_AppName</td>
+          <td class="memname"><a class="el" href="classalbaString.html">albaString</a> albaLicenceManager::m_AppName</td>
         </tr>
       </table>
   </td>
@@ -1075,12 +1123,12 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00153">153</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00159">159</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
-<a id="af7b9d40ad6bce81a8d19ff6c01880390" name="af7b9d40ad6bce81a8d19ff6c01880390"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af7b9d40ad6bce81a8d19ff6c01880390">&#9670;&#160;</a></span>m_CryptKey</h2>
+<a id="aa0f46453a2e2c0b39294f5450df71e68" name="aa0f46453a2e2c0b39294f5450df71e68"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0f46453a2e2c0b39294f5450df71e68">&#9670;&#160;</a></span>m_CryptKey</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1089,7 +1137,7 @@ Protected Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">wxString albaLicenceManager::m_CryptKey</td>
+          <td class="memname"><a class="el" href="classalbaString.html">albaString</a> albaLicenceManager::m_CryptKey</td>
         </tr>
       </table>
   </td>
@@ -1099,12 +1147,12 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00154">154</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00160">160</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
-<a id="a98894a6f3969c9a024b691960d55a49f" name="a98894a6f3969c9a024b691960d55a49f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a98894a6f3969c9a024b691960d55a49f">&#9670;&#160;</a></span>m_RegistryBaseKey</h2>
+<a id="a38f14c76443be42afc76e8af32f94cf8" name="a38f14c76443be42afc76e8af32f94cf8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a38f14c76443be42afc76e8af32f94cf8">&#9670;&#160;</a></span>m_RegistryBaseKey</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1113,7 +1161,7 @@ Protected Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">wxString albaLicenceManager::m_RegistryBaseKey</td>
+          <td class="memname"><a class="el" href="classalbaString.html">albaString</a> albaLicenceManager::m_RegistryBaseKey</td>
         </tr>
       </table>
   </td>
@@ -1123,12 +1171,12 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00155">155</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00161">161</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
-<a id="a31f88f76802c9789159fb38155f0f1f3" name="a31f88f76802c9789159fb38155f0f1f3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a31f88f76802c9789159fb38155f0f1f3">&#9670;&#160;</a></span>m_RegMail</h2>
+<a id="a57be9297b486ddd46a3523ec308b1886" name="a57be9297b486ddd46a3523ec308b1886"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57be9297b486ddd46a3523ec308b1886">&#9670;&#160;</a></span>m_RegMail</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1137,7 +1185,7 @@ Protected Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">wxString albaLicenceManager::m_RegMail</td>
+          <td class="memname"><a class="el" href="classalbaString.html">albaString</a> albaLicenceManager::m_RegMail</td>
         </tr>
       </table>
   </td>
@@ -1147,12 +1195,12 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00156">156</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00162">162</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
-<a id="aff6562dc0533932df5e6566e9eedb5f3" name="aff6562dc0533932df5e6566e9eedb5f3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aff6562dc0533932df5e6566e9eedb5f3">&#9670;&#160;</a></span>m_RegImagePath</h2>
+<a id="ae995e20720d92e5d5b2f9ad53cc4ea46" name="ae995e20720d92e5d5b2f9ad53cc4ea46"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae995e20720d92e5d5b2f9ad53cc4ea46">&#9670;&#160;</a></span>m_RegImagePath</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1161,7 +1209,7 @@ Protected Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">wxString albaLicenceManager::m_RegImagePath</td>
+          <td class="memname"><a class="el" href="classalbaString.html">albaString</a> albaLicenceManager::m_RegImagePath</td>
         </tr>
       </table>
   </td>
@@ -1171,7 +1219,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00157">157</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00163">163</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -1195,55 +1243,55 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00161">161</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
-
-</div>
-</div>
-<a id="a36ec96086f9f702f83382ee81ca0b051" name="a36ec96086f9f702f83382ee81ca0b051"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a36ec96086f9f702f83382ee81ca0b051">&#9670;&#160;</a></span>m_FirstKey</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">wxString albaLicenceManager::m_FirstKey</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00166">166</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
-
-</div>
-</div>
-<a id="a55208395a2362e6e9128194635f563a6" name="a55208395a2362e6e9128194635f563a6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a55208395a2362e6e9128194635f563a6">&#9670;&#160;</a></span>m_SecondKey</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">wxString albaLicenceManager::m_SecondKey</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
 <p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00167">167</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+
+</div>
+</div>
+<a id="a2bf7bfd4255e86e6dcc8e2701b544837" name="a2bf7bfd4255e86e6dcc8e2701b544837"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2bf7bfd4255e86e6dcc8e2701b544837">&#9670;&#160;</a></span>m_FirstKey</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classalbaString.html">albaString</a> albaLicenceManager::m_FirstKey</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00172">172</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+
+</div>
+</div>
+<a id="a81989c1b3ebabb2548cdeddf76a79d58" name="a81989c1b3ebabb2548cdeddf76a79d58"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a81989c1b3ebabb2548cdeddf76a79d58">&#9670;&#160;</a></span>m_SecondKey</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classalbaString.html">albaString</a> albaLicenceManager::m_SecondKey</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00173">173</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -1267,7 +1315,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00169">169</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00175">175</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -1291,7 +1339,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00171">171</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00177">177</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -1315,7 +1363,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00172">172</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00178">178</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -1339,7 +1387,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00174">174</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00180">180</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -1363,7 +1411,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00176">176</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00182">182</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -1387,7 +1435,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00177">177</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00183">183</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -1411,7 +1459,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00178">178</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00184">184</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -1435,7 +1483,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00181">181</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00187">187</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -1459,7 +1507,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00182">182</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00188">188</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -1483,7 +1531,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00183">183</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00189">189</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -1507,7 +1555,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00184">184</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00190">190</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -1531,7 +1579,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00185">185</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00191">191</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -1555,7 +1603,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00186">186</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00192">192</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>
@@ -1579,7 +1627,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00188">188</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLicenceManager_8h_source.html#l00194">194</a> of file <a class="el" href="albaLicenceManager_8h_source.html">albaLicenceManager.h</a>.</p>
 
 </div>
 </div>

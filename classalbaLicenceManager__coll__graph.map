@@ -1,9 +1,11 @@
 <map id="albaLicenceManager" name="albaLicenceManager">
-<area shape="rect" id="node1" title=" " alt="" coords="145,196,287,221"/>
-<area shape="rect" id="node2" href="$classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="183,5,281,31"/>
-<area shape="rect" id="node3" href="$classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs." alt="" coords="253,93,357,119"/>
-<area shape="rect" id="node6" href="$classalbaGUIButton.html" title="albaGUIButton inherit from wxButton." alt="" coords="5,93,112,119"/>
-<area shape="rect" id="node4" title=" " alt="" coords="468,5,543,31"/>
-<area shape="rect" id="node5" title=" " alt="" coords="322,5,443,31"/>
-<area shape="rect" id="node7" title=" " alt="" coords="21,5,97,31"/>
+<area shape="rect" id="node1" title=" " alt="" coords="150,269,291,295"/>
+<area shape="rect" id="node2" href="$classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="268,5,365,31"/>
+<area shape="rect" id="node5" href="$classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs." alt="" coords="237,93,341,119"/>
+<area shape="rect" id="node8" href="$classalbaGUIButton.html" title="albaGUIButton inherit from wxButton." alt="" coords="378,93,485,119"/>
+<area shape="rect" id="node3" href="$classalbaString.html" title="albaString &#45; performs common string operations on c&#45;strings." alt="" coords="7,93,87,119"/>
+<area shape="rect" id="node4" href="$classalbaBase.html" title="albaBase &#45; the pourpose of this class is just to groups utilities classes" alt="" coords="5,5,81,31"/>
+<area shape="rect" id="node6" title=" " alt="" coords="429,5,503,31"/>
+<area shape="rect" id="node7" title=" " alt="" coords="105,5,227,31"/>
+<area shape="rect" id="node9" title=" " alt="" coords="528,5,604,31"/>
 </map>

@@ -209,6 +209,10 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:ac484549bcb046dd366f676470854ccf3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0575e205b537b850c282aca47a059b7e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUI.html#a0575e205b537b850c282aca47a059b7e">FitGui</a> ()</td></tr>
 <tr class="separator:a0575e205b537b850c282aca47a059b7e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a387d2fff4347a32d2d2806390bb8085c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUI.html#a387d2fff4347a32d2d2806390bb8085c">FitGuiAndParents</a> ()</td></tr>
+<tr class="separator:a387d2fff4347a32d2d2806390bb8085c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a222c93a0aeb4b7e4635f3b7c9f857fa8"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUI.html#a222c93a0aeb4b7e4635f3b7c9f857fa8">Show</a> (bool show=true) override</td></tr>
+<tr class="separator:a222c93a0aeb4b7e4635f3b7c9f857fa8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa743edaec84e0d28099c690528644ce0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUI.html#aa743edaec84e0d28099c690528644ce0">Update</a> ()</td></tr>
 <tr class="separator:aa743edaec84e0d28099c690528644ce0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a137d72cda946835136d225f894e26cc8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUI.html#a137d72cda946835136d225f894e26cc8">Enable</a> (int mod_id, bool enable)</td></tr>
@@ -257,6 +261,8 @@ Static Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
+<tr class="memitem:a32ec1a36970fca0005e204f48f0b2e8f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUI.html#a32ec1a36970fca0005e204f48f0b2e8f">FitParents</a> ()</td></tr>
+<tr class="separator:a32ec1a36970fca0005e204f48f0b2e8f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8dffa0865c0d05beada70e6283426ab2"><td class="memItemLeft" align="right" valign="top">wxSizer *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUI.html#a8dffa0865c0d05beada70e6283426ab2">LineSizer</a> ()</td></tr>
 <tr class="separator:a8dffa0865c0d05beada70e6283426ab2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a16cca0841a2921775dfd6885f0ddc4e7"><td class="memItemLeft" align="right" valign="top">wxSizer *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUI.html#a16cca0841a2921775dfd6885f0ddc4e7">CurrentSizer</a> ()</td></tr>
@@ -283,6 +289,9 @@ Protected Member Functions</h2></td></tr>
 <tr class="separator:a8984c4e2f2e868aba0449cfdaa85d7f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af2cd5d5068a6dbd7a6f021904c120ed5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUI.html#af2cd5d5068a6dbd7a6f021904c120ed5">DisableRecursive</a> (wxWindow *parent)</td></tr>
 <tr class="separator:af2cd5d5068a6dbd7a6f021904c120ed5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_methods_classalbaGUIPanel"><td colspan="2" onclick="javascript:toggleInherit('pro_methods_classalbaGUIPanel')"><img src="closed.png" alt="-"/>&#160;Protected Member Functions inherited from <a class="el" href="classalbaGUIPanel.html">albaGUIPanel</a></td></tr>
+<tr class="memitem:ad6beec043fb11e543826d9145f4b8f36 inherit pro_methods_classalbaGUIPanel"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIPanel.html#ad6beec043fb11e543826d9145f4b8f36">albaGUIPanel</a> ()</td></tr>
+<tr class="separator:ad6beec043fb11e543826d9145f4b8f36 inherit pro_methods_classalbaGUIPanel"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
@@ -3531,9 +3540,6 @@ Additional Inherited Members</h2></td></tr>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">bool albaGUI::Remove </td>
@@ -3543,27 +3549,9 @@ Additional Inherited Members</h2></td></tr>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 <p>Remove window from gui sizer. </p>
-
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00307">307</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
-
-<p class="reference">References <a class="el" href="albaGUIDecl_8h.html#adb64f289933a0ec1ea0035129936d8fb">albaGetFrame()</a>.</p>
-<div class="dynheader">
-Here is the call graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><img src="classalbaGUI_a745c79dcab7ce57659855a169aec4724_cgraph.png" border="0" usemap="#aclassalbaGUI_a745c79dcab7ce57659855a169aec4724_cgraph" alt=""/></div>
-<map name="aclassalbaGUI_a745c79dcab7ce57659855a169aec4724_cgraph" id="aclassalbaGUI_a745c79dcab7ce57659855a169aec4724_cgraph">
-<area shape="rect" title="Remove window from gui sizer." alt="" coords="5,5,128,31"/>
-<area shape="rect" href="albaGUIDecl_8h.html#adb64f289933a0ec1ea0035129936d8fb" title="Global functions that use the GUI library; the ones that do not need it are in albaDecl...." alt="" coords="176,5,280,31"/>
-</map>
-</div>
 
 </div>
 </div>
@@ -3616,6 +3604,55 @@ Here is the call graph for this function:</div>
 <p >FitGui is called implicitly when a gui is inserted in a <a class="el" href="classalbaGUIHolder.html" title="class name: albaGUIHolder Secialized panel in which a developer can put a albaGUI.">albaGUIHolder</a> or <a class="el" href="classalbaGUIPanel.html" title="class name: albaGUIPanel Inherits directly from wxPanel and adds the pointer to the next panel">albaGUIPanel</a>. FitGui must call explicitly when children widget are changed dynamically. </p>
 
 <p class="reference">Referenced by <a class="el" href="albaGUIDialog_8h_source.html#l00094">albaGUIDialog::Add()</a>.</p>
+
+</div>
+</div>
+<a id="a387d2fff4347a32d2d2806390bb8085c" name="a387d2fff4347a32d2d2806390bb8085c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a387d2fff4347a32d2d2806390bb8085c">&#9670;&#160;</a></span>FitGuiAndParents()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUI::FitGuiAndParents </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Fit this gui, the guis containing it and the scrollbar of the scrolled panel holding them. </p>
+<p >AddGui and Remove call it, Show fits the parents: call it explicitly only when the widgets of the gui change in another way. </p>
+
+</div>
+</div>
+<a id="a222c93a0aeb4b7e4635f3b7c9f857fa8" name="a222c93a0aeb4b7e4635f3b7c9f857fa8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a222c93a0aeb4b7e4635f3b7c9f857fa8">&#9670;&#160;</a></span>Show()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual bool albaGUI::Show </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>show</em> = <code>true</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Show or hide the gui, then fit the guis containing it, so that a sub gui shown or hidden (e.g. </p>
+<p >by a roll out) resizes them </p>
 
 </div>
 </div>
@@ -3773,7 +3810,7 @@ Here is the call graph for this function:</div>
 
 <p>Return the font used for bold label. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00333">333</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00340">340</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -3800,7 +3837,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00335">335</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00342">342</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4034,6 +4071,33 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
+<a id="a32ec1a36970fca0005e204f48f0b2e8f" name="a32ec1a36970fca0005e204f48f0b2e8f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32ec1a36970fca0005e204f48f0b2e8f">&#9670;&#160;</a></span>FitParents()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUI::FitParents </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Fit the guis containing this gui and the scrollbar of the first scrolled panel holding them. </p>
+
+</div>
+</div>
 <a id="a8dffa0865c0d05beada70e6283426ab2" name="a8dffa0865c0d05beada70e6283426ab2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8dffa0865c0d05beada70e6283426ab2">&#9670;&#160;</a></span>LineSizer()</h2>
 
@@ -4059,7 +4123,7 @@ Here is the call graph for this function:</div>
 
 <p>Sizer that receives the next line: the innermost open group, or the gui. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00374">374</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00384">384</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4088,7 +4152,7 @@ Here is the call graph for this function:</div>
 
 <p>Sizer that receives the next widget: the row, if one is open. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00377">377</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00387">387</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4217,7 +4281,7 @@ Here is the call graph for this function:</div>
 
 <p>Width of a label: natural inside a row (-1), else the given one. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00385">385</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00395">395</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4257,7 +4321,7 @@ Here is the call graph for this function:</div>
 
 <p>Width of the data part of a widget: the minimum inside a row, else the given one. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00388">388</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00398">398</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4287,7 +4351,7 @@ Here is the call graph for this function:</div>
 <dl class="section user"><dt>implementation details:</dt><dd>translate a widget_ID in it's module_ID, accessing m_WidgetTableID </dd></dl>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="classalbaGUI.html#ad5436169a1cc88ab092fa5aa1a78c5b7">GetWidgetId</a> <a class="el" href="classalbaGUI.html#a57b43b73c89e51c4d3e8f7c30e040b77">GetModuleId</a> ALBAWidgetId <a class="el" href="classalbaGUI.html#a8ed1def54490eca9f382f5a1700b96bf">m_WidgetTableID</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00412">412</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00422">422</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 <p class="reference">References <a class="el" href="albaDecl_8h_source.html#l00243">MINID</a>.</p>
 
@@ -4317,7 +4381,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00414">414</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00424">424</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4474,7 +4538,7 @@ Here is the call graph for this function:</div>
 
 <p>lists created by <a class="el" href="classalbaGUI.html#ad71185901ea96efd9adde27df64737a6" title="Listbox widget.">ListBox()</a>, deleted with the GUI </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00363">363</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00373">373</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4500,7 +4564,7 @@ Here is the call graph for this function:</div>
 
 <p>combos created by <a class="el" href="classalbaGUI.html#a445c555840716229f6ce5fa394bb6bcb" title="Combo widget.">Combo()</a>, deleted with the GUI </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00364">364</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00374">374</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4526,7 +4590,7 @@ Here is the call graph for this function:</div>
 
 <p>images created by <a class="el" href="classalbaGUI.html#ab6b5a86c982abfc6b11d8f6e1da003a3" title="Image read from a file, mirrored left to right if mirror is true; the gui deletes it.">Image()</a>, deleted with the GUI </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00365">365</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00375">375</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4552,7 +4616,7 @@ Here is the call graph for this function:</div>
 
 <p>open groups, the innermost last </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00366">366</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00376">376</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4578,7 +4642,7 @@ Here is the call graph for this function:</div>
 
 <p>row open when each group began </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00367">367</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00377">377</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4602,7 +4666,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00369">369</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00379">379</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4626,7 +4690,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00370">370</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00380">380</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4652,7 +4716,7 @@ Here is the call graph for this function:</div>
 
 <p>sizer of the row between BeginRow and EndRow, NULL outside a row </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00371">371</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00381">381</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4676,7 +4740,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00390">390</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00400">400</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4700,7 +4764,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00391">391</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00401">401</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4724,7 +4788,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00392">392</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00402">402</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4749,7 +4813,7 @@ Here is the call graph for this function:</div>
 </div><div class="memdoc">
 <dl class="section user"><dt>implementation details:</dt><dd>m_BoldFont is the font used for the Bold labels </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00396">396</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00406">406</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4773,7 +4837,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00397">397</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00407">407</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>
@@ -4800,7 +4864,7 @@ Here is the call graph for this function:</div>
  To obtain the Module ID, widget_ID are shifted by MINID and used to index the array </dd></dl>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="classalbaGUI.html#ad5436169a1cc88ab092fa5aa1a78c5b7">GetWidgetId</a> <a class="el" href="classalbaGUI.html#a57b43b73c89e51c4d3e8f7c30e040b77">GetModuleId</a> ALBAWidgetId <a class="el" href="classalbaGUI.html#a8ed1def54490eca9f382f5a1700b96bf">m_WidgetTableID</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00405">405</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUI_8h_source.html#l00415">415</a> of file <a class="el" href="albaGUI_8h_source.html">albaGUI.h</a>.</p>
 
 </div>
 </div>

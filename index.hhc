@@ -2269,6 +2269,8 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Remove"><param name="Local" value="classalbaGUI.html#a745c79dcab7ce57659855a169aec4724"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Remove"><param name="Local" value="classalbaGUI.html#ac484549bcb046dd366f676470854ccf3"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="FitGui"><param name="Local" value="classalbaGUI.html#a0575e205b537b850c282aca47a059b7e"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="FitGuiAndParents"><param name="Local" value="classalbaGUI.html#a387d2fff4347a32d2d2806390bb8085c"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="Show"><param name="Local" value="classalbaGUI.html#a222c93a0aeb4b7e4635f3b7c9f857fa8"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Update"><param name="Local" value="classalbaGUI.html#aa743edaec84e0d28099c690528644ce0"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Enable"><param name="Local" value="classalbaGUI.html#a137d72cda946835136d225f894e26cc8"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="IsOkEnabled"><param name="Local" value="classalbaGUI.html#a2415e5ca1963bdc1ca51d3728bfa6876"><param name="ImageNumber" value="11"></OBJECT>
@@ -2285,6 +2287,7 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="Reparent"><param name="Local" value="classalbaGUI.html#afd5b5484cd792a477f326c56f88674e7"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="AddMenuItem"><param name="Local" value="classalbaGUI.html#a7033dd47d99f651014972d72e0ed315d"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="DisableRecursive"><param name="Local" value="classalbaGUI.html#a8c7f2084e2a6aae21440227ce583830a"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="FitParents"><param name="Local" value="classalbaGUI.html#a32ec1a36970fca0005e204f48f0b2e8f"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="LineSizer"><param name="Local" value="classalbaGUI.html#a8dffa0865c0d05beada70e6283426ab2"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="CurrentSizer"><param name="Local" value="classalbaGUI.html#a16cca0841a2921775dfd6885f0ddc4e7"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="AddLine"><param name="Local" value="classalbaGUI.html#ab88535d069d38f164f12d78837cb4e85"><param name="ImageNumber" value="11"></OBJECT>
@@ -2383,7 +2386,7 @@
       <LI><OBJECT type="text/sitemap"><param name="Name" value="UpdateText"><param name="Local" value="classalbaGUIBusyInfo.html#a9ab6f2e3befbdf87cedb39b5e2c1ce9f"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="ShowAll"><param name="Local" value="classalbaGUIBusyInfo.html#aba33f5c14343a5e614056fde64a3b45b"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="HideAll"><param name="Local" value="classalbaGUIBusyInfo.html#ac5d5dab4b728ff32c8461b7e4e49f32d"><param name="ImageNumber" value="11"></OBJECT>
-      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_WxBusy"><param name="Local" value="classalbaGUIBusyInfo.html#ae0c1cb236b41c7ca12bde704132886c5"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Frame"><param name="Local" value="classalbaGUIBusyInfo.html#acb0f3f85e93894e79c5eb4dcc01c8d19"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Message"><param name="Local" value="classalbaGUIBusyInfo.html#afe9aa5f6c7bc8fda2d54cbaeb6dc5254"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TextMode"><param name="Local" value="classalbaGUIBusyInfo.html#a13065d751085e16fc236f64547acefda"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="glo_BusyList"><param name="Local" value="classalbaGUIBusyInfo.html#accd8c5106d76ffa0a1341dd5683d17d4"><param name="ImageNumber" value="11"></OBJECT>
@@ -3657,6 +3660,7 @@
     <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGUIPanel"><param name="Local" value="classalbaGUIPanel.html"><param name="ImageNumber" value="1"></OBJECT>
       <UL>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGUIPanel"><param name="Local" value="classalbaGUIPanel.html#a9a3363d9fcd1b6c549bad0e4c7802b94"><param name="ImageNumber" value="11"></OBJECT>
+      <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGUIPanel"><param name="Local" value="classalbaGUIPanel.html#ad6beec043fb11e543826d9145f4b8f36"><param name="ImageNumber" value="11"></OBJECT>
       <LI><OBJECT type="text/sitemap"><param name="Name" value="m_NextPanel"><param name="Local" value="classalbaGUIPanel.html#a78d8a8612ec4e9c3489e1ad2e31655ed"><param name="ImageNumber" value="11"></OBJECT>
       </UL>
     <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGUIPanelStack"><param name="Local" value="classalbaGUIPanelStack.html"><param name="ImageNumber" value="1"></OBJECT>
@@ -15278,6 +15282,8 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Remove"><param name="Local" value="classalbaGUI.html#a745c79dcab7ce57659855a169aec4724"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Remove"><param name="Local" value="classalbaGUI.html#ac484549bcb046dd366f676470854ccf3"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="FitGui"><param name="Local" value="classalbaGUI.html#a0575e205b537b850c282aca47a059b7e"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="FitGuiAndParents"><param name="Local" value="classalbaGUI.html#a387d2fff4347a32d2d2806390bb8085c"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="Show"><param name="Local" value="classalbaGUI.html#a222c93a0aeb4b7e4635f3b7c9f857fa8"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Update"><param name="Local" value="classalbaGUI.html#aa743edaec84e0d28099c690528644ce0"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Enable"><param name="Local" value="classalbaGUI.html#a137d72cda946835136d225f894e26cc8"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="IsOkEnabled"><param name="Local" value="classalbaGUI.html#a2415e5ca1963bdc1ca51d3728bfa6876"><param name="ImageNumber" value="11"></OBJECT>
@@ -15294,6 +15300,7 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="Reparent"><param name="Local" value="classalbaGUI.html#afd5b5484cd792a477f326c56f88674e7"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="AddMenuItem"><param name="Local" value="classalbaGUI.html#a7033dd47d99f651014972d72e0ed315d"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="DisableRecursive"><param name="Local" value="classalbaGUI.html#a8c7f2084e2a6aae21440227ce583830a"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="FitParents"><param name="Local" value="classalbaGUI.html#a32ec1a36970fca0005e204f48f0b2e8f"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="LineSizer"><param name="Local" value="classalbaGUI.html#a8dffa0865c0d05beada70e6283426ab2"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="CurrentSizer"><param name="Local" value="classalbaGUI.html#a16cca0841a2921775dfd6885f0ddc4e7"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="AddLine"><param name="Local" value="classalbaGUI.html#ab88535d069d38f164f12d78837cb4e85"><param name="ImageNumber" value="11"></OBJECT>
@@ -15425,7 +15432,7 @@
               <LI><OBJECT type="text/sitemap"><param name="Name" value="UpdateText"><param name="Local" value="classalbaGUIBusyInfo.html#a9ab6f2e3befbdf87cedb39b5e2c1ce9f"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="ShowAll"><param name="Local" value="classalbaGUIBusyInfo.html#aba33f5c14343a5e614056fde64a3b45b"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="HideAll"><param name="Local" value="classalbaGUIBusyInfo.html#ac5d5dab4b728ff32c8461b7e4e49f32d"><param name="ImageNumber" value="11"></OBJECT>
-              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_WxBusy"><param name="Local" value="classalbaGUIBusyInfo.html#ae0c1cb236b41c7ca12bde704132886c5"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Frame"><param name="Local" value="classalbaGUIBusyInfo.html#acb0f3f85e93894e79c5eb4dcc01c8d19"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_Message"><param name="Local" value="classalbaGUIBusyInfo.html#afe9aa5f6c7bc8fda2d54cbaeb6dc5254"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_TextMode"><param name="Local" value="classalbaGUIBusyInfo.html#a13065d751085e16fc236f64547acefda"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="glo_BusyList"><param name="Local" value="classalbaGUIBusyInfo.html#accd8c5106d76ffa0a1341dd5683d17d4"><param name="ImageNumber" value="11"></OBJECT>
@@ -17404,6 +17411,7 @@
             <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGUIPanel"><param name="Local" value="classalbaGUIPanel.html"><param name="ImageNumber" value="1"></OBJECT>
               <UL>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGUIPanel"><param name="Local" value="classalbaGUIPanel.html#a9a3363d9fcd1b6c549bad0e4c7802b94"><param name="ImageNumber" value="11"></OBJECT>
+              <LI><OBJECT type="text/sitemap"><param name="Name" value="albaGUIPanel"><param name="Local" value="classalbaGUIPanel.html#ad6beec043fb11e543826d9145f4b8f36"><param name="ImageNumber" value="11"></OBJECT>
               <LI><OBJECT type="text/sitemap"><param name="Name" value="m_NextPanel"><param name="Local" value="classalbaGUIPanel.html#a78d8a8612ec4e9c3489e1ad2e31655ed"><param name="ImageNumber" value="11"></OBJECT>
               </UL>
             </UL>

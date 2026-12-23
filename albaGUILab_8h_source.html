@@ -69,39 +69,42 @@
 <div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="comment">=========================================================================*/</span></div>
 <div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="preprocessor">#ifndef __albaGUILab_H__</span></div>
 <div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span><span class="preprocessor">#define __albaGUILab_H__</span></div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="comment">//----------------------------------------------------------------------------</span></div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="comment">// Include:</span></div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="preprocessor">#include &quot;<a class="code" href="albaIncludeWX_8h.html">albaIncludeWX.h</a>&quot;</span></div>
 <div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span><span class="comment">//----------------------------------------------------------------------------</span></div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="comment">// Include:</span></div>
 <div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="comment">//----------------------------------------------------------------------------</span></div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="comment">// albaGUILab :</span></div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="comment"></span><span class="comment">//----------------------------------------------------------------------------</span></div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="classalbaGUILab.html">   29</a></span><span class="keyword">class </span><a class="code hl_class" href="classalbaGUILab.html">albaGUILab</a> : <span class="keyword">public</span> wxStaticText</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>{</div>
-<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>DECLARE_DYNAMIC_CLASS(<a class="code hl_class" href="classalbaGUILab.html">albaGUILab</a>)</div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span> </div>
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="classalbaGUILab.html#af6daf71ba2acfe198266ed1099f690b1">   34</a></span>  <a class="code hl_function" href="classalbaGUILab.html#af6daf71ba2acfe198266ed1099f690b1">albaGUILab</a>() { };</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span> </div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="classalbaGUILab.html#a9509f9832e40f047fa05fe7a3a2418ab">   36</a></span>  <a class="code hl_function" href="classalbaGUILab.html#a9509f9832e40f047fa05fe7a3a2418ab">albaGUILab</a>(wxWindow *parent, wxWindowID <span class="keywordtype">id</span>,</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>      <span class="keyword">const</span> wxString&amp; label,</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>      <span class="keyword">const</span> wxPoint&amp; pos = wxDefaultPosition,</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>      <span class="keyword">const</span> wxSize&amp; size = wxDefaultSize,</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>      <span class="keywordtype">long</span> style = 0,</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>      <span class="keyword">const</span> wxString&amp; name = wxStaticTextNameStr)</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>  {</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    Create(parent, <span class="keywordtype">id</span>, label, pos, size, style, name);</div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>  };</div>
-<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span> </div>
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="keyword">protected</span>:  </div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="classalbaGUILab.html#a56d03555d1626374aabec9aea4db2343">   48</a></span>   <span class="keywordtype">void</span> <a class="code hl_function" href="classalbaGUILab.html#a56d03555d1626374aabec9aea4db2343">OnLeftMouseButtonDown</a>(wxMouseEvent &amp;event);</div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>DECLARE_EVENT_TABLE()</div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>};</div>
-<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="preprocessor">#endif </span><span class="comment">// __albaGUILab_H__</span></div>
-<div class="ttc" id="aclassalbaGUILab_html"><div class="ttname"><a href="classalbaGUILab.html">albaGUILab</a></div><div class="ttdoc">albaGUILab is a Label that notify user-click using the normal wxEvents.</div><div class="ttdef"><b>Definition:</b> <a href="albaGUILab_8h_source.html#l00029">albaGUILab.h:30</a></div></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span> </div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="comment">//----------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span><span class="comment">// albaGUILab :</span></div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="comment"></span><span class="comment">//----------------------------------------------------------------------------</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="classalbaGUILab.html">   31</a></span><span class="keyword">class </span><a class="code hl_class" href="classalbaGUILab.html">albaGUILab</a> : <span class="keyword">public</span> wxStaticText</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>{</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>DECLARE_DYNAMIC_CLASS(<a class="code hl_class" href="classalbaGUILab.html">albaGUILab</a>)</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="classalbaGUILab.html#af6daf71ba2acfe198266ed1099f690b1">   36</a></span>  <a class="code hl_function" href="classalbaGUILab.html#af6daf71ba2acfe198266ed1099f690b1">albaGUILab</a>() { };</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno"><a class="line" href="classalbaGUILab.html#a9509f9832e40f047fa05fe7a3a2418ab">   38</a></span>  <a class="code hl_function" href="classalbaGUILab.html#a9509f9832e40f047fa05fe7a3a2418ab">albaGUILab</a>(wxWindow *parent, wxWindowID <span class="keywordtype">id</span>,</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>      <span class="keyword">const</span> wxString&amp; label,</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>      <span class="keyword">const</span> wxPoint&amp; pos = wxDefaultPosition,</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>      <span class="keyword">const</span> wxSize&amp; size = wxDefaultSize,</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>      <span class="keywordtype">long</span> style = 0,</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>      <span class="keyword">const</span> wxString&amp; name = wxStaticTextNameStr)</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>  {</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    Create(parent, <span class="keywordtype">id</span>, label, pos, size, style, name);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>  };</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span> </div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="keyword">protected</span>:  </div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno"><a class="line" href="classalbaGUILab.html#a56d03555d1626374aabec9aea4db2343">   50</a></span>   <span class="keywordtype">void</span> <a class="code hl_function" href="classalbaGUILab.html#a56d03555d1626374aabec9aea4db2343">OnLeftMouseButtonDown</a>(wxMouseEvent &amp;event);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>DECLARE_EVENT_TABLE()</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>};</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="preprocessor">#endif </span><span class="comment">// __albaGUILab_H__</span></div>
+<div class="ttc" id="aalbaIncludeWX_8h_html"><div class="ttname"><a href="albaIncludeWX_8h.html">albaIncludeWX.h</a></div></div>
+<div class="ttc" id="aclassalbaGUILab_html"><div class="ttname"><a href="classalbaGUILab.html">albaGUILab</a></div><div class="ttdoc">albaGUILab is a Label that notify user-click using the normal wxEvents.</div><div class="ttdef"><b>Definition:</b> <a href="albaGUILab_8h_source.html#l00031">albaGUILab.h:32</a></div></div>
 <div class="ttc" id="aclassalbaGUILab_html_a56d03555d1626374aabec9aea4db2343"><div class="ttname"><a href="classalbaGUILab.html#a56d03555d1626374aabec9aea4db2343">albaGUILab::OnLeftMouseButtonDown</a></div><div class="ttdeci">void OnLeftMouseButtonDown(wxMouseEvent &amp;event)</div><div class="ttdoc">Notify the mouse click.</div></div>
-<div class="ttc" id="aclassalbaGUILab_html_a9509f9832e40f047fa05fe7a3a2418ab"><div class="ttname"><a href="classalbaGUILab.html#a9509f9832e40f047fa05fe7a3a2418ab">albaGUILab::albaGUILab</a></div><div class="ttdeci">albaGUILab(wxWindow *parent, wxWindowID id, const wxString &amp;label, const wxPoint &amp;pos=wxDefaultPosition, const wxSize &amp;size=wxDefaultSize, long style=0, const wxString &amp;name=wxStaticTextNameStr)</div><div class="ttdef"><b>Definition:</b> <a href="albaGUILab_8h_source.html#l00036">albaGUILab.h:36</a></div></div>
-<div class="ttc" id="aclassalbaGUILab_html_af6daf71ba2acfe198266ed1099f690b1"><div class="ttname"><a href="classalbaGUILab.html#af6daf71ba2acfe198266ed1099f690b1">albaGUILab::albaGUILab</a></div><div class="ttdeci">albaGUILab()</div><div class="ttdef"><b>Definition:</b> <a href="albaGUILab_8h_source.html#l00034">albaGUILab.h:34</a></div></div>
+<div class="ttc" id="aclassalbaGUILab_html_a9509f9832e40f047fa05fe7a3a2418ab"><div class="ttname"><a href="classalbaGUILab.html#a9509f9832e40f047fa05fe7a3a2418ab">albaGUILab::albaGUILab</a></div><div class="ttdeci">albaGUILab(wxWindow *parent, wxWindowID id, const wxString &amp;label, const wxPoint &amp;pos=wxDefaultPosition, const wxSize &amp;size=wxDefaultSize, long style=0, const wxString &amp;name=wxStaticTextNameStr)</div><div class="ttdef"><b>Definition:</b> <a href="albaGUILab_8h_source.html#l00038">albaGUILab.h:38</a></div></div>
+<div class="ttc" id="aclassalbaGUILab_html_af6daf71ba2acfe198266ed1099f690b1"><div class="ttname"><a href="classalbaGUILab.html#af6daf71ba2acfe198266ed1099f690b1">albaGUILab::albaGUILab</a></div><div class="ttdeci">albaGUILab()</div><div class="ttdef"><b>Definition:</b> <a href="albaGUILab_8h_source.html#l00036">albaGUILab.h:36</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>

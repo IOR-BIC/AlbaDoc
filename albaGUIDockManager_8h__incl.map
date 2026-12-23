@@ -1,11 +1,16 @@
 <map id="albaGUIDockManager.h" name="albaGUIDockManager.h">
-<area shape="rect" id="node1" title=" " alt="" coords="219,5,378,31"/>
-<area shape="rect" id="node2" href="$albaDefines_8h.html" title=" " alt="" coords="249,79,349,104"/>
-<area shape="rect" id="node3" title=" " alt="" coords="5,152,64,177"/>
-<area shape="rect" id="node4" title=" " alt="" coords="89,152,154,177"/>
-<area shape="rect" id="node5" title=" " alt="" coords="179,152,245,177"/>
-<area shape="rect" id="node6" title=" " alt="" coords="269,152,328,177"/>
-<area shape="rect" id="node7" title=" " alt="" coords="352,152,421,177"/>
-<area shape="rect" id="node8" title=" " alt="" coords="446,152,557,177"/>
-<area shape="rect" id="node9" href="$albaIncludeWX_8h.html" title=" " alt="" coords="581,152,699,177"/>
+<area shape="rect" id="node1" title=" " alt="" coords="394,5,553,31"/>
+<area shape="rect" id="node2" href="$albaDefines_8h.html" title=" " alt="" coords="375,152,475,177"/>
+<area shape="rect" id="node13" href="$albaIncludeWX_8h.html" title=" " alt="" coords="463,79,582,104"/>
+<area shape="rect" id="node3" title=" " alt="" coords="5,225,75,251"/>
+<area shape="rect" id="node4" title=" " alt="" coords="99,225,157,251"/>
+<area shape="rect" id="node5" title=" " alt="" coords="181,225,240,251"/>
+<area shape="rect" id="node6" title=" " alt="" coords="264,225,325,251"/>
+<area shape="rect" id="node7" title=" " alt="" coords="349,225,413,251"/>
+<area shape="rect" id="node8" title=" " alt="" coords="438,225,503,251"/>
+<area shape="rect" id="node9" title=" " alt="" coords="528,225,595,251"/>
+<area shape="rect" id="node10" title=" " alt="" coords="619,225,677,251"/>
+<area shape="rect" id="node11" title=" " alt="" coords="701,225,771,251"/>
+<area shape="rect" id="node12" title=" " alt="" coords="795,225,906,251"/>
+<area shape="rect" id="node14" title=" " alt="" coords="500,152,569,177"/>
 </map>

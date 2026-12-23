@@ -1,13 +1,13 @@
 <map id="albaLightKit" name="albaLightKit">
-<area shape="rect" id="node1" title=" " alt="" coords="837,223,928,248"/>
-<area shape="rect" id="node2" href="$classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="127,135,225,160"/>
-<area shape="rect" id="node4" href="$classalbaGUIButton.html" title="albaGUIButton inherit from wxButton." alt="" coords="344,223,451,248"/>
-<area shape="rect" id="node7" href="$classalbaGUI.html" title="albaGUI is a panel with function to easily create GUI." alt="" coords="363,77,431,103"/>
-<area shape="rect" id="node3" title=" " alt="" coords="556,284,677,309"/>
-<area shape="rect" id="node5" title=" " alt="" coords="138,235,214,260"/>
-<area shape="rect" id="node6" href="$classalbaGUIListBox.html" title="albaGUIListBox &#45; list of strings created by albaGUI::ListBox, which owns it." alt="" coords="561,105,673,131"/>
-<area shape="rect" id="node8" href="$classalbaGUIPanel.html" title="class name: albaGUIPanel Inherits directly from wxPanel and adds the pointer to the next panel" alt="" coords="125,44,227,69"/>
-<area shape="rect" id="node9" title=" " alt="" coords="5,44,76,69"/>
-<area shape="rect" id="node10" href="$classalbaLightKit_1_1LightItem.html" title=" " alt="" coords="541,333,692,359"/>
-<area shape="rect" id="node11" href="$classalbaColor.html" title="albaColor is a class representing an RGBA color:" alt="" coords="579,383,655,408"/>
+<area shape="rect" id="node1" title=" " alt="" coords="804,191,895,217"/>
+<area shape="rect" id="node2" href="$classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="5,158,103,183"/>
+<area shape="rect" id="node4" href="$classalbaGUIButton.html" title="albaGUIButton inherit from wxButton." alt="" coords="272,38,379,63"/>
+<area shape="rect" id="node7" href="$classalbaGUI.html" title="albaGUI is a panel with function to easily create GUI." alt="" coords="291,219,359,245"/>
+<area shape="rect" id="node3" title=" " alt="" coords="523,90,644,115"/>
+<area shape="rect" id="node5" title=" " alt="" coords="16,38,92,63"/>
+<area shape="rect" id="node6" href="$classalbaGUIListBox.html" title="albaGUIListBox &#45; list of strings created by albaGUI::ListBox, which owns it." alt="" coords="527,191,639,217"/>
+<area shape="rect" id="node8" href="$classalbaColor.html" title="albaColor is a class representing an RGBA color:" alt="" coords="16,319,92,345"/>
+<area shape="rect" id="node9" href="$classalbaLightKit_1_1LightItem.html" title=" " alt="" coords="508,371,659,397"/>
+<area shape="rect" id="node10" href="$classalbaString.html" title="albaString &#45; performs common string operations on c&#45;strings." alt="" coords="285,433,365,458"/>
+<area shape="rect" id="node11" href="$classalbaBase.html" title="albaBase &#45; the pourpose of this class is just to groups utilities classes" alt="" coords="16,433,92,458"/>
 </map>

@@ -49,7 +49,9 @@
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
-<a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#pro-methods">Protected Member Functions</a> &#124;
+<a href="#pro-attribs">Protected Attributes</a> &#124;
+<a href="#friends">Friends</a> &#124;
 <a href="classalbaGUIDialog-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">albaGUIDialog Class Reference</div></div>
 </div><!--header-->
@@ -61,19 +63,17 @@ Inheritance diagram for albaGUIDialog:</div>
 <div class="dyncontent">
 <div class="center"><img src="classalbaGUIDialog__inherit__graph.png" border="0" usemap="#aalbaGUIDialog_inherit__map" alt="Inheritance graph"/></div>
 <map name="aalbaGUIDialog_inherit__map" id="aalbaGUIDialog_inherit__map">
-<area shape="rect" title="albaGUIDialog is the base class for albaDialogs." alt="" coords="175,203,279,228"/>
+<area shape="rect" title="albaGUIDialog is the base class for albaDialogs." alt="" coords="175,179,279,204"/>
 <area shape="rect" href="classalbaGUIDialogAskAndRemember.html" title="albaGUIDialogAskAndRemember &#45; a dialog widget with a find VME GUI." alt="" coords="330,5,543,31"/>
 <area shape="rect" href="classalbaGUIDialogFindVme.html" title="albaGUIDialogFindVme &#45; a dialog widget with a find VME GUI." alt="" coords="359,55,515,80"/>
 <area shape="rect" href="classalbaGUIDialogLogin.html" title="albaGUIDialogLogin &#45; a dialog widget with a find VME GUI." alt="" coords="369,104,504,129"/>
 <area shape="rect" href="classalbaGUIDialogPreview.html" title="albaGUIDialogPreview &#45; a dialog widget with a render window." alt="" coords="363,153,511,179"/>
-<area shape="rect" href="classalbaGUIDialogProsthesisSelection.html" title=" " alt="" coords="327,203,547,228"/>
-<area shape="rect" href="classalbaGUIDialogTransferFunction2D.html" title="This dialog is used to define a 2D transfer function to make a volume Ray Cast." alt="" coords="329,252,545,277"/>
-<area shape="rect" href="classalbaGUIDialogWarnAndSkipOthers.html" title="albaGUIDialogWarnAndSkipOthers &#45; a dialog widget for warning and remember" alt="" coords="345,302,529,342"/>
-<area shape="rect" href="classalbaGUILutHistogramEditor.html" title=" " alt="" coords="347,367,526,392"/>
-<area shape="rect" href="classalbaGUIVMEChooser.html" title="Display a modal dialog filled with a vme tree and return the choosed vme." alt="" coords="364,416,509,441"/>
-<area shape="rect" title=" " alt="" coords="29,153,103,179"/>
-<area shape="rect" href="classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="17,203,115,228"/>
-<area shape="rect" title=" " alt="" coords="5,252,127,277"/>
+<area shape="rect" href="classalbaGUIDialogProsthesisSelection.html" title="Dialog to choose a prosthesis of the prostheses database: ShowModal returns albaDIALOG_OK when it is ..." alt="" coords="327,203,547,228"/>
+<area shape="rect" href="classalbaGUIDialogWarnAndSkipOthers.html" title="albaGUIDialogWarnAndSkipOthers &#45; a dialog widget for warning and remember" alt="" coords="345,253,529,293"/>
+<area shape="rect" href="classalbaGUILutHistogramEditor.html" title=" " alt="" coords="347,317,526,343"/>
+<area shape="rect" href="classalbaGUIVMEChooser.html" title="Display a modal dialog filled with a vme tree and return the choosed vme." alt="" coords="364,367,509,392"/>
+<area shape="rect" href="classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="17,153,115,179"/>
+<area shape="rect" title=" " alt="" coords="5,203,127,228"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <div class="dynheader">
@@ -81,53 +81,66 @@ Collaboration diagram for albaGUIDialog:</div>
 <div class="dyncontent">
 <div class="center"><img src="classalbaGUIDialog__coll__graph.png" border="0" usemap="#aalbaGUIDialog_coll__map" alt="Collaboration graph"/></div>
 <map name="aalbaGUIDialog_coll__map" id="aalbaGUIDialog_coll__map">
-<area shape="rect" title="albaGUIDialog is the base class for albaDialogs." alt="" coords="100,93,204,119"/>
-<area shape="rect" title=" " alt="" coords="5,5,80,31"/>
-<area shape="rect" href="classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="105,5,202,31"/>
-<area shape="rect" title=" " alt="" coords="226,5,347,31"/>
+<area shape="rect" title="albaGUIDialog is the base class for albaDialogs." alt="" coords="46,93,150,119"/>
+<area shape="rect" href="classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="5,5,103,31"/>
+<area shape="rect" title=" " alt="" coords="127,5,248,31"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ad062384f5098cbae32f4108994153013"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#ad062384f5098cbae32f4108994153013">albaGUIDialog</a> (const wxString &amp;title, long style=<a class="el" href="albaGUIDialog_8h.html#a4117bfa873b653d00ac3d72242fe6c6cade098dbf0c69f6addd54345813c98868">albaCLOSEWINDOW</a>|<a class="el" href="albaGUIDialog_8h.html#a4117bfa873b653d00ac3d72242fe6c6ca491d1fb91e2c09362631cc1a98309fdf">albaRESIZABLE</a>|<a class="el" href="albaGUIDialog_8h.html#a4117bfa873b653d00ac3d72242fe6c6ca5cb80184dff5389ff1dd5f0ac5b52090">albaCLOSE</a>, <a class="el" href="classalbaObserver.html">albaObserver</a> *listener=NULL)</td></tr>
-<tr class="separator:ad062384f5098cbae32f4108994153013"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad2513cf5270a874837db3a5a397845c1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#ad2513cf5270a874837db3a5a397845c1">albaGUIDialog</a> (const <a class="el" href="classalbaString.html">albaString</a> &amp;title, long style=<a class="el" href="albaGUIDialog_8h.html#a4117bfa873b653d00ac3d72242fe6c6cade098dbf0c69f6addd54345813c98868">albaCLOSEWINDOW</a>|<a class="el" href="albaGUIDialog_8h.html#a4117bfa873b653d00ac3d72242fe6c6ca491d1fb91e2c09362631cc1a98309fdf">albaRESIZABLE</a>|<a class="el" href="albaGUIDialog_8h.html#a4117bfa873b653d00ac3d72242fe6c6ca5cb80184dff5389ff1dd5f0ac5b52090">albaCLOSE</a>, <a class="el" href="classalbaObserver.html">albaObserver</a> *listener=NULL)</td></tr>
+<tr class="separator:ad2513cf5270a874837db3a5a397845c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac70a26acdb96114b31d7001491745cbd"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#ac70a26acdb96114b31d7001491745cbd">~albaGUIDialog</a> ()</td></tr>
 <tr class="separator:ac70a26acdb96114b31d7001491745cbd"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a839352abaabac85753eb266755af3168"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a839352abaabac85753eb266755af3168">SetListener</a> (<a class="el" href="classalbaObserver.html">albaObserver</a> *listener)</td></tr>
 <tr class="separator:a839352abaabac85753eb266755af3168"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6cf152ffdd9567ac2e620d9a82bbda2c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a6cf152ffdd9567ac2e620d9a82bbda2c">OnEvent</a> (<a class="el" href="classalbaEventBase.html">albaEventBase</a> *alba_event)</td></tr>
-<tr class="separator:a6cf152ffdd9567ac2e620d9a82bbda2c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a920ebb513ac0b0cab6487b35b5414634"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a920ebb513ac0b0cab6487b35b5414634">Add</a> (wxWindow *window, int option=0, int flag=wxEXPAND, int border=0)</td></tr>
-<tr class="separator:a920ebb513ac0b0cab6487b35b5414634"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0c4904cbc8cfcb5f81f16cc2ff01e2e0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a0c4904cbc8cfcb5f81f16cc2ff01e2e0">Add</a> (<a class="el" href="classalbaGUI.html">albaGUI</a> *window, int option=0, int flag=wxEXPAND, int border=0)</td></tr>
-<tr class="separator:a0c4904cbc8cfcb5f81f16cc2ff01e2e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a72f73980eedf4080f71841a0393aa826"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a72f73980eedf4080f71841a0393aa826">Add</a> (wxSizer *sizer, int option=0, int flag=wxEXPAND, int border=0)</td></tr>
-<tr class="separator:a72f73980eedf4080f71841a0393aa826"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2e85440325c5ff11796da8e9cb243d32"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a2e85440325c5ff11796da8e9cb243d32">Remove</a> (wxWindow *window)</td></tr>
-<tr class="separator:a2e85440325c5ff11796da8e9cb243d32"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1cf8c73bd1c15645b980b04a52fa1af3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a1cf8c73bd1c15645b980b04a52fa1af3">Remove</a> (wxSizer *sizer)</td></tr>
-<tr class="separator:a1cf8c73bd1c15645b980b04a52fa1af3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abdb6284e72ff6f5eb34bed2671a9cb22"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaObserver.html">albaObserver</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#abdb6284e72ff6f5eb34bed2671a9cb22">GetListener</a> ()</td></tr>
+<tr class="separator:abdb6284e72ff6f5eb34bed2671a9cb22"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c040d47c3c1d6cea08be8785a0f9214"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a5c040d47c3c1d6cea08be8785a0f9214">OnEvent</a> (<a class="el" href="classalbaEventBase.html">albaEventBase</a> *alba_event)</td></tr>
+<tr class="separator:a5c040d47c3c1d6cea08be8785a0f9214"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49551efa64f2de6344dd8f1f12e27229"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a49551efa64f2de6344dd8f1f12e27229">Add</a> (<a class="el" href="classalbaGUI.html">albaGUI</a> *gui, int proportion=0)</td></tr>
+<tr class="separator:a49551efa64f2de6344dd8f1f12e27229"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a266cb5e5637eca4954385efa4b06406e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a266cb5e5637eca4954385efa4b06406e">AddView</a> (<a class="el" href="classalbaView.html">albaView</a> *view, <a class="el" href="classalbaGUI.html">albaGUI</a> *underView=NULL, <a class="el" href="classalbaGUI.html">albaGUI</a> *sidePanel=NULL)</td></tr>
+<tr class="separator:a266cb5e5637eca4954385efa4b06406e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a53221d7d7bafea236547d30ca62aa33f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a53221d7d7bafea236547d30ca62aa33f">AddRWI</a> (<a class="el" href="classalbaRWI.html">albaRWI</a> *rwi, <a class="el" href="classalbaGUI.html">albaGUI</a> *underRWI=NULL, <a class="el" href="classalbaGUI.html">albaGUI</a> *sidePanel=NULL)</td></tr>
+<tr class="separator:a53221d7d7bafea236547d30ca62aa33f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2c5df3f6536a3c078825f2d1cb7eaf8c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a2c5df3f6536a3c078825f2d1cb7eaf8c">AddUnderRWI</a> (<a class="el" href="classalbaGUI.html">albaGUI</a> *gui)</td></tr>
+<tr class="separator:a2c5df3f6536a3c078825f2d1cb7eaf8c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae4c974226f744149b69f00fdfa9516dc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#ae4c974226f744149b69f00fdfa9516dc">SetTitle</a> (const <a class="el" href="classalbaString.html">albaString</a> &amp;title)</td></tr>
+<tr class="separator:ae4c974226f744149b69f00fdfa9516dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae25ace1516a195da18a4d5af7211a26a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#ae25ace1516a195da18a4d5af7211a26a">SetIcon</a> (const char *const *xpm)</td></tr>
+<tr class="separator:ae25ace1516a195da18a4d5af7211a26a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a722dfcbafa982379de5b9d70efdaf688"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a722dfcbafa982379de5b9d70efdaf688">SetDialogSize</a> (int width, int height)</td></tr>
 <tr class="separator:a722dfcbafa982379de5b9d70efdaf688"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a36e727909e66801d5908753f89c56eb0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a36e727909e66801d5908753f89c56eb0">SetMinSize</a> (int width, int height)</td></tr>
+<tr class="separator:a36e727909e66801d5908753f89c56eb0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6c0db0a3dc354d51cbce611c49d8f7b7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a6c0db0a3dc354d51cbce611c49d8f7b7">SetSize</a> (int width, int height)</td></tr>
+<tr class="separator:a6c0db0a3dc354d51cbce611c49d8f7b7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaf463bdbb7b755d750768bfa6e55f6c0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#aaf463bdbb7b755d750768bfa6e55f6c0">GetSize</a> (int *width, int *height)</td></tr>
+<tr class="separator:aaf463bdbb7b755d750768bfa6e55f6c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a36b340b9764830a4993c2e7362739174"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a36b340b9764830a4993c2e7362739174">Fit</a> ()</td></tr>
+<tr class="separator:a36b340b9764830a4993c2e7362739174"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5e962d31c408c17058fac5786b0d6f6d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a5e962d31c408c17058fac5786b0d6f6d">Update</a> ()</td></tr>
+<tr class="separator:a5e962d31c408c17058fac5786b0d6f6d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8ec30d6acf0325f9d20618d4cb9a1340"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a8ec30d6acf0325f9d20618d4cb9a1340">ShowModal</a> ()</td></tr>
 <tr class="separator:a8ec30d6acf0325f9d20618d4cb9a1340"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a63b77b4e01650094f82cddd91e045acb"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a63b77b4e01650094f82cddd91e045acb">Show</a> (bool show=true)</td></tr>
+<tr class="separator:a63b77b4e01650094f82cddd91e045acb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a883b153f4593dac78ed7e3114e68fb08"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a883b153f4593dac78ed7e3114e68fb08">Hide</a> ()</td></tr>
+<tr class="separator:a883b153f4593dac78ed7e3114e68fb08"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a17acd588581509c2c216f18a95c04c99"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a17acd588581509c2c216f18a95c04c99">IsShown</a> ()</td></tr>
+<tr class="separator:a17acd588581509c2c216f18a95c04c99"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a68aa81f0aafe8a30058444bc5030b20e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a68aa81f0aafe8a30058444bc5030b20e">Close</a> ()</td></tr>
+<tr class="separator:a68aa81f0aafe8a30058444bc5030b20e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abcbf602d3edc15e2a14065723f05e91e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#abcbf602d3edc15e2a14065723f05e91e">EndModal</a> (<a class="el" href="albaGUIDialog_8h.html#aee900226d7f7a66ee28370f6443b2a7c">DIALOG_RESULTS</a> result)</td></tr>
+<tr class="separator:abcbf602d3edc15e2a14065723f05e91e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a23319803f235b097d23bfbcd2b17249a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a23319803f235b097d23bfbcd2b17249a">EnableOk</a> (bool enable)</td></tr>
 <tr class="separator:a23319803f235b097d23bfbcd2b17249a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9edbc74d3bae9cbafd336fc86ea99b28"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a9edbc74d3bae9cbafd336fc86ea99b28">EnableCancel</a> (bool enable)</td></tr>
 <tr class="separator:a9edbc74d3bae9cbafd336fc86ea99b28"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aee315f1ac1f5cdf8adbf0cc7aacc74b6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#aee315f1ac1f5cdf8adbf0cc7aacc74b6">EnableClose</a> (bool enable)</td></tr>
 <tr class="separator:aee315f1ac1f5cdf8adbf0cc7aacc74b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a246dcbbe662cb18376c52d5180c9d87b"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a246dcbbe662cb18376c52d5180c9d87b">WXSetInitialFittingClientSize</a> (int flags, wxSizer *sizer=NULL)</td></tr>
-<tr class="separator:a246dcbbe662cb18376c52d5180c9d87b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab9373258f4fc43e97b50a16dc379c252"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#ab9373258f4fc43e97b50a16dc379c252">OnOK</a> (wxCommandEvent &amp;event)</td></tr>
-<tr class="separator:ab9373258f4fc43e97b50a16dc379c252"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5458b6c0b2518806bfa34ca0401cec19"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a5458b6c0b2518806bfa34ca0401cec19">OnCancel</a> (wxCommandEvent &amp;event)</td></tr>
-<tr class="separator:a5458b6c0b2518806bfa34ca0401cec19"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a19778e239f3c669d94c012095f92f48b"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a19778e239f3c669d94c012095f92f48b">OnCloseWindow</a> (wxCloseEvent &amp;event)</td></tr>
-<tr class="separator:a19778e239f3c669d94c012095f92f48b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab26eca7a424fdbf9b7a3500099f79007"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#ab26eca7a424fdbf9b7a3500099f79007">OnSize</a> (wxSizeEvent &amp;event)</td></tr>
-<tr class="separator:ab26eca7a424fdbf9b7a3500099f79007"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classalbaObserver"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classalbaObserver')"><img src="closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="classalbaObserver.html">albaObserver</a></td></tr>
 <tr class="memitem:a40b13c1b4db21e454766fe04c0ccd926 inherit pub_methods_classalbaObserver"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaObserver.html#a40b13c1b4db21e454766fe04c0ccd926">albaObserver</a> ()</td></tr>
 <tr class="separator:a40b13c1b4db21e454766fe04c0ccd926 inherit pub_methods_classalbaObserver"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -136,37 +149,48 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a5a166f2c27972abbcb856dcc97e54512 inherit pub_methods_classalbaObserver"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaObserver.html#a5a166f2c27972abbcb856dcc97e54512">OnEvent</a> (<a class="el" href="classalbaEventBase.html">albaEventBase</a> *e)=0</td></tr>
 <tr class="separator:a5a166f2c27972abbcb856dcc97e54512 inherit pub_methods_classalbaObserver"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
-Public Attributes</h2></td></tr>
-<tr class="memitem:a6c98dbaeb9ba98bd5400debd5d61ed61"><td class="memItemLeft" align="right" valign="top">wxBoxSizer *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a6c98dbaeb9ba98bd5400debd5d61ed61">m_GuiSizer</a></td></tr>
-<tr class="separator:a6c98dbaeb9ba98bd5400debd5d61ed61"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abd879677d53692649bd3191fe81cc58f"><td class="memItemLeft" align="right" valign="top">wxBoxSizer *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#abd879677d53692649bd3191fe81cc58f">m_ButtonsSizer</a></td></tr>
-<tr class="separator:abd879677d53692649bd3191fe81cc58f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a09c9efa93e95ca0b726dead82cfdbfe3"><td class="memItemLeft" align="right" valign="top">wxBoxSizer *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a09c9efa93e95ca0b726dead82cfdbfe3">m_DialogSizer</a></td></tr>
-<tr class="separator:a09c9efa93e95ca0b726dead82cfdbfe3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab182acb9c955d665dc5630ef800a2a26"><td class="memItemLeft" align="right" valign="top">wxButton *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#ab182acb9c955d665dc5630ef800a2a26">m_OkButton</a></td></tr>
-<tr class="separator:ab182acb9c955d665dc5630ef800a2a26"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac1ab8381307daacb17a018762ecd2451"><td class="memItemLeft" align="right" valign="top">wxButton *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#ac1ab8381307daacb17a018762ecd2451">m_CancelButton</a></td></tr>
-<tr class="separator:ac1ab8381307daacb17a018762ecd2451"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5fd813d84e6a243af7b7a109d709370d"><td class="memItemLeft" align="right" valign="top">wxButton *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a5fd813d84e6a243af7b7a109d709370d">m_CloseButton</a></td></tr>
-<tr class="separator:a5fd813d84e6a243af7b7a109d709370d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
+Protected Member Functions</h2></td></tr>
+<tr class="memitem:a012a5159d754ace427537ea2f08094d9"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a012a5159d754ace427537ea2f08094d9">OnOK</a> ()</td></tr>
+<tr class="separator:a012a5159d754ace427537ea2f08094d9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7a94c70436f3c2a31ef09bfccd5f6384"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a7a94c70436f3c2a31ef09bfccd5f6384">OnCancel</a> ()</td></tr>
+<tr class="separator:a7a94c70436f3c2a31ef09bfccd5f6384"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac0018b3dfc73f815061a81394dd6e44e"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#ac0018b3dfc73f815061a81394dd6e44e">OnClose</a> ()</td></tr>
+<tr class="separator:ac0018b3dfc73f815061a81394dd6e44e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a580cd137630bc43b83d01529ca7a3bca"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a580cd137630bc43b83d01529ca7a3bca">OnSize</a> (int width, int height)</td></tr>
+<tr class="separator:a580cd137630bc43b83d01529ca7a3bca"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
+Protected Attributes</h2></td></tr>
 <tr class="memitem:a6b4d5474da14b32dbe87596e371bd692"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaObserver.html">albaObserver</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a6b4d5474da14b32dbe87596e371bd692">m_Listener</a></td></tr>
 <tr class="separator:a6b4d5474da14b32dbe87596e371bd692"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="friends" name="friends"></a>
+Friends</h2></td></tr>
+<tr class="memitem:a6fe58075b8a208255841e71670745a5c"><td class="memItemLeft" align="right" valign="top">class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a6fe58075b8a208255841e71670745a5c">albaGUIDialogWX</a></td></tr>
+<tr class="separator:a6fe58075b8a208255841e71670745a5c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5b23dbf726cbb4d3503b81f136de6819"><td class="memItemLeft" align="right" valign="top">ALBA_EXPORT wxDialog *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a5b23dbf726cbb4d3503b81f136de6819">albaGUIWindow</a> (<a class="el" href="classalbaGUIDialog.html">albaGUIDialog</a> *dialog)</td></tr>
+<tr class="separator:a5b23dbf726cbb4d3503b81f136de6819"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0fe6547b23ef5b246af05ac3aca06e73"><td class="memItemLeft" align="right" valign="top">ALBA_EXPORT void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a0fe6547b23ef5b246af05ac3aca06e73">albaGUIAddWindow</a> (<a class="el" href="classalbaGUIDialog.html">albaGUIDialog</a> *dialog, wxWindow *window, int proportion, int flag, int border)</td></tr>
+<tr class="separator:a0fe6547b23ef5b246af05ac3aca06e73"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a771b8d5262ee7df54f8160d90b8f9bb2"><td class="memItemLeft" align="right" valign="top">ALBA_EXPORT void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#a771b8d5262ee7df54f8160d90b8f9bb2">albaGUIAddSizer</a> (<a class="el" href="classalbaGUIDialog.html">albaGUIDialog</a> *dialog, wxSizer *sizer, int proportion, int flag, int border)</td></tr>
+<tr class="separator:a771b8d5262ee7df54f8160d90b8f9bb2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad7ebab9de9ce651cea66b1e13c898e1a"><td class="memItemLeft" align="right" valign="top">ALBA_EXPORT void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIDialog.html#ad7ebab9de9ce651cea66b1e13c898e1a">albaGUIAddRenderWindow</a> (<a class="el" href="classalbaGUIDialog.html">albaGUIDialog</a> *dialog, wxWindow *window, <a class="el" href="classalbaGUI.html">albaGUI</a> *under, <a class="el" href="classalbaGUI.html">albaGUI</a> *sidePanel)</td></tr>
+<tr class="separator:ad7ebab9de9ce651cea66b1e13c898e1a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p ><a class="el" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs.">albaGUIDialog</a> is the base class for albaDialogs. </p>
 <p ><a class="el" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs.">albaGUIDialog</a> can be constructed on the Stack as well as on the Heap ex1: {<a class="el" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs.">albaGUIDialog</a> dlg("foo"); dlg.ShowModal();} ex2: {albaGUIDialog* dlg = new <a class="el" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs.">albaGUIDialog</a>("foo"); dlg-&gt;<a class="el" href="classalbaGUIDialog.html#a8ec30d6acf0325f9d20618d4cb9a1340" title="Show the dialog and wait until it is closed; return albaDIALOG_OK or albaDIALOG_CANCEL.">ShowModal()</a>; <a class="el" href="albaDefines_8h.html#acc1ce4825a10ea07fd927cbac79867b8" title="delete a new() allocated object">cppDEL(dlg)</a>;}</p>
 <p >depending on the flag passed as the "Style" parameter <a class="el" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs.">albaGUIDialog</a> can be resizable or not, have a close button on the frame or nor, have an ok and/or cancel and/or close button.</p>
-<p >The Close button have the same behaviour of the Button on the Dialog Frame, both of them call wxWindow::Close(), wich in turn call wx::CloseWindow(), &ndash; that you can redefine &ndash; the default for CloseWindow is to call <a class="el" href="classalbaGUIDialog.html#a5458b6c0b2518806bfa34ca0401cec19" title="Virtual functions called to terminate ShowModal - these can be redefined without providing the Event ...">OnCancel()</a>.</p>
-<p ><a class="el" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs.">albaGUIDialog</a> is meant do be "Modal", to create non-modal Dialogs use a wxFrame instead.</p>
-<p >The Layout of the Dialog is managed using "Sizers", user widget or sizer can be added calling the "Add" member function.</p>
+<p >The Close button has the same behaviour of the button on the dialog frame: both call <a class="el" href="classalbaGUIDialog.html#ac0018b3dfc73f815061a81394dd6e44e" title="Called by the close button and by the close button of the window frame: hide the dialog,...">OnClose()</a>. The ok and cancel buttons, and the ID_GUI_OK and ID_GUI_CANCEL events of a gui placed on the dialog, call <a class="el" href="classalbaGUIDialog.html#a012a5159d754ace427537ea2f08094d9" title="Called by the ok button and by ID_GUI_OK: hide the dialog, ShowModal returns albaDIALOG_OK.">OnOK()</a> and <a class="el" href="classalbaGUIDialog.html#a7a94c70436f3c2a31ef09bfccd5f6384" title="Called by the cancel button and by ID_GUI_CANCEL: hide the dialog, ShowModal returns albaDIALOG_CANCE...">OnCancel()</a>. A derived dialog can redefine them.</p>
+<p >The dialog contents are <a class="el" href="classalbaGUI.html" title="albaGUI is a panel with function to easily create GUI.">albaGUI</a>, views and render windows, added with Add, AddView and AddRWI: the dialog has no widget of the GUI library in its interface.</p>
 <p >It is possible to place a <a class="el" href="classalbaGUI.html" title="albaGUI is a panel with function to easily create GUI.">albaGUI</a> on an <a class="el" href="classalbaGUIDialog.html" title="albaGUIDialog is the base class for albaDialogs.">albaGUIDialog</a> (call Add). Normally a <a class="el" href="classalbaGUI.html" title="albaGUI is a panel with function to easily create GUI.">albaGUI</a> send event to it's creator, but if you place an OkCancel button on the Gui, to be able to close the Dialog, then events from the Gui must go first to the Dialog. Example: -create GUI -Create Dialog -Dialog Add GUI -Gui SetListener Dialog -Dialog SetListener Me</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="classalbaGUIDialogPreview.html" title="albaGUIDialogPreview - a dialog widget with a render window.">albaGUIDialogPreview</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00082">82</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00086">86</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="ad062384f5098cbae32f4108994153013" name="ad062384f5098cbae32f4108994153013"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad062384f5098cbae32f4108994153013">&#9670;&#160;</a></span>albaGUIDialog()</h2>
+<a id="ad2513cf5270a874837db3a5a397845c1" name="ad2513cf5270a874837db3a5a397845c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2513cf5270a874837db3a5a397845c1">&#9670;&#160;</a></span>albaGUIDialog()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -174,7 +198,7 @@ Public Attributes</h2></td></tr>
         <tr>
           <td class="memname">albaGUIDialog::albaGUIDialog </td>
           <td>(</td>
-          <td class="paramtype">const wxString &amp;&#160;</td>
+          <td class="paramtype">const <a class="el" href="classalbaString.html">albaString</a> &amp;&#160;</td>
           <td class="paramname"><em>title</em>, </td>
         </tr>
         <tr>
@@ -249,12 +273,12 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00087">87</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00092">92</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 </div>
 </div>
-<a id="a6cf152ffdd9567ac2e620d9a82bbda2c" name="a6cf152ffdd9567ac2e620d9a82bbda2c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6cf152ffdd9567ac2e620d9a82bbda2c">&#9670;&#160;</a></span>OnEvent()</h2>
+<a id="abdb6284e72ff6f5eb34bed2671a9cb22" name="abdb6284e72ff6f5eb34bed2671a9cb22"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abdb6284e72ff6f5eb34bed2671a9cb22">&#9670;&#160;</a></span>GetListener()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -263,7 +287,34 @@ Public Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void albaGUIDialog::OnEvent </td>
+          <td class="memname"><a class="el" href="classalbaObserver.html">albaObserver</a> * albaGUIDialog::GetListener </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00093">93</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+
+</div>
+</div>
+<a id="a5c040d47c3c1d6cea08be8785a0f9214" name="a5c040d47c3c1d6cea08be8785a0f9214"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c040d47c3c1d6cea08be8785a0f9214">&#9670;&#160;</a></span>OnEvent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void albaGUIDialog::OnEvent </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="classalbaEventBase.html">albaEventBase</a> *&#160;</td>
           <td class="paramname"><em>e</em></td><td>)</td>
@@ -281,96 +332,27 @@ Public Attributes</h2></td></tr>
 
 <p>Implements <a class="el" href="classalbaObserver.html#a5a166f2c27972abbcb856dcc97e54512">albaObserver</a>.</p>
 
-<p>Reimplemented in <a class="el" href="classalbaGUIDialogFindVme.html#a9155279274affe3f37dbf03d7a7833f9">albaGUIDialogFindVme</a>, <a class="el" href="classalbaGUIDialogLogin.html#a6c860d3df01d891bcbc602356d072754">albaGUIDialogLogin</a>, <a class="el" href="classalbaGUIDialogProsthesisSelection.html#a603c9438d337cfa6ebb34d8f47002c90">albaGUIDialogProsthesisSelection</a>, <a class="el" href="classalbaGUIDialogTransferFunction2D.html#acc395ff155672b510f7c534b99ff0c5f">albaGUIDialogTransferFunction2D</a>, <a class="el" href="classalbaGUILutHistogramEditor.html#a9550b647f13acaf7d3cbc2440fb8b2e4">albaGUILutHistogramEditor</a>, and <a class="el" href="classalbaGUIVMEChooser.html#a752dc573f549dd3b6c1253c08b263439">albaGUIVMEChooser</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="albaGUIDialogTransferFunction2D_8h_source.html#l00093">albaGUIDialogTransferFunction2D::OnCommand()</a>.</p>
+<p>Reimplemented in <a class="el" href="classalbaGUIDialogFindVme.html#a9155279274affe3f37dbf03d7a7833f9">albaGUIDialogFindVme</a>, <a class="el" href="classalbaGUIDialogLogin.html#a6c860d3df01d891bcbc602356d072754">albaGUIDialogLogin</a>, <a class="el" href="classalbaGUIDialogProsthesisSelection.html#a4603a47a3e39c2317867564d5043fdbf">albaGUIDialogProsthesisSelection</a>, <a class="el" href="classalbaGUILutHistogramEditor.html#a9550b647f13acaf7d3cbc2440fb8b2e4">albaGUILutHistogramEditor</a>, and <a class="el" href="classalbaGUIVMEChooser.html#a752dc573f549dd3b6c1253c08b263439">albaGUIVMEChooser</a>.</p>
 
 </div>
 </div>
-<a id="a920ebb513ac0b0cab6487b35b5414634" name="a920ebb513ac0b0cab6487b35b5414634"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a920ebb513ac0b0cab6487b35b5414634">&#9670;&#160;</a></span>Add() <span class="overload">[1/3]</span></h2>
+<a id="a49551efa64f2de6344dd8f1f12e27229" name="a49551efa64f2de6344dd8f1f12e27229"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49551efa64f2de6344dd8f1f12e27229">&#9670;&#160;</a></span>Add()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void albaGUIDialog::Add </td>
-          <td>(</td>
-          <td class="paramtype">wxWindow *&#160;</td>
-          <td class="paramname"><em>window</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int&#160;</td>
-          <td class="paramname"><em>option</em> = <code>0</code>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int&#160;</td>
-          <td class="paramname"><em>flag</em> = <code>wxEXPAND</code>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int&#160;</td>
-          <td class="paramname"><em>border</em> = <code>0</code>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Add a widget to the dialog. </p>
-
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00091">91</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
-
-</div>
-</div>
-<a id="a0c4904cbc8cfcb5f81f16cc2ff01e2e0" name="a0c4904cbc8cfcb5f81f16cc2ff01e2e0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0c4904cbc8cfcb5f81f16cc2ff01e2e0">&#9670;&#160;</a></span>Add() <span class="overload">[2/3]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void albaGUIDialog::Add </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="classalbaGUI.html">albaGUI</a> *&#160;</td>
-          <td class="paramname"><em>window</em>, </td>
+          <td class="paramname"><em>gui</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">int&#160;</td>
-          <td class="paramname"><em>option</em> = <code>0</code>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int&#160;</td>
-          <td class="paramname"><em>flag</em> = <code>wxEXPAND</code>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int&#160;</td>
-          <td class="paramname"><em>border</em> = <code>0</code>&#160;</td>
+          <td class="paramname"><em>proportion</em> = <code>0</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -378,64 +360,35 @@ Public Attributes</h2></td></tr>
           <td></td><td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
-<p>Add a <a class="el" href="classalbaGUI.html" title="albaGUI is a panel with function to easily create GUI.">albaGUI</a> to the dialog. </p>
-<p >TECH: this is to force the calling of the correct reparent, is not virtual in wxWindow </p>
-
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00094">94</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
-
-<p class="reference">References <a class="el" href="classalbaGUI.html#a0575e205b537b850c282aca47a059b7e">albaGUI::FitGui()</a>, and <a class="el" href="classalbaGUI.html#afd5b5484cd792a477f326c56f88674e7">albaGUI::Reparent()</a>.</p>
-<div class="dynheader">
-Here is the call graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><img src="classalbaGUIDialog_a0c4904cbc8cfcb5f81f16cc2ff01e2e0_cgraph.png" border="0" usemap="#aclassalbaGUIDialog_a0c4904cbc8cfcb5f81f16cc2ff01e2e0_cgraph" alt=""/></div>
-<map name="aclassalbaGUIDialog_a0c4904cbc8cfcb5f81f16cc2ff01e2e0_cgraph" id="aclassalbaGUIDialog_a0c4904cbc8cfcb5f81f16cc2ff01e2e0_cgraph">
-<area shape="rect" title="Add a albaGUI to the dialog." alt="" coords="5,31,140,56"/>
-<area shape="rect" href="classalbaGUI.html#a0575e205b537b850c282aca47a059b7e" title="Recalculate &#39;this&#39; Gui Size and MinSize considering the space required by the children widgets." alt="" coords="197,5,307,31"/>
-<area shape="rect" href="classalbaGUI.html#afd5b5484cd792a477f326c56f88674e7" title="place the GUI on a different parent, and perform the required Resize/Stretch/ and Show" alt="" coords="188,55,316,80"/>
-</map>
-</div>
+<p>Add a gui to the dialog, under the contents already added; a proportion &gt; 0 makes it take the free height. </p>
 
 </div>
 </div>
-<a id="a72f73980eedf4080f71841a0393aa826" name="a72f73980eedf4080f71841a0393aa826"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a72f73980eedf4080f71841a0393aa826">&#9670;&#160;</a></span>Add() <span class="overload">[3/3]</span></h2>
+<a id="a266cb5e5637eca4954385efa4b06406e" name="a266cb5e5637eca4954385efa4b06406e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a266cb5e5637eca4954385efa4b06406e">&#9670;&#160;</a></span>AddView()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void albaGUIDialog::Add </td>
+          <td class="memname">void albaGUIDialog::AddView </td>
           <td>(</td>
-          <td class="paramtype">wxSizer *&#160;</td>
-          <td class="paramname"><em>sizer</em>, </td>
+          <td class="paramtype"><a class="el" href="classalbaView.html">albaView</a> *&#160;</td>
+          <td class="paramname"><em>view</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int&#160;</td>
-          <td class="paramname"><em>option</em> = <code>0</code>, </td>
+          <td class="paramtype"><a class="el" href="classalbaGUI.html">albaGUI</a> *&#160;</td>
+          <td class="paramname"><em>underView</em> = <code>NULL</code>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int&#160;</td>
-          <td class="paramname"><em>flag</em> = <code>wxEXPAND</code>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int&#160;</td>
-          <td class="paramname"><em>border</em> = <code>0</code>&#160;</td>
+          <td class="paramtype"><a class="el" href="classalbaGUI.html">albaGUI</a> *&#160;</td>
+          <td class="paramname"><em>sidePanel</em> = <code>NULL</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -443,76 +396,107 @@ Here is the call graph for this function:</div>
           <td></td><td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
-<p>Add a sizer to the dialog. </p>
-
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00097">97</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p>Create the window of a view inside the dialog and add it, taking the free space. </p>
+<p >The gui underView, if given, goes under the view; the gui sidePanel, if given, at its right </p>
 
 </div>
 </div>
-<a id="a2e85440325c5ff11796da8e9cb243d32" name="a2e85440325c5ff11796da8e9cb243d32"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2e85440325c5ff11796da8e9cb243d32">&#9670;&#160;</a></span>Remove() <span class="overload">[1/2]</span></h2>
+<a id="a53221d7d7bafea236547d30ca62aa33f" name="a53221d7d7bafea236547d30ca62aa33f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a53221d7d7bafea236547d30ca62aa33f">&#9670;&#160;</a></span>AddRWI()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool albaGUIDialog::Remove </td>
+          <td class="memname">void albaGUIDialog::AddRWI </td>
           <td>(</td>
-          <td class="paramtype">wxWindow *&#160;</td>
-          <td class="paramname"><em>window</em></td><td>)</td>
+          <td class="paramtype"><a class="el" href="classalbaRWI.html">albaRWI</a> *&#160;</td>
+          <td class="paramname"><em>rwi</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype"><a class="el" href="classalbaGUI.html">albaGUI</a> *&#160;</td>
+          <td class="paramname"><em>underRWI</em> = <code>NULL</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classalbaGUI.html">albaGUI</a> *&#160;</td>
+          <td class="paramname"><em>sidePanel</em> = <code>NULL</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
-<p>Remove a widget from the dialog. </p>
-
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00100">100</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p>Add a render window to the dialog, taking the free space. </p>
+<p >The gui underRWI, if given, goes under it; the gui sidePanel, if given, at its right </p>
 
 </div>
 </div>
-<a id="a1cf8c73bd1c15645b980b04a52fa1af3" name="a1cf8c73bd1c15645b980b04a52fa1af3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1cf8c73bd1c15645b980b04a52fa1af3">&#9670;&#160;</a></span>Remove() <span class="overload">[2/2]</span></h2>
+<a id="a2c5df3f6536a3c078825f2d1cb7eaf8c" name="a2c5df3f6536a3c078825f2d1cb7eaf8c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c5df3f6536a3c078825f2d1cb7eaf8c">&#9670;&#160;</a></span>AddUnderRWI()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">bool albaGUIDialog::Remove </td>
+          <td class="memname">void albaGUIDialog::AddUnderRWI </td>
           <td>(</td>
-          <td class="paramtype">wxSizer *&#160;</td>
-          <td class="paramname"><em>sizer</em></td><td>)</td>
+          <td class="paramtype"><a class="el" href="classalbaGUI.html">albaGUI</a> *&#160;</td>
+          <td class="paramname"><em>gui</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
-<p>Remove a sizer from the dialog. </p>
+<p>Add a gui under the last view or render window added. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00103">103</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+</div>
+</div>
+<a id="ae4c974226f744149b69f00fdfa9516dc" name="ae4c974226f744149b69f00fdfa9516dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4c974226f744149b69f00fdfa9516dc">&#9670;&#160;</a></span>SetTitle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIDialog::SetTitle </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classalbaString.html">albaString</a> &amp;&#160;</td>
+          <td class="paramname"><em>title</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Title of the dialog. </p>
+
+</div>
+</div>
+<a id="ae25ace1516a195da18a4d5af7211a26a" name="ae25ace1516a195da18a4d5af7211a26a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae25ace1516a195da18a4d5af7211a26a">&#9670;&#160;</a></span>SetIcon()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIDialog::SetIcon </td>
+          <td>(</td>
+          <td class="paramtype">const char *const *&#160;</td>
+          <td class="paramname"><em>xpm</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Icon of the dialog title bar, from an xpm image. </p>
 
 </div>
 </div>
@@ -521,9 +505,6 @@ Here is the call graph for this function:</div>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void albaGUIDialog::SetDialogSize </td>
@@ -543,16 +524,135 @@ Here is the call graph for this function:</div>
           <td></td><td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
-<p>Sets the minimum size of the dialog and resizes it to that size. </p>
+<p>Set the minimum size of the dialog and resize it to that size. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00106">106</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+</div>
+</div>
+<a id="a36e727909e66801d5908753f89c56eb0" name="a36e727909e66801d5908753f89c56eb0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36e727909e66801d5908753f89c56eb0">&#9670;&#160;</a></span>SetMinSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIDialog::SetMinSize </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>width</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>height</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Minimum size of the dialog. </p>
+
+</div>
+</div>
+<a id="a6c0db0a3dc354d51cbce611c49d8f7b7" name="a6c0db0a3dc354d51cbce611c49d8f7b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c0db0a3dc354d51cbce611c49d8f7b7">&#9670;&#160;</a></span>SetSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIDialog::SetSize </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>width</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>height</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Size of the dialog. </p>
+
+</div>
+</div>
+<a id="aaf463bdbb7b755d750768bfa6e55f6c0" name="aaf463bdbb7b755d750768bfa6e55f6c0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf463bdbb7b755d750768bfa6e55f6c0">&#9670;&#160;</a></span>GetSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIDialog::GetSize </td>
+          <td>(</td>
+          <td class="paramtype">int *&#160;</td>
+          <td class="paramname"><em>width</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int *&#160;</td>
+          <td class="paramname"><em>height</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a36b340b9764830a4993c2e7362739174" name="a36b340b9764830a4993c2e7362739174"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36b340b9764830a4993c2e7362739174">&#9670;&#160;</a></span>Fit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIDialog::Fit </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Resize the dialog to fit its contents. </p>
+
+</div>
+</div>
+<a id="a5e962d31c408c17058fac5786b0d6f6d" name="a5e962d31c408c17058fac5786b0d6f6d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e962d31c408c17058fac5786b0d6f6d">&#9670;&#160;</a></span>Update()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIDialog::Update </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Repaint the dialog. </p>
 
 </div>
 </div>
@@ -575,14 +675,114 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
-<a id="a23319803f235b097d23bfbcd2b17249a" name="a23319803f235b097d23bfbcd2b17249a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a23319803f235b097d23bfbcd2b17249a">&#9670;&#160;</a></span>EnableOk()</h2>
+<a id="a63b77b4e01650094f82cddd91e045acb" name="a63b77b4e01650094f82cddd91e045acb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63b77b4e01650094f82cddd91e045acb">&#9670;&#160;</a></span>Show()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool albaGUIDialog::Show </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>show</em> = <code>true</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Show or hide the dialog without waiting; it is shown at the center of the main frame. </p>
+
+</div>
+</div>
+<a id="a883b153f4593dac78ed7e3114e68fb08" name="a883b153f4593dac78ed7e3114e68fb08"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a883b153f4593dac78ed7e3114e68fb08">&#9670;&#160;</a></span>Hide()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIDialog::Hide </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00138">138</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+
+</div>
+</div>
+<a id="a17acd588581509c2c216f18a95c04c99" name="a17acd588581509c2c216f18a95c04c99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17acd588581509c2c216f18a95c04c99">&#9670;&#160;</a></span>IsShown()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool albaGUIDialog::IsShown </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a68aa81f0aafe8a30058444bc5030b20e" name="a68aa81f0aafe8a30058444bc5030b20e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a68aa81f0aafe8a30058444bc5030b20e">&#9670;&#160;</a></span>Close()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIDialog::Close </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Close the dialog as its close button does (OnClose is called) </p>
+
+</div>
+</div>
+<a id="abcbf602d3edc15e2a14065723f05e91e" name="abcbf602d3edc15e2a14065723f05e91e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abcbf602d3edc15e2a14065723f05e91e">&#9670;&#160;</a></span>EndModal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void albaGUIDialog::EndModal </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="albaGUIDialog_8h.html#aee900226d7f7a66ee28370f6443b2a7c">DIALOG_RESULTS</a>&#160;</td>
+          <td class="paramname"><em>result</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Close the dialog shown with ShowModal, which then returns result. </p>
+
+</div>
+</div>
+<a id="a23319803f235b097d23bfbcd2b17249a" name="a23319803f235b097d23bfbcd2b17249a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23319803f235b097d23bfbcd2b17249a">&#9670;&#160;</a></span>EnableOk()</h2>
+
+<div class="memitem">
+<div class="memproto">
       <table class="memname">
         <tr>
           <td class="memname">void albaGUIDialog::EnableOk </td>
@@ -592,16 +792,9 @@ Here is the call graph for this function:</div>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 <p>Enable/Disable the default buttons &ndash; doesn't apply to user created buttons. </p>
-
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00112">112</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 </div>
 </div>
@@ -610,9 +803,6 @@ Here is the call graph for this function:</div>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void albaGUIDialog::EnableCancel </td>
@@ -622,14 +812,7 @@ Here is the call graph for this function:</div>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
-
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00113">113</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 </div>
 </div>
@@ -638,9 +821,6 @@ Here is the call graph for this function:</div>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname">void albaGUIDialog::EnableClose </td>
@@ -650,55 +830,12 @@ Here is the call graph for this function:</div>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00114">114</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
-
-</div>
-</div>
-<a id="a246dcbbe662cb18376c52d5180c9d87b" name="a246dcbbe662cb18376c52d5180c9d87b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a246dcbbe662cb18376c52d5180c9d87b">&#9670;&#160;</a></span>WXSetInitialFittingClientSize()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">virtual void albaGUIDialog::WXSetInitialFittingClientSize </td>
-          <td>(</td>
-          <td class="paramtype">int&#160;</td>
-          <td class="paramname"><em>flags</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">wxSizer *&#160;</td>
-          <td class="paramname"><em>sizer</em> = <code>NULL</code>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
 
 </div>
 </div>
-<a id="ab9373258f4fc43e97b50a16dc379c252" name="ab9373258f4fc43e97b50a16dc379c252"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab9373258f4fc43e97b50a16dc379c252">&#9670;&#160;</a></span>OnOK()</h2>
+<a id="a012a5159d754ace427537ea2f08094d9" name="a012a5159d754ace427537ea2f08094d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a012a5159d754ace427537ea2f08094d9">&#9670;&#160;</a></span>OnOK()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -709,25 +846,23 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="memname">virtual void albaGUIDialog::OnOK </td>
           <td>(</td>
-          <td class="paramtype">wxCommandEvent &amp;&#160;</td>
-          <td class="paramname"><em>event</em></td><td>)</td>
+          <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>Virtual functions called to terminate ShowModal - these can be redefined without providing the Event Table. </p>
-<p >called when a ShowModal stage end with ok - in general is called by an 'OK' button &ndash; </p>
+<p>Called by the ok button and by ID_GUI_OK: hide the dialog, ShowModal returns albaDIALOG_OK. </p>
 
 </div>
 </div>
-<a id="a5458b6c0b2518806bfa34ca0401cec19" name="a5458b6c0b2518806bfa34ca0401cec19"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5458b6c0b2518806bfa34ca0401cec19">&#9670;&#160;</a></span>OnCancel()</h2>
+<a id="a7a94c70436f3c2a31ef09bfccd5f6384" name="a7a94c70436f3c2a31ef09bfccd5f6384"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a94c70436f3c2a31ef09bfccd5f6384">&#9670;&#160;</a></span>OnCancel()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -738,25 +873,23 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="memname">virtual void albaGUIDialog::OnCancel </td>
           <td>(</td>
-          <td class="paramtype">wxCommandEvent &amp;&#160;</td>
-          <td class="paramname"><em>event</em></td><td>)</td>
+          <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>Virtual functions called to terminate ShowModal - these can be redefined without providing the Event Table. </p>
-<p >called when a ShowModal stage end with Cancel - in general is called by an 'Cancel' button &ndash; </p>
+<p>Called by the cancel button and by ID_GUI_CANCEL: hide the dialog, ShowModal returns albaDIALOG_CANCEL. </p>
 
 </div>
 </div>
-<a id="a19778e239f3c669d94c012095f92f48b" name="a19778e239f3c669d94c012095f92f48b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a19778e239f3c669d94c012095f92f48b">&#9670;&#160;</a></span>OnCloseWindow()</h2>
+<a id="ac0018b3dfc73f815061a81394dd6e44e" name="ac0018b3dfc73f815061a81394dd6e44e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac0018b3dfc73f815061a81394dd6e44e">&#9670;&#160;</a></span>OnClose()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -765,27 +898,25 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual void albaGUIDialog::OnCloseWindow </td>
+          <td class="memname">virtual void albaGUIDialog::OnClose </td>
           <td>(</td>
-          <td class="paramtype">wxCloseEvent &amp;&#160;</td>
-          <td class="paramname"><em>event</em></td><td>)</td>
+          <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>Virtual functions called to terminate ShowModal - these can be redefined without providing the Event Table. </p>
-<p >called when a ShowModal stage end with because the user press a 'Close' button or the CloseButton on the frame. The default behavior is to call <a class="el" href="classalbaGUIDialog.html#a5458b6c0b2518806bfa34ca0401cec19" title="Virtual functions called to terminate ShowModal - these can be redefined without providing the Event ...">OnCancel()</a> - I recommend not to override this, but OnCancel </p>
+<p>Called by the close button and by the close button of the window frame: hide the dialog, ShowModal returns albaDIALOG_CANCEL. </p>
 
 </div>
 </div>
-<a id="ab26eca7a424fdbf9b7a3500099f79007" name="ab26eca7a424fdbf9b7a3500099f79007"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab26eca7a424fdbf9b7a3500099f79007">&#9670;&#160;</a></span>OnSize()</h2>
+<a id="a580cd137630bc43b83d01529ca7a3bca" name="a580cd137630bc43b83d01529ca7a3bca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a580cd137630bc43b83d01529ca7a3bca">&#9670;&#160;</a></span>OnSize()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -796,148 +927,269 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="memname">virtual void albaGUIDialog::OnSize </td>
           <td>(</td>
-          <td class="paramtype">wxSizeEvent &amp;&#160;</td>
-          <td class="paramname"><em>event</em></td><td>)</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>width</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>height</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called after the dialog has been resized and its contents laid out. </p>
+
+<p>Reimplemented in <a class="el" href="classalbaGUILutHistogramEditor.html#a9d909bc809e026429e1b3baa0e1199ff">albaGUILutHistogramEditor</a>.</p>
+
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00163">163</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Friends And Related Function Documentation</h2>
+<a id="a6fe58075b8a208255841e71670745a5c" name="a6fe58075b8a208255841e71670745a5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6fe58075b8a208255841e71670745a5c">&#9670;&#160;</a></span>albaGUIDialogWX</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">friend class albaGUIDialogWX</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00168">168</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+
+</div>
+</div>
+<a id="a5b23dbf726cbb4d3503b81f136de6819" name="a5b23dbf726cbb4d3503b81f136de6819"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b23dbf726cbb4d3503b81f136de6819">&#9670;&#160;</a></span>albaGUIWindow</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ALBA_EXPORT wxDialog * albaGUIWindow </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classalbaGUIDialog.html">albaGUIDialog</a> *&#160;</td>
+          <td class="paramname"><em>dialog</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel">friend</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>Handle on size event. </p>
+</div>
+</div>
+<a id="a0fe6547b23ef5b246af05ac3aca06e73" name="a0fe6547b23ef5b246af05ac3aca06e73"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0fe6547b23ef5b246af05ac3aca06e73">&#9670;&#160;</a></span>albaGUIAddWindow</h2>
 
-<p>Reimplemented in <a class="el" href="classalbaGUIDialogTransferFunction2D.html#a462e5c77a89244174219e0cea7efd217">albaGUIDialogTransferFunction2D</a>, and <a class="el" href="classalbaGUILutHistogramEditor.html#af85b41fc60bf0c7be6cebd2a49170464">albaGUILutHistogramEditor</a>.</p>
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ALBA_EXPORT void albaGUIAddWindow </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classalbaGUIDialog.html">albaGUIDialog</a> *&#160;</td>
+          <td class="paramname"><em>dialog</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">wxWindow *&#160;</td>
+          <td class="paramname"><em>window</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>proportion</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>flag</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>border</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00135">135</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p>Add a wx window or sizer to the contents of a dialog, under the contents already added. </p>
+
+</div>
+</div>
+<a id="a771b8d5262ee7df54f8160d90b8f9bb2" name="a771b8d5262ee7df54f8160d90b8f9bb2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a771b8d5262ee7df54f8160d90b8f9bb2">&#9670;&#160;</a></span>albaGUIAddSizer</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ALBA_EXPORT void albaGUIAddSizer </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classalbaGUIDialog.html">albaGUIDialog</a> *&#160;</td>
+          <td class="paramname"><em>dialog</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">wxSizer *&#160;</td>
+          <td class="paramname"><em>sizer</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>proportion</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>flag</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>border</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad7ebab9de9ce651cea66b1e13c898e1a" name="ad7ebab9de9ce651cea66b1e13c898e1a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad7ebab9de9ce651cea66b1e13c898e1a">&#9670;&#160;</a></span>albaGUIAddRenderWindow</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ALBA_EXPORT void albaGUIAddRenderWindow </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classalbaGUIDialog.html">albaGUIDialog</a> *&#160;</td>
+          <td class="paramname"><em>dialog</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">wxWindow *&#160;</td>
+          <td class="paramname"><em>window</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classalbaGUI.html">albaGUI</a> *&#160;</td>
+          <td class="paramname"><em>under</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classalbaGUI.html">albaGUI</a> *&#160;</td>
+          <td class="paramname"><em>sidePanel</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Add the window of a view or render window to a dialog, taking the free space, with the guis under it and at its right. </p>
 
 </div>
 </div>
 <h2 class="groupheader">Member Data Documentation</h2>
-<a id="a6c98dbaeb9ba98bd5400debd5d61ed61" name="a6c98dbaeb9ba98bd5400debd5d61ed61"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6c98dbaeb9ba98bd5400debd5d61ed61">&#9670;&#160;</a></span>m_GuiSizer</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">wxBoxSizer* albaGUIDialog::m_GuiSizer</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Sizer for user widgets &ndash; Calling <a class="el" href="classalbaGUIDialog.html#a920ebb513ac0b0cab6487b35b5414634" title="Add a widget to the dialog.">Add()</a> insert a widget in this sizer. </p>
-
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00137">137</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
-
-</div>
-</div>
-<a id="abd879677d53692649bd3191fe81cc58f" name="abd879677d53692649bd3191fe81cc58f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abd879677d53692649bd3191fe81cc58f">&#9670;&#160;</a></span>m_ButtonsSizer</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">wxBoxSizer* albaGUIDialog::m_ButtonsSizer</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Sizer holding the ok,cancel,close button (if any) </p>
-
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00138">138</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
-
-</div>
-</div>
-<a id="a09c9efa93e95ca0b726dead82cfdbfe3" name="a09c9efa93e95ca0b726dead82cfdbfe3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a09c9efa93e95ca0b726dead82cfdbfe3">&#9670;&#160;</a></span>m_DialogSizer</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">wxBoxSizer* albaGUIDialog::m_DialogSizer</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Dialog sizer &ndash; manage the Dialog initial Size, and the other sizers. </p>
-
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00139">139</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
-
-</div>
-</div>
-<a id="ab182acb9c955d665dc5630ef800a2a26" name="ab182acb9c955d665dc5630ef800a2a26"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab182acb9c955d665dc5630ef800a2a26">&#9670;&#160;</a></span>m_OkButton</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">wxButton* albaGUIDialog::m_OkButton</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Button used to close the dialog with wxID_OK. </p>
-
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00140">140</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
-
-</div>
-</div>
-<a id="ac1ab8381307daacb17a018762ecd2451" name="ac1ab8381307daacb17a018762ecd2451"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac1ab8381307daacb17a018762ecd2451">&#9670;&#160;</a></span>m_CancelButton</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">wxButton* albaGUIDialog::m_CancelButton</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Button used to close the dialog with wxID_CANCEL. </p>
-
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00141">141</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
-
-</div>
-</div>
-<a id="a5fd813d84e6a243af7b7a109d709370d" name="a5fd813d84e6a243af7b7a109d709370d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5fd813d84e6a243af7b7a109d709370d">&#9670;&#160;</a></span>m_CloseButton</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">wxButton* albaGUIDialog::m_CloseButton</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Button used to close the dialog with wxID_CLOSE. </p>
-
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00142">142</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
-
-</div>
-</div>
 <a id="a6b4d5474da14b32dbe87596e371bd692" name="a6b4d5474da14b32dbe87596e371bd692"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6b4d5474da14b32dbe87596e371bd692">&#9670;&#160;</a></span>m_Listener</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="classalbaObserver.html">albaObserver</a>* albaGUIDialog::m_Listener</td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00144">144</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIDialog_8h_source.html#l00165">165</a> of file <a class="el" href="albaGUIDialog_8h_source.html">albaGUIDialog.h</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="albaGUILutHistogramEditor_8h_source.html#l00068">albaGUILutHistogramEditor::GetListener()</a>.</p>
 

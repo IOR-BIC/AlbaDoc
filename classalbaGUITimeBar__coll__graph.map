@@ -1,15 +1,4 @@
 <map id="albaGUITimeBar" name="albaGUITimeBar">
-<area shape="rect" id="node1" title="albaGUITimeBar is a wxPanel with a set of widget to handle time." alt="" coords="1272,386,1388,411"/>
-<area shape="rect" id="node2" href="$classalbaGUIPanel.html" title="class name: albaGUIPanel Inherits directly from wxPanel and adds the pointer to the next panel" alt="" coords="133,183,235,209"/>
-<area shape="rect" id="node13" href="$classalbaGUI.html" title="albaGUI is a panel with function to easily create GUI." alt="" coords="389,230,457,255"/>
-<area shape="rect" id="node3" title=" " alt="" coords="5,183,76,209"/>
-<area shape="rect" id="node4" href="$classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="135,335,233,361"/>
-<area shape="rect" id="node7" href="$classalbaGUIPicButton.html" title="albaGUIPicButton inherit from wxBitmapButton." alt="" coords="360,541,485,566"/>
-<area shape="rect" id="node11" href="$classalbaGUISettingsTimeBar.html" title="class name: albaGUISettingsTimeBar Gui class for handling time bar properties inside application sett..." alt="" coords="941,335,1105,361"/>
-<area shape="rect" id="node12" href="$classalbaGUISettings.html" title="class name: albaGUISettings base class for more complex specified classes regarding the setting of ap..." alt="" coords="632,261,748,286"/>
-<area shape="rect" id="node5" href="$classalbaString.html" title="albaString &#45; performs common string operations on c&#45;strings." alt="" coords="383,83,463,109"/>
-<area shape="rect" id="node6" href="$classalbaBase.html" title="albaBase &#45; the pourpose of this class is just to groups utilities classes" alt="" coords="146,83,222,109"/>
-<area shape="rect" id="node8" title=" " alt="" coords="125,541,243,566"/>
-<area shape="rect" id="node9" href="$classalbaGUIFloatSlider.html" title="a Slider that can be used to set double values, albaGUIFloatSlider send usual wxWindows Events; Use a..." alt="" coords="958,494,1089,519"/>
-<area shape="rect" id="node10" title=" " alt="" coords="603,499,777,525"/>
+<area shape="rect" id="node1" title="albaGUITimeBar: a set of widgets to handle time." alt="" coords="5,79,121,104"/>
+<area shape="rect" id="node2" href="$classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="15,5,112,31"/>
 </map>

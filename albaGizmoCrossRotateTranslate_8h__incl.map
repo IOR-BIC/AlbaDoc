@@ -1,24 +1,26 @@
 <map id="albaGizmoCrossRotateTranslate.h" name="albaGizmoCrossRotateTranslate.h">
-<area shape="rect" id="node1" title=" " alt="" coords="50,5,270,31"/>
-<area shape="rect" id="node2" href="$albaDefines_8h.html" title=" " alt="" coords="331,445,431,471"/>
-<area shape="rect" id="node10" title=" " alt="" coords="256,79,387,104"/>
-<area shape="rect" id="node11" href="$albaGizmoInterface_8h.html" title=" " alt="" coords="88,79,232,104"/>
-<area shape="rect" id="node3" title=" " alt="" coords="352,519,411,544"/>
-<area shape="rect" id="node4" title=" " alt="" coords="526,519,591,544"/>
-<area shape="rect" id="node5" title=" " alt="" coords="435,519,501,544"/>
-<area shape="rect" id="node6" title=" " alt="" coords="32,519,91,544"/>
-<area shape="rect" id="node7" title=" " alt="" coords="115,519,184,544"/>
-<area shape="rect" id="node8" title=" " alt="" coords="615,519,726,544"/>
-<area shape="rect" id="node9" href="$albaIncludeWX_8h.html" title=" " alt="" coords="209,519,327,544"/>
-<area shape="rect" id="node12" href="$albaEvent_8h.html" title=" " alt="" coords="435,152,525,177"/>
-<area shape="rect" id="node20" href="$albaObserver_8h.html" title=" " alt="" coords="235,225,343,251"/>
-<area shape="rect" id="node21" title=" " alt="" coords="94,152,226,177"/>
-<area shape="rect" id="node22" title=" " alt="" coords="250,152,411,177"/>
-<area shape="rect" id="node13" href="$albaDecl_8h.html" title=" " alt="" coords="539,299,621,324"/>
-<area shape="rect" id="node18" href="$albaEventBase_8h.html" title=" " alt="" coords="421,225,539,251"/>
-<area shape="rect" id="node14" href="$albaString_8h.html" title=" " alt="" coords="533,372,624,397"/>
-<area shape="rect" id="node16" title=" " alt="" coords="728,445,784,471"/>
-<area shape="rect" id="node15" href="$albaBase_8h.html" title=" " alt="" coords="617,445,703,471"/>
-<area shape="rect" id="node17" title=" " alt="" coords="456,445,541,471"/>
-<area shape="rect" id="node19" href="$albaObject_8h.html" title=" " alt="" coords="419,299,514,324"/>
+<area shape="rect" id="node1" title=" " alt="" coords="185,5,405,31"/>
+<area shape="rect" id="node2" href="$albaDefines_8h.html" title=" " alt="" coords="466,445,566,471"/>
+<area shape="rect" id="node13" title=" " alt="" coords="391,79,521,104"/>
+<area shape="rect" id="node14" href="$albaGizmoInterface_8h.html" title=" " alt="" coords="223,79,367,104"/>
+<area shape="rect" id="node3" title=" " alt="" coords="528,519,597,544"/>
+<area shape="rect" id="node4" title=" " alt="" coords="621,519,680,544"/>
+<area shape="rect" id="node5" title=" " alt="" coords="5,519,64,544"/>
+<area shape="rect" id="node6" title=" " alt="" coords="88,519,149,544"/>
+<area shape="rect" id="node7" title=" " alt="" coords="173,519,237,544"/>
+<area shape="rect" id="node8" title=" " alt="" coords="705,519,770,544"/>
+<area shape="rect" id="node9" title=" " alt="" coords="261,519,328,544"/>
+<area shape="rect" id="node10" title=" " alt="" coords="352,519,411,544"/>
+<area shape="rect" id="node11" title=" " alt="" coords="435,519,504,544"/>
+<area shape="rect" id="node12" title=" " alt="" coords="794,519,905,544"/>
+<area shape="rect" id="node15" href="$albaEvent_8h.html" title=" " alt="" coords="570,152,659,177"/>
+<area shape="rect" id="node22" href="$albaObserver_8h.html" title=" " alt="" coords="370,225,478,251"/>
+<area shape="rect" id="node23" title=" " alt="" coords="229,152,361,177"/>
+<area shape="rect" id="node24" title=" " alt="" coords="385,152,546,177"/>
+<area shape="rect" id="node16" href="$albaDecl_8h.html" title=" " alt="" coords="673,299,756,324"/>
+<area shape="rect" id="node20" href="$albaEventBase_8h.html" title=" " alt="" coords="555,225,674,251"/>
+<area shape="rect" id="node17" href="$albaString_8h.html" title=" " alt="" coords="669,372,760,397"/>
+<area shape="rect" id="node19" title=" " alt="" coords="823,445,879,471"/>
+<area shape="rect" id="node18" href="$albaBase_8h.html" title=" " alt="" coords="711,445,798,471"/>
+<area shape="rect" id="node21" href="$albaObject_8h.html" title=" " alt="" coords="554,299,649,324"/>
 </map>

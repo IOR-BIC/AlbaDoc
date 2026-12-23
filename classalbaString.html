@@ -247,8 +247,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="separator:a32a5b365018ca4e9935c4a69a1ba4b91"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0d9d88c92d886c94c4a4495681dc6507"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaString.html#a0d9d88c92d886c94c4a4495681dc6507">IsEmpty</a> (const char *str)</td></tr>
 <tr class="separator:a0d9d88c92d886c94c4a4495681dc6507"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abea150ef9e7f9c4d396cb09bde1fafc3"><td class="memItemLeft" align="right" valign="top">static wxString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaString.html#abea150ef9e7f9c4d396cb09bde1fafc3">Format</a> (const char *format,...)</td></tr>
-<tr class="separator:abea150ef9e7f9c4d396cb09bde1fafc3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a262ed2f9893887b7e922c030a2dae695"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classalbaString.html">albaString</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaString.html#a262ed2f9893887b7e922c030a2dae695">Format</a> (const char *format,...)</td></tr>
+<tr class="separator:a262ed2f9893887b7e922c030a2dae695"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -270,7 +270,7 @@ Protected Attributes</h2></td></tr>
 <div class="textblock"><p ><a class="el" href="classalbaString.html" title="albaString - performs common string operations on c-strings.">albaString</a> - performs common string operations on c-strings. </p>
 <p ><a class="el" href="classalbaString.html" title="albaString - performs common string operations on c-strings.">albaString</a> is an implementation of string which operates on a traditional c-string internally stored. At each moment this string can be retrieved with <a class="el" href="classalbaString.html#a8076be281b138904ed88e29b772a0f00" title="Return the pointer to the internal c-string.">GetCStr()</a>. The memory of this m_CStr is automatically garbaged. Originally based on vtkString. BEWARE, when <a class="el" href="classalbaString.html" title="albaString - performs common string operations on c-strings.">albaString</a> is assigned with <a class="el" href="classalbaString.html#a4afb63e95e8827307ae3bb5361b2551f" title="Set the internal pointer to a give pointer.">Set()</a> to a "const char *" this is simply referenced and not copied, this implies very high performance but can cause invalid memory access: e.g. in case the "const char *" is a function argument. When a <a class="el" href="classalbaString.html" title="albaString - performs common string operations on c-strings.">albaString</a> storing a reference to a const char * is modified the string is automatically copied into a new memory. This string can be passed as argument wherever a const char * is expected. </p><dl class="section see"><dt>See also</dt><dd><a class="el" href="classalbaCString.html" title="Class Name : albaCString.">albaCString</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00043">43</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00042">42</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a24ece1b47354a3d526ec044698a858e0" name="a24ece1b47354a3d526ec044698a858e0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a24ece1b47354a3d526ec044698a858e0">&#9670;&#160;</a></span>albaString() <span class="overload">[1/4]</span></h2>
@@ -948,7 +948,7 @@ Protected Attributes</h2></td></tr>
 <p>This static method compare two strings. </p>
 <p >It is similar to strcmp, but it can handle null pointers. Also it only returns C style true or false versus compare which returns also which one is greater. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00142">142</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00141">141</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
 
 </div>
 </div>
@@ -1537,7 +1537,7 @@ Protected Attributes</h2></td></tr>
 
 <p>return the real memory size allocated for the internal c-string </p>
 
-<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00219">219</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00218">218</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
 
 </div>
 </div>
@@ -1588,7 +1588,7 @@ Protected Attributes</h2></td></tr>
 
 <p>return true if empty </p>
 
-<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00233">233</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00232">232</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
 
 </div>
 </div>
@@ -1617,11 +1617,11 @@ Protected Attributes</h2></td></tr>
 
 <p>return true if empty </p>
 
-<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00235">235</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00234">234</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
 
-<p class="reference">References <a class="el" href="albaString_8h_source.html#l00235">IsEmpty()</a>.</p>
+<p class="reference">References <a class="el" href="albaString_8h_source.html#l00234">IsEmpty()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="albaString_8h_source.html#l00235">IsEmpty()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="albaString_8h_source.html#l00234">IsEmpty()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1662,7 +1662,7 @@ Here is the call graph for this function:</div>
 <p>Set the internal pointer to a give pointer. </p>
 <p >Second parameter allow to force the release of the memory </p>
 
-<p class="reference">Referenced by <a class="el" href="albaString_8h_source.html#l00343">albaCString::albaCString()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="albaString_8h_source.html#l00332">albaCString::albaCString()</a>.</p>
 
 </div>
 </div>
@@ -1727,8 +1727,8 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
-<a id="abea150ef9e7f9c4d396cb09bde1fafc3" name="abea150ef9e7f9c4d396cb09bde1fafc3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abea150ef9e7f9c4d396cb09bde1fafc3">&#9670;&#160;</a></span>Format()</h2>
+<a id="a262ed2f9893887b7e922c030a2dae695" name="a262ed2f9893887b7e922c030a2dae695"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a262ed2f9893887b7e922c030a2dae695">&#9670;&#160;</a></span>Format()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1737,7 +1737,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static wxString albaString::Format </td>
+          <td class="memname">static <a class="el" href="classalbaString.html">albaString</a> albaString::Format </td>
           <td>(</td>
           <td class="paramtype">const char *&#160;</td>
           <td class="paramname"><em>format</em>, </td>
@@ -1760,6 +1760,8 @@ Here is the call graph for this function:</div>
   </tr>
 </table>
 </div><div class="memdoc">
+
+<p>Return a string with the given arguments formatted as Printf does. </p>
 
 </div>
 </div>
@@ -2274,7 +2276,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00318">318</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00312">312</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
 
 </div>
 </div>
@@ -2299,7 +2301,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00320">320</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00314">314</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
 
 </div>
 </div>
@@ -2323,7 +2325,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00321">321</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00315">315</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
 
 </div>
 </div>
@@ -2347,7 +2349,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00322">322</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaString_8h_source.html#l00316">316</a> of file <a class="el" href="albaString_8h_source.html">albaString.h</a>.</p>
 
 </div>
 </div>

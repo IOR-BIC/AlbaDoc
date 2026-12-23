@@ -2,7 +2,7 @@
 <area shape="rect" id="node1" title=" " alt="" coords="307,79,370,104"/>
 <area shape="rect" id="node5" href="$classalbaOpEdit.html" title="class name: albaOpEdit Interface operation for cut, copy, and paste operation." alt="" coords="178,152,265,177"/>
 <area shape="rect" id="node10" href="$classalbaOpSelect.html" title="class name: albaOpSelect Operation for the selection of a vme." alt="" coords="289,152,389,177"/>
-<area shape="rect" id="node11" href="$classalbaWizardWaitOp.html" title="class name: albaOpWizardWait Simple op with only an next&#45;step button create to insert pause during wi..." alt="" coords="413,152,544,177"/>
+<area shape="rect" id="node11" href="$classalbaWizardWaitOp.html" title="class name: albaWizardWaitOp Operation with only a next step button, to make an application wizard (a..." alt="" coords="413,152,544,177"/>
 <area shape="rect" id="node2" href="$classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="175,5,273,31"/>
 <area shape="rect" id="node3" href="$classalbaObject.html" title="Abstract superclass for all ALBA classes implementing RTTI APIs." alt="" coords="297,5,381,31"/>
 <area shape="rect" id="node4" title=" " alt="" coords="405,5,526,31"/>

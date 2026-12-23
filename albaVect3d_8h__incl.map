@@ -1,11 +1,14 @@
 <map id="albaVect3d.h" name="albaVect3d.h">
-<area shape="rect" id="node1" title=" " alt="" coords="249,7,348,32"/>
-<area shape="rect" id="node2" href="$albaDefines_8h.html" title=" " alt="" coords="249,80,349,106"/>
-<area shape="rect" id="node3" title=" " alt="" coords="5,154,64,179"/>
-<area shape="rect" id="node4" title=" " alt="" coords="89,154,154,179"/>
-<area shape="rect" id="node5" title=" " alt="" coords="179,154,245,179"/>
-<area shape="rect" id="node6" title=" " alt="" coords="269,154,328,179"/>
-<area shape="rect" id="node7" title=" " alt="" coords="352,154,421,179"/>
-<area shape="rect" id="node8" title=" " alt="" coords="446,154,557,179"/>
-<area shape="rect" id="node9" href="$albaIncludeWX_8h.html" title=" " alt="" coords="581,154,699,179"/>
+<area shape="rect" id="node1" title=" " alt="" coords="376,7,475,32"/>
+<area shape="rect" id="node2" href="$albaDefines_8h.html" title=" " alt="" coords="375,80,475,106"/>
+<area shape="rect" id="node3" title=" " alt="" coords="5,154,75,179"/>
+<area shape="rect" id="node4" title=" " alt="" coords="99,154,157,179"/>
+<area shape="rect" id="node5" title=" " alt="" coords="181,154,240,179"/>
+<area shape="rect" id="node6" title=" " alt="" coords="264,154,325,179"/>
+<area shape="rect" id="node7" title=" " alt="" coords="349,154,413,179"/>
+<area shape="rect" id="node8" title=" " alt="" coords="438,154,503,179"/>
+<area shape="rect" id="node9" title=" " alt="" coords="528,154,595,179"/>
+<area shape="rect" id="node10" title=" " alt="" coords="619,154,677,179"/>
+<area shape="rect" id="node11" title=" " alt="" coords="701,154,771,179"/>
+<area shape="rect" id="node12" title=" " alt="" coords="795,154,906,179"/>
 </map>

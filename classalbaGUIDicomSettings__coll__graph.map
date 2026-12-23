@@ -1,11 +1,9 @@
 <map id="albaGUIDicomSettings" name="albaGUIDicomSettings">
-<area shape="rect" id="node1" title="Class Name : albaGUIDicomSettings." alt="" coords="152,331,305,356"/>
-<area shape="rect" id="node2" href="$classalbaGUISettings.html" title="class name: albaGUISettings base class for more complex specified classes regarding the setting of ap..." alt="" coords="57,256,173,281"/>
-<area shape="rect" id="node3" href="$classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="16,80,113,105"/>
-<area shape="rect" id="node4" href="$classalbaGUI.html" title="albaGUI is a panel with function to easily create GUI." alt="" coords="75,168,143,193"/>
-<area shape="rect" id="node9" href="$classalbaGUICheckListBox.html" title="a CheckList that send albaEventNotification in the form albaEvent(this, widget_id,..." alt="" coords="167,168,317,193"/>
-<area shape="rect" id="node5" href="$classalbaGUIPanel.html" title="class name: albaGUIPanel Inherits directly from wxPanel and adds the pointer to the next panel" alt="" coords="191,80,293,105"/>
-<area shape="rect" id="node6" title=" " alt="" coords="207,5,277,31"/>
-<area shape="rect" id="node7" href="$classalbaString.html" title="albaString &#45; performs common string operations on c&#45;strings." alt="" coords="390,168,470,193"/>
-<area shape="rect" id="node8" href="$classalbaBase.html" title="albaBase &#45; the pourpose of this class is just to groups utilities classes" alt="" coords="424,80,500,105"/>
+<area shape="rect" id="node1" title="Class Name : albaGUIDicomSettings." alt="" coords="104,256,257,281"/>
+<area shape="rect" id="node2" href="$classalbaGUISettings.html" title="class name: albaGUISettings base class for more complex specified classes regarding the setting of ap..." alt="" coords="60,181,176,207"/>
+<area shape="rect" id="node3" href="$classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="5,5,103,31"/>
+<area shape="rect" id="node4" href="$classalbaGUI.html" title="albaGUI is a panel with function to easily create GUI." alt="" coords="64,93,132,119"/>
+<area shape="rect" id="node5" href="$classalbaColor.html" title="albaColor is a class representing an RGBA color:" alt="" coords="160,5,236,31"/>
+<area shape="rect" id="node6" href="$classalbaString.html" title="albaString &#45; performs common string operations on c&#45;strings." alt="" coords="205,93,285,119"/>
+<area shape="rect" id="node7" href="$classalbaBase.html" title="albaBase &#45; the pourpose of this class is just to groups utilities classes" alt="" coords="301,5,377,31"/>
 </map>

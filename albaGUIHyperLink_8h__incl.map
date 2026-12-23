@@ -1,20 +1,24 @@
 <map id="albaGUIHyperLink.h" name="albaGUIHyperLink.h">
-<area shape="rect" id="node1" title=" " alt="" coords="294,5,431,31"/>
-<area shape="rect" id="node2" href="$albaObserver_8h.html" title=" " alt="" coords="309,79,417,104"/>
-<area shape="rect" id="node3" href="$albaObject_8h.html" title=" " alt="" coords="363,299,458,324"/>
-<area shape="rect" id="node12" href="$albaEvent_8h.html" title=" " alt="" coords="318,152,407,177"/>
-<area shape="rect" id="node4" href="$albaDefines_8h.html" title=" " alt="" coords="358,445,458,471"/>
-<area shape="rect" id="node5" title=" " alt="" coords="291,519,349,544"/>
-<area shape="rect" id="node6" title=" " alt="" coords="66,519,131,544"/>
-<area shape="rect" id="node7" title=" " alt="" coords="373,519,440,544"/>
-<area shape="rect" id="node8" title=" " alt="" coords="464,519,523,544"/>
-<area shape="rect" id="node9" title=" " alt="" coords="547,519,616,544"/>
-<area shape="rect" id="node10" title=" " alt="" coords="155,519,266,544"/>
-<area shape="rect" id="node11" href="$albaIncludeWX_8h.html" title=" " alt="" coords="641,519,759,544"/>
-<area shape="rect" id="node13" href="$albaDecl_8h.html" title=" " alt="" coords="193,299,276,324"/>
-<area shape="rect" id="node18" href="$albaEventBase_8h.html" title=" " alt="" coords="351,225,470,251"/>
-<area shape="rect" id="node14" href="$albaString_8h.html" title=" " alt="" coords="135,372,225,397"/>
-<area shape="rect" id="node16" title=" " alt="" coords="5,445,61,471"/>
-<area shape="rect" id="node15" href="$albaBase_8h.html" title=" " alt="" coords="137,445,223,471"/>
-<area shape="rect" id="node17" title=" " alt="" coords="248,445,333,471"/>
+<area shape="rect" id="node1" title=" " alt="" coords="383,5,521,31"/>
+<area shape="rect" id="node2" href="$albaIncludeWX_8h.html" title=" " alt="" coords="325,79,443,104"/>
+<area shape="rect" id="node15" href="$albaObserver_8h.html" title=" " alt="" coords="483,79,591,104"/>
+<area shape="rect" id="node3" href="$albaDefines_8h.html" title=" " alt="" coords="455,445,555,471"/>
+<area shape="rect" id="node14" title=" " alt="" coords="349,152,419,177"/>
+<area shape="rect" id="node4" title=" " alt="" coords="5,519,75,544"/>
+<area shape="rect" id="node5" title=" " alt="" coords="99,519,157,544"/>
+<area shape="rect" id="node6" title=" " alt="" coords="181,519,240,544"/>
+<area shape="rect" id="node7" title=" " alt="" coords="264,519,325,544"/>
+<area shape="rect" id="node8" title=" " alt="" coords="349,519,413,544"/>
+<area shape="rect" id="node9" title=" " alt="" coords="705,519,770,544"/>
+<area shape="rect" id="node10" title=" " alt="" coords="437,519,504,544"/>
+<area shape="rect" id="node11" title=" " alt="" coords="528,519,587,544"/>
+<area shape="rect" id="node12" title=" " alt="" coords="611,519,680,544"/>
+<area shape="rect" id="node13" title=" " alt="" coords="794,519,905,544"/>
+<area shape="rect" id="node16" href="$albaObject_8h.html" title=" " alt="" coords="458,299,553,324"/>
+<area shape="rect" id="node17" href="$albaEvent_8h.html" title=" " alt="" coords="509,152,598,177"/>
+<area shape="rect" id="node18" href="$albaDecl_8h.html" title=" " alt="" coords="688,299,771,324"/>
+<area shape="rect" id="node22" href="$albaEventBase_8h.html" title=" " alt="" coords="494,225,613,251"/>
+<area shape="rect" id="node19" href="$albaString_8h.html" title=" " alt="" coords="739,372,829,397"/>
+<area shape="rect" id="node21" title=" " alt="" coords="869,445,925,471"/>
+<area shape="rect" id="node20" href="$albaBase_8h.html" title=" " alt="" coords="758,445,845,471"/>
 </map>

@@ -6,6 +6,6 @@
 <area shape="rect" id="node6" href="$classalbaGUISettingsTimeBar.html" title="class name: albaGUISettingsTimeBar Gui class for handling time bar properties inside application sett..." alt="" coords="323,153,487,179"/>
 <area shape="rect" id="node7" href="$classalbaSnapshotManager.html" title="Class Name: albaSnapshotManager." alt="" coords="329,203,480,228"/>
 <area shape="rect" id="node8" href="$classalbaViewManager.html" title="An implementation of albaViewManager with [D]ynamic view [C]reation feature." alt="" coords="343,252,467,277"/>
-<area shape="rect" id="node9" href="$classalbaWizardSettings.html" title="class name :albaWizardSettings class that manage wizard specific settings" alt="" coords="337,301,472,327"/>
+<area shape="rect" id="node9" href="$classalbaWizardSettings.html" title="class name: albaWizardSettings Settings of the application wizards (albaWizardManager),..." alt="" coords="337,301,472,327"/>
 <area shape="rect" id="node2" href="$classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="5,153,103,179"/>
 </map>

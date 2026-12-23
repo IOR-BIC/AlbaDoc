@@ -70,15 +70,13 @@ Collaboration diagram for albaGUIValidator:</div>
 <div class="dyncontent">
 <div class="center"><img src="classalbaGUIValidator__coll__graph.png" border="0" usemap="#aalbaGUIValidator_coll__map" alt="Collaboration graph"/></div>
 <map name="aalbaGUIValidator_coll__map" id="aalbaGUIValidator_coll__map">
-<area shape="rect" title=" " alt="" coords="305,183,424,208"/>
+<area shape="rect" title=" " alt="" coords="241,183,360,208"/>
 <area shape="rect" title=" " alt="" coords="5,80,95,105"/>
-<area shape="rect" href="classalbaGUIFloatSlider.html" title="a Slider that can be used to set double values, albaGUIFloatSlider send usual wxWindows Events; Use a..." alt="" coords="119,80,250,105"/>
-<area shape="rect" title=" " alt="" coords="89,5,264,31"/>
-<area shape="rect" href="classalbaString.html" title="albaString &#45; performs common string operations on c&#45;strings." alt="" coords="278,80,358,105"/>
-<area shape="rect" href="classalbaBase.html" title="albaBase &#45; the pourpose of this class is just to groups utilities classes" alt="" coords="288,5,364,31"/>
-<area shape="rect" href="classalbaColor.html" title="albaColor is a class representing an RGBA color:" alt="" coords="388,80,464,105"/>
-<area shape="rect" href="structWidgetDataType.html" title=" " alt="" coords="488,80,607,105"/>
-<area shape="rect" href="classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="631,80,728,105"/>
+<area shape="rect" href="classalbaGUIFloatSlider.html" title="Slider of double values, moving in discrete steps between min and max." alt="" coords="119,80,250,105"/>
+<area shape="rect" href="classalbaString.html" title="albaString &#45; performs common string operations on c&#45;strings." alt="" coords="274,80,354,105"/>
+<area shape="rect" href="classalbaBase.html" title="albaBase &#45; the pourpose of this class is just to groups utilities classes" alt="" coords="276,5,352,31"/>
+<area shape="rect" href="classalbaColor.html" title="albaColor is a class representing an RGBA color:" alt="" coords="391,80,467,105"/>
+<area shape="rect" href="classalbaObserver.html" title="Interface implementing the Observer of the Subject/Observer design pattern." alt="" coords="491,80,588,105"/>
 </map>
 <center><span class="legend">[<a href="graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -154,10 +152,10 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:abecc76481edb7088e9d1807de012a087"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a31257e2cc0ed850c9c7274f73ed45c69"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIValidator.html#a31257e2cc0ed850c9c7274f73ed45c69">OnButton</a> (wxCommandEvent &amp;event)</td></tr>
 <tr class="separator:a31257e2cc0ed850c9c7274f73ed45c69"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a0754fff639a85f58389734da4d3cf8ac"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIValidator.html#a0754fff639a85f58389734da4d3cf8ac">GetWidgetData</a> (<a class="el" href="structWidgetDataType.html">WidgetDataType</a> &amp;widget_data)</td></tr>
-<tr class="separator:a0754fff639a85f58389734da4d3cf8ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9324f8f4803b1d27323ca36b1c4d8adf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIValidator.html#a9324f8f4803b1d27323ca36b1c4d8adf">SetWidgetData</a> (<a class="el" href="structWidgetDataType.html">WidgetDataType</a> &amp;widget_data)</td></tr>
-<tr class="separator:a9324f8f4803b1d27323ca36b1c4d8adf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a41c95197f3e6e6ebbf657f9071c7d2af"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIValidator.html#a41c95197f3e6e6ebbf657f9071c7d2af">SetIntRange</a> (int min, int max)</td></tr>
+<tr class="separator:a41c95197f3e6e6ebbf657f9071c7d2af"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad01aeafd59c2984b6b869b6eae3dbe5e"><td class="memItemLeft" align="right" valign="top">wxTextCtrl *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIValidator.html#ad01aeafd59c2984b6b869b6eae3dbe5e">GetTextCtrl</a> ()</td></tr>
+<tr class="separator:ad01aeafd59c2984b6b869b6eae3dbe5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
@@ -207,8 +205,8 @@ Protected Attributes</h2></td></tr>
 <tr class="separator:aa25d590c6a799e8510f24d8b7d3bb00e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad24618007f5eece5633c339c328b311d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIValidator.html#ad24618007f5eece5633c339c328b311d">m_IntMin</a></td></tr>
 <tr class="separator:ad24618007f5eece5633c339c328b311d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af8f1f80a09ad49189a7bc7c54f732f8a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structWidgetDataType.html">WidgetDataType</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIValidator.html#af8f1f80a09ad49189a7bc7c54f732f8a">m_WidgetData</a></td></tr>
-<tr class="separator:af8f1f80a09ad49189a7bc7c54f732f8a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5548abc70e3a135be3f32e540f688a20"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIValidator.html#a5548abc70e3a135be3f32e540f688a20">m_Selection</a></td></tr>
+<tr class="separator:a5548abc70e3a135be3f32e540f688a20"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2aa73af740f97e1ff1a810864164edf2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classalbaObserver.html">albaObserver</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIValidator.html#a2aa73af740f97e1ff1a810864164edf2">m_Listener</a></td></tr>
 <tr class="separator:a2aa73af740f97e1ff1a810864164edf2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac50d0245f273bba494faca8bc21bae6d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaGUIValidator.html#ac50d0245f273bba494faca8bc21bae6d">m_ModuleId</a></td></tr>
@@ -220,7 +218,7 @@ Protected Attributes</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00069">69</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00070">70</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="af28bb5041385fddb0c26c45b61352f3e" name="af28bb5041385fddb0c26c45b61352f3e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af28bb5041385fddb0c26c45b61352f3e">&#9670;&#160;</a></span>albaGUIValidator() <span class="overload">[1/21]</span></h2>
@@ -1178,7 +1176,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00093">93</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00094">94</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1205,7 +1203,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00094">94</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00095">95</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1234,7 +1232,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00095">95</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00096">96</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1501,43 +1499,72 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a0754fff639a85f58389734da4d3cf8ac" name="a0754fff639a85f58389734da4d3cf8ac"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0754fff639a85f58389734da4d3cf8ac">&#9670;&#160;</a></span>GetWidgetData()</h2>
+<a id="a41c95197f3e6e6ebbf657f9071c7d2af" name="a41c95197f3e6e6ebbf657f9071c7d2af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41c95197f3e6e6ebbf657f9071c7d2af">&#9670;&#160;</a></span>SetIntRange()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void albaGUIValidator::GetWidgetData </td>
+          <td class="memname">void albaGUIValidator::SetIntRange </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="structWidgetDataType.html">WidgetDataType</a> &amp;&#160;</td>
-          <td class="paramname"><em>widget_data</em></td><td>)</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>min</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>max</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>Fill widget_data with the active widget value. </p>
+<p>Set the range of the values accepted by an integer text. </p>
+
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00116">116</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
-<a id="a9324f8f4803b1d27323ca36b1c4d8adf" name="a9324f8f4803b1d27323ca36b1c4d8adf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9324f8f4803b1d27323ca36b1c4d8adf">&#9670;&#160;</a></span>SetWidgetData()</h2>
+<a id="ad01aeafd59c2984b6b869b6eae3dbe5e" name="ad01aeafd59c2984b6b869b6eae3dbe5e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad01aeafd59c2984b6b869b6eae3dbe5e">&#9670;&#160;</a></span>GetTextCtrl()</h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void albaGUIValidator::SetWidgetData </td>
+          <td class="memname">wxTextCtrl * albaGUIValidator::GetTextCtrl </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="structWidgetDataType.html">WidgetDataType</a> &amp;&#160;</td>
-          <td class="paramname"><em>widget_data</em></td><td>)</td>
+          <td class="paramname"></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
-<p>Fill m_WidgetData member variable with widget_data information and validate it. </p>
+<p>Text control of the validator: the text of a slider, for the validator of the slider. </p>
+
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00119">119</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1562,7 +1589,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00123">123</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00124">124</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1586,7 +1613,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00125">125</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00126">126</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1610,7 +1637,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00126">126</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00127">127</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1634,7 +1661,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00127">127</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00128">128</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1658,7 +1685,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00128">128</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00129">129</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1682,7 +1709,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00129">129</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00130">130</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1706,7 +1733,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00130">130</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00131">131</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1730,7 +1757,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00131">131</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00132">132</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1754,7 +1781,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00132">132</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00133">133</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1778,7 +1805,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00133">133</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00134">134</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1802,7 +1829,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00134">134</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00135">135</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1826,7 +1853,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00136">136</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00137">137</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1850,7 +1877,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00137">137</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00138">138</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1874,7 +1901,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00138">138</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00139">139</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1898,7 +1925,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00139">139</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00140">140</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1922,7 +1949,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00140">140</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00141">141</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1946,7 +1973,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00141">141</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00142">142</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1970,7 +1997,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00143">143</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00144">144</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -1994,7 +2021,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00144">144</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00145">145</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -2018,7 +2045,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00145">145</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00146">146</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -2042,7 +2069,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00146">146</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00147">147</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -2066,7 +2093,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00147">147</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00148">148</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -2090,12 +2117,12 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00148">148</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00149">149</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
-<a id="af8f1f80a09ad49189a7bc7c54f732f8a" name="af8f1f80a09ad49189a7bc7c54f732f8a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af8f1f80a09ad49189a7bc7c54f732f8a">&#9670;&#160;</a></span>m_WidgetData</h2>
+<a id="a5548abc70e3a135be3f32e540f688a20" name="a5548abc70e3a135be3f32e540f688a20"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5548abc70e3a135be3f32e540f688a20">&#9670;&#160;</a></span>m_Selection</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2104,7 +2131,7 @@ Protected Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="structWidgetDataType.html">WidgetDataType</a> albaGUIValidator::m_WidgetData</td>
+          <td class="memname">int albaGUIValidator::m_Selection</td>
         </tr>
       </table>
   </td>
@@ -2114,9 +2141,9 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Used in Collaborative Mode and contains the active widget informations. </p>
+<p>selected row of a list box or list control, restored when the values are transferred to it </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00150">150</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00151">151</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -2140,7 +2167,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00152">152</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00153">153</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -2164,7 +2191,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00153">153</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00154">154</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -2190,7 +2217,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Number of decimal digits to consider and to show into the widget. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00154">154</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00155">155</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>
@@ -2214,7 +2241,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00155">155</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaGUIValidator_8h_source.html#l00156">156</a> of file <a class="el" href="albaGUIValidator_8h_source.html">albaGUIValidator.h</a>.</p>
 
 </div>
 </div>

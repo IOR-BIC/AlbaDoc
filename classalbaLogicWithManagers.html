@@ -189,8 +189,6 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a88fa50dd76ab2fffe03329c335c6aeae"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab77e93cacd33668b34015a891537bc92"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLogicWithManagers.html#ab77e93cacd33668b34015a891537bc92">PlugLogbar</a> (bool plug)</td></tr>
 <tr class="separator:ab77e93cacd33668b34015a891537bc92"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2c26582c9993c4b91d2b265af5dd5322"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLogicWithManagers.html#a2c26582c9993c4b91d2b265af5dd5322">ShowSplashScreen</a> (const char *imageFile, <a class="el" href="classalbaString.html">albaString</a> message=&quot;&quot;, int pos=2, <a class="el" href="classalbaColor.html">albaColor</a> color=<a class="el" href="classalbaColor.html">albaColor</a>(0, 0, 0))</td></tr>
-<tr class="separator:a2c26582c9993c4b91d2b265af5dd5322"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2e0309d96603983e6e1b6a96f5ff0623"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLogicWithManagers.html#a2e0309d96603983e6e1b6a96f5ff0623">IsOperationRunning</a> ()</td></tr>
 <tr class="separator:a2e0309d96603983e6e1b6a96f5ff0623"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a34105db26447b282b020a9eebee8191f"><td class="memItemLeft" align="right" valign="top">virtual const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classalbaLogicWithManagers.html#a34105db26447b282b020a9eebee8191f">GetMsfFileExtension</a> ()</td></tr>
@@ -486,7 +484,7 @@ Protected Attributes</h2></td></tr>
 <p >USAGE - member function MUST be called in this order: &ndash; create a <a class="el" href="classalbaLogicWithManagers.html" title="albaLogicWithManagers provide:">albaLogicWithManagers</a> object (-&gt; create the mainwindow) &ndash; call PlugXXX: to customize the GUI and the Managers &ndash; call Configure: to create the GUI and the managers &ndash; call Plug to plug-in operations and views &ndash; call Show it is before Init, to eventually show the Progress-bar during a Load &ndash; call Init(argc,argv) will call MSFNew or MSFLoad</p>
 <p >Tech NOTE: Proper Initialization must follow this order 1- CTOR: 2- Configure: (create the GUI el. - cant be in the CTOR because calls virtual functions) in sub classes also create the manager 3- Plug Op, Plug View , ... 4- Show: 5- Init: Calls FileOpen or FileNew </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00106">106</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00105">105</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a841deb86c362afe3228114c3763da566" name="a841deb86c362afe3228114c3763da566"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a841deb86c362afe3228114c3763da566">&#9670;&#160;</a></span>albaLogicWithManagers()</h2>
@@ -761,7 +759,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Must be called before Configure. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00136">136</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00135">135</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -791,7 +789,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Must be called before Configure. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00139">139</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00138">138</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -821,7 +819,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Must be called before Configure. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00142">142</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00141">141</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -851,7 +849,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Must be called before Configure. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00145">145</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00144">144</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -881,7 +879,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Must be called before Configure. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00148">148</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00147">147</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -911,7 +909,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Must be called before Configure. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00151">151</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00150">150</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -1043,7 +1041,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Return the applications' user. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00166">166</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00165">165</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -1150,7 +1148,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Set ALBA Expert Mode. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00181">181</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00180">180</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 <p class="reference">References <a class="el" href="albaDecl_8h.html#ab1660512ffaa2bf14e9af882c844ee88">GetALBAExpertMode()</a>.</p>
 <div class="dynheader">
@@ -1188,7 +1186,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00182">182</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00181">181</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 <p class="reference">References <a class="el" href="albaDecl_8h.html#ab1660512ffaa2bf14e9af882c844ee88">GetALBAExpertMode()</a>.</p>
 <div class="dynheader">
@@ -1227,7 +1225,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00183">183</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00182">182</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 <p class="reference">References <a class="el" href="albaDecl_8h.html#ab1660512ffaa2bf14e9af882c844ee88">GetALBAExpertMode()</a>.</p>
 <div class="dynheader">
@@ -1268,7 +1266,7 @@ Here is the call graph for this function:</div>
 
 <p>Set the file extension. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00186">186</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00185">185</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -1297,7 +1295,7 @@ Here is the call graph for this function:</div>
 
 <p>Returns the pointer to the main panel of the application. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00189">189</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00188">188</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -1327,7 +1325,7 @@ Here is the call graph for this function:</div>
 
 <p>Sets the flag to know if Toolbar should be built. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00192">192</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00191">191</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -1357,7 +1355,7 @@ Here is the call graph for this function:</div>
 
 <p>Sets the flag to know if Side bar should be built. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00194">194</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00193">193</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -1387,7 +1385,7 @@ Here is the call graph for this function:</div>
 
 <p>Sets the flag to know if Time bar should be built. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00196">196</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00195">195</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -1417,57 +1415,7 @@ Here is the call graph for this function:</div>
 
 <p>Sets the flag to know if Log bar should be built. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00198">198</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
-
-</div>
-</div>
-<a id="a2c26582c9993c4b91d2b265af5dd5322" name="a2c26582c9993c4b91d2b265af5dd5322"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a2c26582c9993c4b91d2b265af5dd5322">&#9670;&#160;</a></span>ShowSplashScreen()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">virtual void albaLogicWithManagers::ShowSplashScreen </td>
-          <td>(</td>
-          <td class="paramtype">const char *&#160;</td>
-          <td class="paramname"><em>imageFile</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="classalbaString.html">albaString</a>&#160;</td>
-          <td class="paramname"><em>message</em> = <code>&quot;&quot;</code>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int&#160;</td>
-          <td class="paramname"><em>pos</em> = <code>2</code>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="classalbaColor.html">albaColor</a>&#160;</td>
-          <td class="paramname"><em>color</em> = <code><a class="el" href="classalbaColor.html">albaColor</a>(0,&#160;0,&#160;0)</code>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Show the bmp image file as splash screen with the message (by default: the application is not a medical device) at the given position (a <a class="el" href="classalbaGUISplashScreen.html#af7f0815b77b51750e86985676955ff68">albaGUISplashScreen::SPLASH_SCREEN_POSITION</a> value) </p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00197">197</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -1496,7 +1444,7 @@ Here is the call graph for this function:</div>
 
 <p>Returns true if there is a Running Operation. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00206">206</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00201">201</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -1523,7 +1471,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00209">209</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00204">204</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -1550,7 +1498,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00212">212</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00207">207</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -1577,7 +1525,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00214">214</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00209">209</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -1695,7 +1643,7 @@ Here is the call graph for this function:</div>
 
 <p>Returns AboutImage. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00228">228</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00223">223</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -1725,7 +1673,7 @@ Here is the call graph for this function:</div>
 
 <p>Sets AboutImage. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00231">231</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00226">226</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -1949,7 +1897,7 @@ Here is the call graph for this function:</div>
 
 <p>Get the link to the citation Paper. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00252">252</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00247">247</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -1979,7 +1927,7 @@ Here is the call graph for this function:</div>
 
 <p>Set the link to the citation Paper. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00254">254</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00249">249</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -3858,7 +3806,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00444">444</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00439">439</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -3882,7 +3830,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00445">445</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00440">440</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -3906,7 +3854,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00446">446</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00441">441</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -3930,7 +3878,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00447">447</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00442">442</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -3954,7 +3902,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00448">448</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00443">443</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -3978,7 +3926,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00449">449</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00444">444</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4002,7 +3950,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00450">450</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00445">445</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4026,7 +3974,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00451">451</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00446">446</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4050,7 +3998,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00452">452</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00447">447</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4074,7 +4022,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00455">455</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00450">450</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4098,7 +4046,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00459">459</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00454">454</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4122,7 +4070,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00460">460</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00455">455</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4146,7 +4094,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00461">461</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00456">456</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4170,7 +4118,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00462">462</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00457">457</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4194,7 +4142,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00463">463</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00458">458</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4218,7 +4166,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00464">464</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00459">459</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4242,7 +4190,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00467">467</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00462">462</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4266,7 +4214,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00468">468</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00463">463</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4290,7 +4238,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00470">470</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00465">465</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4314,7 +4262,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00471">471</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00466">466</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4338,7 +4286,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00472">472</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00467">467</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4362,7 +4310,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00473">473</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00468">468</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4388,7 +4336,7 @@ Here is the call graph for this function:</div>
 
 <p>Applications' user. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00475">475</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00470">470</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4412,7 +4360,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00477">477</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00472">472</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4436,7 +4384,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00478">478</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00473">473</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4460,7 +4408,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00479">479</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00474">474</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4484,7 +4432,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00480">480</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00475">475</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4508,7 +4456,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00481">481</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00476">476</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4532,7 +4480,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00482">482</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00477">477</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4556,7 +4504,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00484">484</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00479">479</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4580,7 +4528,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00485">485</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00480">480</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4604,7 +4552,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00486">486</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00481">481</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4628,7 +4576,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00487">487</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00482">482</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4652,7 +4600,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00489">489</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00484">484</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4676,7 +4624,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00490">490</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00485">485</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4700,7 +4648,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00493">493</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00488">488</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4724,7 +4672,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00494">494</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00489">489</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4750,7 +4698,7 @@ Here is the call graph for this function:</div>
 
 <p>Variable that allows to determine if the application is Quitting or not. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00497">497</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00492">492</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4776,7 +4724,7 @@ Here is the call graph for this function:</div>
 
 <p>Flag to plug or not the Menu into the application. Default is true. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00498">498</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00493">493</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4802,7 +4750,7 @@ Here is the call graph for this function:</div>
 
 <p>Flag to plug or not the Toolbar into the application. Default is true. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00499">499</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00494">494</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4828,7 +4776,7 @@ Here is the call graph for this function:</div>
 
 <p>Flag to plug or not the Side-bar into the application. Default is true. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00500">500</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00495">495</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4854,7 +4802,7 @@ Here is the call graph for this function:</div>
 
 <p>SIDEBAR_FLAGS of <a class="el" href="classalbaSideBar.html">albaSideBar</a>. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00501">501</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00496">496</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4880,7 +4828,7 @@ Here is the call graph for this function:</div>
 
 <p>Flag to plug or not the Time-bar into the application. Default is true. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00502">502</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00497">497</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4906,7 +4854,7 @@ Here is the call graph for this function:</div>
 
 <p>Flag to plug or not the Log area into the application. Default is true. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00503">503</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00498">498</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4932,7 +4880,7 @@ Here is the call graph for this function:</div>
 
 <p>Flag to show storage setting default is false. </p>
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00504">504</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00499">499</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4956,7 +4904,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00505">505</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00500">500</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
@@ -4980,7 +4928,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00506">506</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="albaLogicWithManagers_8h_source.html#l00501">501</a> of file <a class="el" href="albaLogicWithManagers_8h_source.html">albaLogicWithManagers.h</a>.</p>
 
 </div>
 </div>
